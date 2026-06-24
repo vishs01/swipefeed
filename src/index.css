@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+/* ── Design Tokens ── */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-surface-950: #09090b;
+  --color-surface-900: #18181b;
+  --color-surface-800: #27272a;
+  --color-surface-700: #3f3f46;
+
+  /* Accent */
+  --color-accent: #3b82f6;
+  --color-accent-glow: #60a5fa;
+
+  /* Category colors for 8 knowledge domains */
+  --color-cat-ai: #a855f7;
+  --color-cat-finance: #f59e0b;
+  --color-cat-geopolitics: #14b8a6;
+  --color-cat-science: #3b82f6;
+  --color-cat-cyber: #10b981;
+  --color-cat-devtools: #06b6d4;
+  --color-cat-health: #ec4899;
+  --color-cat-energy: #84cc16;
+}
+
+/* ── Global Reset & Base ── */
+*,
+*::before,
+*::after {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  background-color: var(--color-surface-950);
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface-950);
+  color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior: none;
+  overflow: hidden;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── iOS Safe Areas ── */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* ── Card Glassmorphism ── */
+.card-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(39, 39, 42, 0.8) 0%,
+    rgba(24, 24, 27, 0.9) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(63, 63, 70, 0.5);
+}
+
+/* ── Swipe Overlays ── */
+.swipe-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.swipe-overlay-save {
+  background: linear-gradient(
+    135deg,
+    rgba(34, 197, 94, 0.15) 0%,
+    transparent 60%
+  );
+  border: 2px solid rgba(34, 197, 94, 0.6);
+}
+
+.swipe-overlay-nope {
+  background: linear-gradient(
+    225deg,
+    rgba(239, 68, 68, 0.15) 0%,
+    transparent 60%
+  );
+  border: 2px solid rgba(239, 68, 68, 0.6);
+}
+
+/* ── Card Shadow ── */
+.card-shadow {
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ── Bottom Nav Glow ── */
+.nav-glow {
+  background: linear-gradient(
+    to top,
+    rgba(9, 9, 11, 1) 0%,
+    rgba(9, 9, 11, 0.95) 50%,
+    rgba(9, 9, 11, 0) 100%
+  );
+}
+
+/* ── Scrollbar Styling ── */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-surface-700);
+  border-radius: 9999px;
+}
+
+/* ── Animations ── */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out;
+}
