@@ -554,15 +554,19 @@ async function main() {
     mkdirSync(outputDir, { recursive: true });
   }
 
-  // Always blend in the curated seed articles. The only free live source that
-  // works without an API key is Hacker News, which is entirely "Deep Tech & AI".
-  // Without this merge the Defense & Cyber Intel, India & Tamil Nadu, and
-  // London & UK pillars would be empty, and the showcase stories (ASD advisory,
-  // LangGraph benchmarks, Chennai chip facility) would never surface.
+  // Curated articles are demo/seed content with hardcoded "Nh ago" timestamps
+  // and no real publish date. LIVE news leads; curated is only used to BACKFILL
+  // a pillar that came back thin on live content, and every curated item is
+  // flagged `seed: true` so the ranking never mistakes its fake timestamp for
+  // freshness. If every live source failed, fall back to the full curated set
+  // so the app still has something to show.
   let curated = [];
   if (existsSync(FALLBACK_PATH)) {
     try {
-      curated = JSON.parse(readFileSync(FALLBACK_PATH, 'utf-8'));
+      curated = JSON.parse(readFileSync(FALLBACK_PATH, 'utf-8')).map((a) => ({
+        ...a,
+        seed: true,
+      }));
     } catch (err) {
       console.warn(
         `[SwipeFeed] ⚠ Could not parse curated articles: ${err.message}`
@@ -570,9 +574,20 @@ async function main() {
     }
   }
 
-  // Curated first (leads the deck with polished, on-spec cards), then the live
-  // results for freshness and depth.
-  const combined = [...curated, ...results];
+  const liveByCategory = {};
+  for (const a of results) {
+    liveByCategory[a.category] = (liveByCategory[a.category] || 0) + 1;
+  }
+  const MIN_LIVE_PER_PILLAR = 6;
+  const backfill =
+    results.length === 0
+      ? curated
+      : curated.filter(
+          (a) => (liveByCategory[a.category] || 0) < MIN_LIVE_PER_PILLAR
+        );
+
+  // Live first, curated backfill last.
+  const combined = [...results, ...backfill];
 
   if (combined.length === 0) {
     // Nothing live and no curated file — write empty array so the build works.
@@ -600,7 +615,7 @@ async function main() {
   writeFileSync(OUTPUT_PATH, JSON.stringify(unique, null, 2), 'utf-8');
   const pillars = [...new Set(unique.map((a) => a.category))];
   console.log(
-    `[SwipeFeed] ✅ Wrote ${unique.length} articles (${curated.length} curated + ${results.length} live) across ${pillars.length} pillars → ${path.relative(PROJECT_ROOT, OUTPUT_PATH)}`
+    `[SwipeFeed] ✅ Wrote ${unique.length} articles (${results.length} live + ${backfill.length} curated backfill) across ${pillars.length} pillars → ${path.relative(PROJECT_ROOT, OUTPUT_PATH)}`
   );
 }
 

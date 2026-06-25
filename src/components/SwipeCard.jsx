@@ -103,7 +103,7 @@ export default function SwipeCard({ article, onSwipe, style, isTop, onExpanded }
           </div>
 
           {/* Headline */}
-          <h1 className="text-2xl font-extrabold text-white leading-tight tracking-tight mb-5">
+          <h1 className="headline text-[28px] text-white leading-[1.12] mb-5">
             {article.headline}
           </h1>
 
@@ -186,29 +186,31 @@ export default function SwipeCard({ article, onSwipe, style, isTop, onExpanded }
           draggable="false"
         />
       ) : (
-        <div className="absolute inset-0 bg-gradient-to-br from-zinc-900 via-slate-800 to-zinc-950 flex items-center justify-center p-8">
-          <div className="absolute top-4 left-4 z-10">
-            <div className="flex items-center gap-2">
-              <div className="w-7 h-7 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/10 text-white font-bold text-xs">
-                {article.source.charAt(0)}
-              </div>
-              <span className="text-sm font-bold text-white/70">
-                {article.source}
-              </span>
-            </div>
-          </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-white text-center leading-tight tracking-tight">
+        // Imageless story — editorial text card (kicker → big headline → byline)
+        <div className="absolute inset-0 bg-gradient-to-br from-zinc-900 via-slate-800 to-zinc-950 flex flex-col justify-end p-6 pb-7 gap-3">
+          <CategoryTag category={article.category} />
+          <h2 className="headline text-white text-[30px] leading-[1.08]">
             {article.headline}
           </h2>
+          <div className="flex items-center gap-2 text-[13px] text-white/55 font-medium">
+            <span className="font-semibold text-white/85">{article.source}</span>
+            <span className="text-white/30">·</span>
+            <span>{article.timestamp}</span>
+            <span className="text-white/30">·</span>
+            <span className="inline-flex items-center gap-1">
+              <Clock size={11} />
+              {article.readTimeMinutes || 3} min
+            </span>
+          </div>
         </div>
       )}
 
-      {/* Dark gradient overlay — bottom half (only when image exists) */}
+      {/* Photo scrim — single bottom gradient for headline legibility */}
       {article.image && (
-        <>
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent" style={{ top: '45%' }} />
-          <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent" />
-        </>
+        <div
+          className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/75 to-transparent"
+          style={{ top: '32%' }}
+        />
       )}
 
       {/* Tap overlay — plain div, NOT Framer Motion, for iOS Safari compatibility */}
@@ -244,39 +246,28 @@ export default function SwipeCard({ article, onSwipe, style, isTop, onExpanded }
         </>
       )}
 
-      {/* Top: Category tag (only when image exists — no-image layout handles its own) */}
+      {/* Apple News-style cover block (only when image exists) */}
       {article.image && (
-        <div className="absolute top-4 left-4 z-10">
+        <div className="absolute bottom-0 left-0 right-0 z-10 px-5 pb-6 flex flex-col gap-2.5">
+          {/* Category kicker */}
           <CategoryTag category={article.category} />
-        </div>
-      )}
-
-      {/* Bottom: Source + Headline overlay (only when image exists) */}
-      {article.image && (
-        <div className="absolute bottom-0 left-0 right-0 z-10 p-5 pb-6 flex flex-col gap-3">
-          {/* Publisher source row */}
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-7 h-7 rounded-lg bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/10 text-white font-bold text-xs">
-                {article.source.charAt(0)}
-              </div>
-              <span className="text-sm font-bold text-white/90 tracking-wide">
-                {article.source}
-              </span>
-            </div>
-            <div className="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/10 backdrop-blur-md text-[10px] text-white/70 font-medium">
-              <Clock size={10} />
-              <span>{article.readTimeMinutes || 3}m</span>
-            </div>
-          </div>
 
           {/* Headline */}
-          <h2 className="text-[22px] sm:text-2xl font-extrabold text-white leading-snug tracking-tight drop-shadow-lg">
+          <h2 className="headline text-white text-[26px] leading-[1.12]">
             {article.headline}
           </h2>
 
-          {/* Timestamp */}
-          <span className="text-xs text-white/50 font-medium">{article.timestamp}</span>
+          {/* Byline: source · time · read */}
+          <div className="flex items-center gap-2 text-[13px] text-white/65 font-medium">
+            <span className="font-semibold text-white/90">{article.source}</span>
+            <span className="text-white/30">·</span>
+            <span>{article.timestamp}</span>
+            <span className="text-white/30">·</span>
+            <span className="inline-flex items-center gap-1">
+              <Clock size={11} />
+              {article.readTimeMinutes || 3} min
+            </span>
+          </div>
         </div>
       )}
     </motion.div>

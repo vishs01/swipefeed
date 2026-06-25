@@ -21,6 +21,9 @@ const FRESHNESS_HALFLIFE_HOURS = 36;
 
 /** Approximate article age in hours from publishedAt, or the relative string. */
 function ageHours(article) {
+  // Seed/demo articles carry fake "Nh ago" timestamps — never treat them as
+  // fresh, so genuine live news always outranks backfill content.
+  if (article.seed) return 24 * 14;
   if (article.publishedAt) {
     const t = new Date(article.publishedAt).getTime();
     if (!Number.isNaN(t)) return Math.max(0, (Date.now() - t) / 3600000);

@@ -2,7 +2,10 @@
 
 /* ── Design Tokens ── */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  /* Apple's San Francisco on iOS/macOS (the Apple News typeface), with graceful
+     fallbacks elsewhere. This alone makes the app read as a native Apple app. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
 
   /* Surfaces */
   --color-surface-950: #09090b;
@@ -61,6 +64,29 @@ body {
 
 .safe-bottom {
   padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* ── Apple News-style helpers ── */
+/* Hairline divider (iOS top border for translucent bars). */
+.hairline-top {
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Section "kicker" — small, bold, uppercase, tracked category label. */
+.kicker {
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Editorial headline — SF Pro Display, heavy, tight, like Apple News covers. */
+.headline {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 /* ── Card Glassmorphism ── */

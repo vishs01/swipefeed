@@ -193,23 +193,23 @@ export default function App() {
       </AnimatePresence>
 
       {/* Compact Header */}
-      <header className="safe-top shrink-0 relative z-30 bg-black/90 backdrop-blur-md">
-        <div className="px-4 pt-2 pb-1.5 max-w-md mx-auto flex items-center justify-between">
-          <h1 className="text-lg font-black tracking-tight text-white">
-            Swipe<span className="text-blue-500">Feed</span>
+      <header className="safe-top shrink-0 relative z-30 bg-surface-950/70 backdrop-blur-xl">
+        <div className="px-4 pt-2.5 pb-2 max-w-md mx-auto flex items-center justify-between">
+          <h1 className="headline text-[22px] text-white">
+            Swipe<span className="text-accent">Feed</span>
           </h1>
-          <div className="flex items-center gap-3">
-            <div className="flex items-center gap-1">
+          <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 bg-white/5 rounded-full pl-2 pr-2.5 py-1">
               <Flame
-                size={14}
+                size={13}
                 className={streak > 0 ? 'text-orange-500' : 'text-zinc-600'}
                 fill={streak > 0 ? 'currentColor' : 'none'}
               />
-              <span className="text-xs font-bold text-white">{streak}</span>
+              <span className="text-xs font-bold text-white tabular-nums">{streak}</span>
             </div>
-            <div className="flex items-center gap-1">
-              <Award size={14} className="text-amber-400" />
-              <span className="text-xs font-bold text-white">{xp}</span>
+            <div className="flex items-center gap-1.5 bg-white/5 rounded-full pl-2 pr-2.5 py-1">
+              <Award size={13} className="text-amber-400" />
+              <span className="text-xs font-bold text-white tabular-nums">{xp}</span>
             </div>
           </div>
         </div>
