@@ -32,7 +32,11 @@ jobs:
           node-version: 22
           cache: npm
 
-      - run: npm ci
+      # `npm install` (not `npm ci`): the lockfile is generated on macOS and
+      # `npm ci`'s strict check spuriously reports cross-platform optional native
+      # deps (e.g. @emnapi/core) as "missing" on the Linux runner. install is
+      # tolerant of that platform difference and resolves correctly here.
+      - run: npm install --no-audit --no-fund
 
       # Pull fresh stories into src/data/liveArticles.json. ANTHROPIC_API_KEY is
       # optional — set it as a repo secret to get AI-written summaries, otherwise
