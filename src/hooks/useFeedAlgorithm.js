@@ -1,80 +1,148 @@
 import { useMemo } from 'react';
 
-export default function useFeedAlgorithm(articles, userProfile, swipedIds = []) {
+// Maps onboarding toggle chips to article categories
+const SCOPE_TO_CATEGORY = {
+  'AI Engineering': 'Deep Tech & AI',
+  'Cyber Threat Intel': 'Defense & Cyber Intel',
+  'Sovereign Defense Strategy': 'Defense & Cyber Intel',
+  'APAC Security Frameworks': 'Defense & Cyber Intel',
+  'Lifestyle & Wellness': 'Lifestyle & Wellness',
+};
+
+const REGION_TO_CATEGORY = {
+  'London Metro Insights': 'London & UK',
+  'India National News': 'India & Tamil Nadu',
+  'Tamil Nadu Regional Feeds': 'India & Tamil Nadu',
+};
+
+// Recency boost half-life: a story this many hours old scores ~half the
+// freshness weight of a brand-new one (exponential decay).
+const FRESHNESS_HALFLIFE_HOURS = 36;
+
+/** Approximate article age in hours from publishedAt, or the relative string. */
+function ageHours(article) {
+  if (article.publishedAt) {
+    const t = new Date(article.publishedAt).getTime();
+    if (!Number.isNaN(t)) return Math.max(0, (Date.now() - t) / 3600000);
+  }
+  const ts = article.timestamp || '';
+  if (/just now/i.test(ts)) return 0.1;
+  const m = ts.match(/(\d+)\s*(m|h|d)/i);
+  if (m) {
+    const n = parseInt(m[1], 10);
+    const unit = m[2].toLowerCase();
+    if (unit === 'm') return n / 60;
+    if (unit === 'h') return n;
+    if (unit === 'd') return n * 24;
+  }
+  return 24; // unknown date → treat as ~1 day old
+}
+
+function freshnessScore(article) {
+  return Math.exp(-ageHours(article) / FRESHNESS_HALFLIFE_HOURS); // 0..1
+}
+
+const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+// Light diversity / anti-flooding pass: reorder so the same source never sits in
+// two consecutive cards when an alternative exists, preserving score order
+// otherwise. Stops one publisher (e.g. The Guardian) from dominating a streak.
+function diversifyBySource(list) {
+  const pending = [...list];
+  const result = [];
+  while (pending.length) {
+    let idx = 0;
+    if (result.length) {
+      const lastSource = result[result.length - 1].source;
+      const alt = pending.findIndex((a) => a.source !== lastSource);
+      if (alt !== -1) idx = alt;
+    }
+    result.push(pending.splice(idx, 1)[0]);
+  }
+  return result;
+}
+
+export default function useFeedAlgorithm(articles, userProfile, swipedHistory = []) {
   return useMemo(() => {
     if (!articles || !Array.isArray(articles)) {
       return { forYouFeed: [], discoverFeed: [] };
     }
 
-    // Filter out already swiped articles
-    const activeArticles = articles.filter(article => !swipedIds.includes(article.id));
+    // ── Personalization signal learned from swipe history ──
+    // Saves are a positive signal, skips a (weaker) negative one, accumulated per
+    // category and per source. This is what makes "For You" actually adapt.
+    const swipedIds = new Set(swipedHistory.map((h) => h.id));
+    const catAffinity = {};
+    const srcAffinity = {};
+    for (const h of swipedHistory) {
+      const delta = h.action === 'save' ? 1 : -0.5;
+      if (h.category) catAffinity[h.category] = (catAffinity[h.category] || 0) + delta;
+      if (h.source) srcAffinity[h.source] = (srcAffinity[h.source] || 0) + delta;
+    }
 
-    // Fallback if no user profile is set yet (show default lists)
-    if (!userProfile || !userProfile.domains || userProfile.domains.length === 0) {
+    const scoreOf = (article) => {
+      let score = 0;
+      if (article.trending) score += 4; // editorial signal
+      score += Math.min(3, article.relevanceGoals?.length || 0);
+      score += 6 * freshnessScore(article); // recency (exponential decay)
+      score += clamp((catAffinity[article.category] || 0) * 1.5, -4, 5); // learned taste
+      score += clamp((srcAffinity[article.source] || 0) * 0.5, -2, 2);
+      return score;
+    };
+
+    // Filter out already-swiped articles
+    const activeArticles = articles.filter((a) => !swipedIds.has(a.id));
+
+    const rankAndScore = (list, extra = (a) => a) =>
+      diversifyBySource(
+        list
+          .map((a) => extra({ ...a, relevanceScore: scoreOf(a) }))
+          .sort((a, b) => b.relevanceScore - a.relevanceScore)
+      );
+
+    // Fallback if no user profile is set yet — everything ranked, trending in discover.
+    if (!userProfile) {
       return {
-        forYouFeed: activeArticles,
-        discoverFeed: activeArticles.filter(a => a.trending)
+        forYouFeed: rankAndScore(activeArticles),
+        discoverFeed: rankAndScore(activeArticles.filter((a) => a.trending)),
       };
     }
 
-    const { goals = [], domains = [] } = userProfile;
+    const { scopes = [], regions = [], feedVolume = 40 } = userProfile;
 
-    // ── FOR YOU FEED ALGORITHM ──
-    const forYouFeed = activeArticles
-      .filter(article => {
-        // Must match at least one selected domain
-        return domains.includes(article.category);
-      })
-      .map(article => {
-        // Calculate relevance score
-        let score = 0;
-        
-        // Count overlapping goals
-        if (article.relevanceGoals && Array.isArray(article.relevanceGoals)) {
-          const overlapCount = article.relevanceGoals.filter(goal => goals.includes(goal)).length;
-          score += overlapCount * 10;
-        }
+    // Build the set of in-scope categories from selected scopes + regions.
+    const selectedCategories = new Set();
+    scopes.forEach((s) => {
+      if (SCOPE_TO_CATEGORY[s]) selectedCategories.add(SCOPE_TO_CATEGORY[s]);
+    });
+    regions.forEach((r) => {
+      if (REGION_TO_CATEGORY[r]) selectedCategories.add(REGION_TO_CATEGORY[r]);
+    });
 
-        // Slight boost for trending articles
-        if (article.trending) {
-          score += 2;
-        }
+    const hasSelection = selectedCategories.size > 0;
 
-        return { ...article, relevanceScore: score };
-      })
-      .sort((a, b) => b.relevanceScore - a.relevanceScore);
+    // ── FOR YOU ── in-scope (or everything if nothing selected), ranked + capped
+    const forYouSource = hasSelection
+      ? activeArticles.filter((a) => selectedCategories.has(a.category))
+      : activeArticles;
 
-    // ── DISCOVER FEED ALGORITHM ──
-    // Articles from domains NOT selected, OR least matched
-    const discoverFeed = activeArticles
-      .filter(article => {
-        // Outside the bubble = category not in selected domains
-        return !domains.includes(article.category);
-      })
-      .map(article => {
-        // Assign dynamic discover reason if not already present
-        let reason = article.discoverReason || "Outside your bubble";
-        
-        if (article.trending) {
-          reason = "Trending globally";
-        } else if (article.relevanceGoals && article.relevanceGoals.some(g => goals.includes(g))) {
-          reason = "Broaden your perspective";
-        }
+    const forYouFeed = diversifyBySource(
+      forYouSource
+        .map((a) => ({ ...a, relevanceScore: scoreOf(a) }))
+        .sort((a, b) => b.relevanceScore - a.relevanceScore)
+        .slice(0, feedVolume)
+    );
 
-        return { ...article, discoverReason: reason };
-      })
-      // Rotate through different domains to ensure variety (shuffle/rotate)
-      .sort((a, b) => {
-        // Prioritize trending first, then mix
-        if (a.trending && !b.trending) return -1;
-        if (!a.trending && b.trending) return 1;
-        // Group by category to help distribute, or just sort alphabetically
-        return a.category.localeCompare(b.category);
-      });
+    // ── DISCOVER ── out-of-scope categories (or everything if nothing selected)
+    const discoverSource = hasSelection
+      ? activeArticles.filter((a) => !selectedCategories.has(a.category))
+      : activeArticles;
 
-    return {
-      forYouFeed,
-      discoverFeed
-    };
-  }, [articles, userProfile, swipedIds]);
+    const discoverFeed = rankAndScore(discoverSource, (a) => ({
+      ...a,
+      discoverReason: a.trending ? 'Trending globally' : a.discoverReason || 'Outside your bubble',
+    }));
+
+    return { forYouFeed, discoverFeed };
+  }, [articles, userProfile, swipedHistory]);
 }

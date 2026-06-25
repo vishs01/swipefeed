@@ -14,15 +14,11 @@
   --color-accent: #3b82f6;
   --color-accent-glow: #60a5fa;
 
-  /* Category colors for 8 knowledge domains */
-  --color-cat-ai: #a855f7;
-  --color-cat-finance: #f59e0b;
-  --color-cat-geopolitics: #14b8a6;
-  --color-cat-science: #3b82f6;
-  --color-cat-cyber: #10b981;
-  --color-cat-devtools: #06b6d4;
-  --color-cat-health: #ec4899;
-  --color-cat-energy: #84cc16;
+  /* 4 Pillar category colors */
+  --color-cat-tech: #a855f7;
+  --color-cat-defense: #10b981;
+  --color-cat-india: #f59e0b;
+  --color-cat-london: #3b82f6;
 }
 
 /* ── Global Reset & Base ── */
@@ -168,4 +164,16 @@ body {
 
 .animate-slide-up {
   animation: slide-up 0.4s ease-out;
+}
+
+/* ── Range Slider for iOS ── */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: transparent;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 8px;
+  background: #27272a;
+  border-radius: 9999px;
 }

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "fb_1",
+    "headline": "Parallel Cyclic Execution Models Cut Multi-Agent Workflow Latency by 40% in LangGraph Tests",
+    "source": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["career", "skills"],
+    "summary": [
+      "LangGraph's new cyclic execution primitive allows agent subgraphs to run in parallel loops rather than sequential chains, reducing end-to-end latency by 40% on multi-step retrieval-augmented generation benchmarks.",
+      "The architecture introduces a shared state bus where agents publish partial results asynchronously, eliminating the blocking waits that plague traditional DAG-based orchestration frameworks like CrewAI and AutoGen.",
+      "Early adopters report that the model is particularly effective for code-review pipelines where linting, security scanning, and style checking agents can operate concurrently on the same diff."
+    ]
+  },
+  {
+    "id": "fb_2",
+    "headline": "Anthropic Ships Constitutional AI Classifier for Enterprise LLM Guardrails",
+    "source": "The Information",
+    "sourceUrl": "https://www.theinformation.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": ["career", "skills", "financial"],
+    "summary": [
+      "Anthropic's new Constitutional AI Classifier is a lightweight 1.2B-parameter model that evaluates LLM outputs against a configurable set of policy rules in under 50ms, enabling real-time content moderation for enterprise deployments.",
+      "Unlike prompt-based guardrails, the classifier operates as a separate inference pass, meaning it can be applied to any model provider's output without modifying the underlying system prompt or fine-tuning weights.",
+      "Enterprise customers including Notion and Intercom have reported a 92% reduction in policy-violating outputs during beta testing, with false-positive rates below 0.3% across English, Spanish, and Japanese inputs."
+    ]
+  },
+  {
+    "id": "fb_3",
+    "headline": "Gemini 2.5 Pro Achieves State-of-the-Art on GPQA Diamond Reasoning Benchmark",
+    "source": "Google DeepMind Blog",
+    "sourceUrl": "https://deepmind.google/blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["career", "skills"],
+    "summary": [
+      "Gemini 2.5 Pro scores 84.0% on the GPQA Diamond benchmark—a graduate-level reasoning test spanning physics, chemistry, and biology—surpassing the previous best of 79.1% set by OpenAI's o1 model.",
+      "The gains are attributed to a new chain-of-thought distillation technique that trains the model to internalize multi-step reasoning patterns without requiring explicit scratchpad tokens at inference time, reducing compute costs by 30%.",
+      "Google has released the model through its Vertex AI API with a 2M-token context window, positioning it as the first reasoning-optimised model capable of ingesting entire codebases or research paper collections in a single pass."
+    ]
+  },
+  {
+    "id": "fb_4",
+    "headline": "Open-Weight Mixture-of-Experts Model Runs Locally on 24GB VRAM Consumer GPUs",
+    "source": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["skills", "career"],
+    "summary": [
+      "A new 140B-parameter Mixture-of-Experts model activates only 22B parameters per forward pass, enabling it to run on a single NVIDIA RTX 4090 with 24GB VRAM at 35 tokens per second using 4-bit GPTQ quantization.",
+      "Benchmark results show it matches GPT-4-class performance on HumanEval code generation (87.2%) and MMLU knowledge tasks (83.1%), making it the first open-weight model to close the gap with proprietary frontier models on consumer hardware.",
+      "The release includes a one-click Hugging Face Spaces deployment and a llama.cpp-compatible GGUF format, lowering the barrier for developers who want to build privacy-preserving AI applications without cloud API dependencies."
+    ]
+  },
+  {
+    "id": "fb_5",
+    "headline": "NVIDIA Blackwell B300 Ships: 2.5x FP4 Tensor Core Throughput for Inference",
+    "source": "AnandTech",
+    "sourceUrl": "https://www.anandtech.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 7,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["career", "financial", "skills"],
+    "summary": [
+      "NVIDIA's Blackwell B300 GPU delivers 2.5x the FP4 tensor core throughput of the previous B200 generation, achieving 40 petaFLOPS of inference compute per chip—enough to serve a 400B-parameter MoE model from a single 8-GPU node.",
+      "The chip introduces a second-generation transformer engine that dynamically switches between FP4, FP8, and FP16 precision within a single layer, optimizing accuracy-performance tradeoffs without manual configuration.",
+      "Cloud providers AWS, Azure, and GCP are expected to offer B300 instances by Q3 2025, with per-token inference costs projected to drop 60% compared to current H100-based deployments according to NVIDIA's internal benchmarks."
+    ]
+  },
+  {
+    "id": "fb_6",
+    "headline": "Rust-Based Vector Database Outperforms Pinecone on ANN Benchmarks by 3x",
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["skills", "career"],
+    "summary": [
+      "LanceDB, a Rust-based embedded vector database, achieves 3x higher queries-per-second than Pinecone and 5x better latency than Milvus on the standard ANN-Benchmarks suite using the SIFT-1M and GloVe-200 datasets.",
+      "Unlike server-based alternatives, LanceDB runs as an embedded library with zero network overhead, storing vectors in the Lance columnar format that supports versioned datasets and zero-copy reads from object storage like S3.",
+      "The project has gained traction in the RAG ecosystem because it eliminates the operational complexity of managing a separate vector database cluster, with integrations shipping for LangChain, LlamaIndex, and Haystack."
+    ]
+  },
+  {
+    "id": "fb_7",
+    "headline": "WebAssembly GC Phase 4 Multi-Browser Support Enables Managed Language Compilation",
+    "source": "Mozilla Hacks",
+    "sourceUrl": "https://hacks.mozilla.org",
+    "category": "Deep Tech & AI",
+    "timestamp": "1d ago",
+    "readTimeMinutes": 6,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": ["skills", "career"],
+    "summary": [
+      "Chrome 128, Firefox 130, and Safari 18.2 now all ship WebAssembly Garbage Collection (WasmGC), completing Phase 4 of the proposal and enabling languages like Kotlin, Dart, and Java to compile directly to Wasm without bundling their own GC runtime.",
+      "This eliminates the 2–5MB binary size overhead previously required for managed languages targeting the web, making Kotlin/Wasm binaries comparable in size to equivalent TypeScript bundles for the first time.",
+      "Google's JetBrains partnership has already produced a Compose Multiplatform for Web prototype using WasmGC that renders at 60fps on mobile browsers, positioning it as a viable alternative to React for cross-platform UI development."
+    ]
+  },
+  {
+    "id": "fb_8",
+    "headline": "VS Code Ships Native AI Pair Programming with Offline Local Model Support",
+    "source": "GitHub Blog",
+    "sourceUrl": "https://github.blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": ["career", "skills"],
+    "summary": [
+      "VS Code 1.96 introduces a built-in AI pair programming experience that supports both cloud-hosted models via GitHub Copilot and fully offline local models through Ollama and llama.cpp backends, requiring no extension installation.",
+      "The offline mode uses a 7B-parameter code-specialised model that runs on Apple Silicon M-series or NVIDIA GPUs, providing completions with a median latency of 120ms—fast enough for real-time inline suggestions without cloud roundtrips.",
+      "GitHub reports that internal dogfooding showed a 28% increase in code completion acceptance rates compared to the extension-based Copilot, attributed to tighter integration with the editor's language server protocol for context-aware suggestions."
+    ]
+  },
+  {
+    "id": "fb_9",
+    "headline": "Transformer Architecture Breakthrough: Linear Attention Achieves O(n) Scaling",
+    "source": "ArXiv",
+    "sourceUrl": "https://arxiv.org",
+    "category": "Deep Tech & AI",
+    "timestamp": "1d ago",
+    "readTimeMinutes": 8,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["skills", "career"],
+    "summary": [
+      "A new paper from ETH Zurich demonstrates a linear attention mechanism that replaces softmax with a kernel-based feature map, reducing the computational complexity of self-attention from O(n²) to O(n) while retaining 98.5% of standard transformer accuracy on language modelling tasks.",
+      "The key innovation is a gated linear recurrence that maintains a compressed state vector, enabling the model to process sequences of 1M+ tokens with constant memory overhead—a 16x reduction compared to FlashAttention-2 at equivalent context lengths.",
+      "Preliminary results on long-document summarisation and whole-genome sequence modelling suggest the architecture could unlock new applications where quadratic attention has been the primary computational bottleneck."
+    ]
+  },
+  {
+    "id": "fb_10",
+    "headline": "Kubernetes 1.32 Introduces Native Sidecar Containers and Gateway API GA",
+    "source": "The New Stack",
+    "sourceUrl": "https://thenewstack.io",
+    "category": "Deep Tech & AI",
+    "timestamp": "12h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["skills", "career"],
+    "summary": [
+      "Kubernetes 1.32 promotes native sidecar containers to GA, allowing init containers with restartPolicy: Always to run alongside the main application container with proper lifecycle ordering—solving the long-standing Istio sidecar race condition.",
+      "The Gateway API also reaches GA status, providing a standardised, role-oriented alternative to Ingress that supports HTTP routing, TLS passthrough, and traffic splitting natively without vendor-specific annotations.",
+      "Platform teams adopting 1.32 can now deprecate custom sidecar injection webhooks and third-party ingress controllers, reducing cluster operational complexity and eliminating an entire class of pod startup ordering bugs."
+    ]
+  },
+  {
+    "id": "fb_11",
+    "headline": "ASD Issues Advisory on Transitioning Sovereign Defense Cloud Networks to Zero-Trust Architectures",
+    "source": "ASD Threat Report",
+    "sourceUrl": "https://www.cyber.gov.au",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["career", "current"],
+    "summary": [
+      "The Australian Signals Directorate has published a detailed technical advisory mandating that all sovereign defense cloud networks transition to zero-trust architectures by 2027, replacing perimeter-based security models that assume internal network traffic is trusted.",
+      "The advisory specifies mandatory controls including microsegmentation of workloads, continuous identity verification using hardware-bound FIDO2 tokens, and encrypted east-west traffic inspection using TLS 1.3 with agency-managed certificate authorities.",
+      "Defense contractors operating in the AUKUS supply chain are required to demonstrate compliance through automated posture assessments, with non-compliant vendors facing exclusion from classified contract tenders starting January 2027."
+    ]
+  },
+  {
+    "id": "fb_12",
+    "headline": "Critical SSH Protocol Vulnerability Allows Silent Session Hijacking on OpenSSH 8.0–9.6",
+    "source": "Bleeping Computer",
+    "sourceUrl": "https://www.bleepingcomputer.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["skills", "career", "current"],
+    "summary": [
+      "A critical vulnerability (CVE-2025-XXXX, CVSS 9.1) in OpenSSH versions 8.0 through 9.6 enables man-in-the-middle attackers to silently hijack authenticated sessions by exploiting a race condition in the SSH binary packet protocol's sequence number handling.",
+      "The attack requires the adversary to be positioned on the network path between client and server, but does not require any user interaction—making it particularly dangerous for automated CI/CD pipelines and cloud provisioning systems that rely on SSH key-based authentication.",
+      "OpenSSH 9.7 patches the vulnerability by implementing strict sequence number validation and introducing a new handshake extension that detects packet injection attempts; administrators are urged to upgrade immediately and rotate any session keys that may have been compromised."
+    ]
+  },
+  {
+    "id": "fb_13",
+    "headline": "India's DRDO Demonstrates Hypersonic Cruise Missile Test over Bay of Bengal at Mach 6",
+    "source": "Jane's Defence Weekly",
+    "sourceUrl": "https://www.janes.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1580752300992-559f8e6d42ea?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "India's Defence Research and Development Organisation successfully tested a domestically developed hypersonic cruise missile from the Integrated Test Range at Chandipur, achieving sustained flight at Mach 6 over a 350km trajectory above the Bay of Bengal.",
+      "The missile uses a scramjet engine with a hydrocarbon fuel-based propulsion system, making India the fourth country after the US, Russia, and China to demonstrate operational scramjet technology in a guided cruise missile configuration.",
+      "Defence analysts note the test positions India to deploy a hypersonic strike capability by 2028, significantly altering the strategic calculus in the Indo-Pacific theatre and accelerating negotiations for technology-sharing under the India-US Initiative on Critical and Emerging Technology (iCET)."
+    ]
+  },
+  {
+    "id": "fb_14",
+    "headline": "Apple Deploys PQ3 Post-Quantum Encryption Across iMessage Globally",
+    "source": "Wired Security",
+    "sourceUrl": "https://www.wired.com/category/security",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 5,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": ["current", "skills"],
+    "summary": [
+      "Apple has completed the global rollout of PQ3, a post-quantum cryptographic protocol for iMessage that combines Kyber-1024 lattice-based key encapsulation with existing elliptic curve Diffie-Hellman, creating a hybrid encryption scheme resistant to both classical and quantum computer attacks.",
+      "PQ3 introduces periodic re-keying every 50 messages using a novel ratcheting mechanism, ensuring that even if a future quantum computer breaks one session key, it cannot retroactively decrypt the full conversation history—a property Apple calls 'Level 3 security'.",
+      "The deployment makes iMessage the first billion-user messaging platform to implement post-quantum encryption, putting pressure on competitors like Signal (which uses the PQXDH protocol) and WhatsApp to accelerate their own quantum-resistant upgrades."
+    ]
+  },
+  {
+    "id": "fb_15",
+    "headline": "AUKUS Pillar II: Australia Commits $3B to Autonomous Undersea Surveillance Drones",
+    "source": "The Strategist (ASPI)",
+    "sourceUrl": "https://www.aspistrategist.org.au",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "10h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "Australia has announced a $3 billion investment under AUKUS Pillar II to develop and deploy autonomous undersea surveillance drones capable of persistent monitoring across the Indo-Pacific, with the first operational units expected by 2028.",
+      "The extra-large unmanned underwater vehicles (XLUUVs) will be equipped with passive sonar arrays, synthetic aperture sonar for seabed mapping, and AI-driven target classification that can distinguish between submarine signatures and marine biological noise with 96% accuracy.",
+      "The program includes joint development agreements with UK firm BAE Systems and US contractor Anduril Industries, with final assembly and maintenance facilities to be established at the Osborne Naval Shipyard in South Australia."
+    ]
+  },
+  {
+    "id": "fb_16",
+    "headline": "Ransomware Encrypts US Metropolitan Power Grid Infrastructure, Demands $15M",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "A ransomware group identified as 'VoltLock' has encrypted operational technology systems at three interconnected US metropolitan power utilities, affecting SCADA controllers that manage load balancing for an estimated 4.2 million customers across the Northeast.",
+      "The attackers exploited a known but unpatched vulnerability in Schneider Electric's EcoStruxure platform (CVE-2025-XXXX) to pivot from IT networks to OT systems, encrypting historian databases and disabling automated failover mechanisms.",
+      "CISA has issued an emergency directive requiring all US critical infrastructure operators to audit their IT-OT network segmentation within 72 hours, while the FBI has advised against paying the $15M ransom given the group's history of providing non-functional decryption keys."
+    ]
+  },
+  {
+    "id": "fb_17",
+    "headline": "FTC Bans Commercial AI Deepfake Voice Cloning Without Verified Consent",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": ["current", "general", "career"],
+    "summary": [
+      "The Federal Trade Commission has issued a final rule prohibiting commercial use of AI-generated voice clones without cryptographically verified consent from the voice owner, closing a loophole that allowed robocall operators to impersonate public figures and family members.",
+      "Under the new regulation, companies offering voice synthesis services must implement a consent verification chain that includes biometric voice authentication and a signed digital attestation, with violations carrying penalties of up to $50,000 per incident.",
+      "The rule specifically exempts research, satire, and accessibility applications, but requires those uses to include audible watermarking using the C2PA content credentials standard so that downstream platforms can identify synthetic audio."
+    ]
+  },
+  {
+    "id": "fb_18",
+    "headline": "Singapore CSIRT Reports 400% Spike in State-Linked Phishing Targeting ASEAN Diplomats",
+    "source": "Channel NewsAsia",
+    "sourceUrl": "https://www.channelnewsasia.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "7h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "Singapore's Computer Security Incident Response Team has documented a 400% increase in state-linked phishing campaigns targeting ASEAN diplomatic personnel over the past quarter, with attacks leveraging AI-generated lure documents that mimic official ASEAN Secretariat communications.",
+      "The campaigns use a novel technique where phishing emails contain QR codes that redirect to credential-harvesting pages hosted on compromised legitimate government domains, bypassing traditional URL-based email filtering and DMARC protections.",
+      "SingCERT has attributed the campaign cluster to a threat actor tracked as 'Tempest Jade' with medium-high confidence, and has distributed YARA rules and indicators of compromise to all ASEAN member states' national CERTs for immediate deployment."
+    ]
+  },
+  {
+    "id": "fb_19",
+    "headline": "Chennai Tech Hub Expands Sovereign Electronic & Chip Packaging Facilities under New Infrastructure Grant",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": ["career", "financial", "current"],
+    "summary": [
+      "The Tamil Nadu government has sanctioned a ₹4,500 crore infrastructure grant to expand the Chennai IT Corridor's electronic manufacturing cluster, with dedicated zones for advanced chip packaging including fan-out wafer-level packaging (FOWLP) and 2.5D interposer technologies.",
+      "The expansion will create approximately 15,000 direct engineering jobs and is expected to attract anchor investments from OSAT (outsourced semiconductor assembly and test) companies including Amkor Technology and ASE Group within the next 18 months.",
+      "Chief Minister M.K. Stalin stated that the initiative positions Tamil Nadu as India's primary hub for semiconductor back-end operations, complementing the front-end fabrication investments announced in Gujarat and Karnataka under the India Semiconductor Mission."
+    ]
+  },
+  {
+    "id": "fb_20",
+    "headline": "India's UPI Crosses 16 Billion Monthly Transactions, Cementing Digital Payments Dominance",
+    "source": "Economic Times",
+    "sourceUrl": "https://economictimes.indiatimes.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["financial", "current"],
+    "summary": [
+      "India's Unified Payments Interface processed 16.2 billion transactions worth ₹22.4 lakh crore in the most recent month, representing a 38% year-over-year growth rate that makes it the world's largest real-time digital payments system by transaction volume.",
+      "NPCI data shows that person-to-merchant payments now account for 62% of all UPI transactions, up from 45% two years ago, indicating a structural shift from peer-to-peer transfers to everyday commerce use cases including transit, groceries, and utilities.",
+      "The RBI has approved a pilot for UPI Lite X, an offline NFC-based variant that processes transactions up to ₹500 without internet connectivity, targeting the 300 million rural users who face intermittent network coverage."
+    ]
+  },
+  {
+    "id": "fb_21",
+    "headline": "Tamil Nadu Approves ₹12,000 Crore Semiconductor Fabrication Park in Hosur Industrial Corridor",
+    "source": "The Hindu BusinessLine",
+    "sourceUrl": "https://www.thehindubusinessline.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["career", "financial", "current"],
+    "summary": [
+      "The Tamil Nadu cabinet has approved a ₹12,000 crore semiconductor fabrication park spanning 500 acres in the Hosur Industrial Corridor, with integrated water recycling, 200MW dedicated power supply, and vibration-isolated cleanroom-ready plots designed for foundry-grade manufacturing.",
+      "The park is structured as a public-private partnership with TIDCO holding 40% equity and will offer anchor tenants a 15-year tax holiday, subsidised land at ₹1 crore per acre, and a dedicated customs bonded warehouse for duty-free equipment imports.",
+      "Industry analysts note that Hosur's proximity to Bengaluru's existing semiconductor ecosystem—combined with Tamil Nadu's lower operational costs—could attract investments from companies currently evaluating sites under India's $10 billion semiconductor incentive scheme."
+    ]
+  },
+  {
+    "id": "fb_22",
+    "headline": "ISRO's Gaganyaan Crew Module Completes Final Abort Test Ahead of Maiden Human Spaceflight",
+    "source": "NDTV",
+    "sourceUrl": "https://www.ndtv.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "ISRO successfully conducted the final pad abort test of the Gaganyaan crew escape system at SDSC-SHAR, Sriharikota, with the crew module separating from a simulated launch vehicle at T+0 and reaching an altitude of 2.7km before deploying its drogue and main parachutes for a safe Arabian Sea splashdown.",
+      "The test validated all critical safety systems including the quick-acting solid rocket motors that generate 770kN of thrust in under 500 milliseconds, the crew module's thermal protection system rated for 1,800°C re-entry temperatures, and the autonomous flight termination system.",
+      "ISRO Chairman S. Somanath confirmed that the results clear the final safety milestone for the maiden crewed mission, now scheduled for Q2 2026, which will make India the fourth nation to independently launch humans into orbit."
+    ]
+  },
+  {
+    "id": "fb_23",
+    "headline": "Coimbatore AI Startup Raises $40M Series B for Vernacular Language Processing Models",
+    "source": "YourStory",
+    "sourceUrl": "https://yourstory.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["career", "financial"],
+    "summary": [
+      "Coimbatore-based Bhasha AI has raised $40 million in Series B funding led by Lightspeed India and Peak XV Partners to scale its family of open-source language models optimised for Tamil, Telugu, Kannada, and Malayalam text and speech understanding.",
+      "The company's flagship model, BhashaLLM-7B, achieves 91% accuracy on the IndicGLUE benchmark across 11 Indian languages—outperforming Meta's MMS and Google's PaLM 2 on low-resource Dravidian languages by 15 percentage points.",
+      "Funds will be used to build a 500-GPU training cluster at the company's Coimbatore R&D centre and expand its enterprise SaaS product, which currently processes 200 million vernacular customer service interactions monthly for clients including Flipkart and HDFC Bank."
+    ]
+  },
+  {
+    "id": "fb_24",
+    "headline": "DMK Government Announces Free Laptop Scheme Extension to Engineering College Students",
+    "source": "News18 Tamil",
+    "sourceUrl": "https://tamil.news18.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "The Tamil Nadu government has extended its flagship free laptop distribution scheme to cover all first-year engineering college students across government and government-aided institutions, with 2.8 lakh laptops to be distributed in the 2025–26 academic year at an estimated cost of ₹1,120 crore.",
+      "The new laptops will feature Intel Core i3 12th-gen processors, 8GB RAM, and 512GB SSDs preloaded with Ubuntu Linux and Tamil-language development tools, representing a significant hardware upgrade from the previous Celeron-based models distributed to school students.",
+      "Education Minister Anbil Mahesh Poyyamozhi stated that the scheme aims to reduce the digital divide for students from rural backgrounds who currently rely on shared computer labs, with distribution scheduled to begin alongside the August semester intake."
+    ]
+  },
+  {
+    "id": "fb_25",
+    "headline": "India Surpasses Japan as World's Fourth-Largest Economy by Nominal GDP",
+    "source": "Reuters India",
+    "sourceUrl": "https://www.reuters.com/world/india",
+    "category": "India & Tamil Nadu",
+    "timestamp": "1h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["financial", "current", "general"],
+    "summary": [
+      "India's nominal GDP has reached $4.18 trillion, officially surpassing Japan's $4.10 trillion to become the world's fourth-largest economy, according to the latest IMF World Economic Outlook update—a milestone driven by strong services sector growth and robust domestic consumption.",
+      "The overtaking was accelerated by the Japanese yen's continued depreciation against the US dollar, which reduced Japan's dollar-denominated GDP by approximately 8%, while India's rupee remained relatively stable supported by record foreign exchange reserves of $680 billion.",
+      "Economists project India could overtake Germany to become the third-largest economy by 2028 if it maintains its current 6.5–7% annual growth trajectory, though challenges including a widening current account deficit and youth unemployment above 15% remain structural headwinds."
+    ]
+  },
+  {
+    "id": "fb_26",
+    "headline": "Bank of England Signals First Rate Cut in Two Years as UK Inflation Falls to 2.1%",
+    "source": "Financial Times",
+    "sourceUrl": "https://www.ft.com",
+    "category": "London & UK",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": ["financial", "current"],
+    "summary": [
+      "The Bank of England's Monetary Policy Committee voted 7-2 to hold the base rate at 5.25% but issued forward guidance strongly signalling a 25 basis-point cut at the August meeting, following CPI inflation falling to 2.1%—just above the 2% target for the first time since July 2021.",
+      "Governor Andrew Bailey noted that services inflation, which remains at 5.7%, is the primary factor preventing an immediate cut, but acknowledged that leading indicators including falling private-sector wage growth (now 5.2%, down from 7.8%) support a loosening trajectory.",
+      "Sterling strengthened 0.4% against the dollar to $1.2785 on the announcement, while gilt yields on 2-year bonds fell 8 basis points to 4.32%, with markets now pricing in three 25bp cuts by year-end bringing the rate to 4.5%."
+    ]
+  },
+  {
+    "id": "fb_27",
+    "headline": "TfL Expands ULEZ Monitoring with AI-Powered ANPR Cameras Across Greater London",
+    "source": "Evening Standard",
+    "sourceUrl": "https://www.standard.co.uk",
+    "category": "London & UK",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "Transport for London has deployed 2,750 new AI-powered automatic number plate recognition cameras across all London boroughs to enforce the expanded Ultra Low Emission Zone, using edge-computed computer vision that identifies non-compliant vehicles in under 200 milliseconds.",
+      "The new camera system uses a dual-verification approach combining traditional OCR with a convolutional neural network trained on 15 million UK licence plate images, achieving a 99.7% accuracy rate and reducing false-positive penalty charges by 85% compared to the previous generation.",
+      "TfL reports that since ULEZ expansion to the Greater London boundary, compliant vehicle rates have risen from 84% to 96%, with PM2.5 particulate levels in outer London boroughs dropping by an average of 18% year-over-year."
+    ]
+  },
+  {
+    "id": "fb_28",
+    "headline": "London Tech Week 2025: UK Startups Raise Record £12B in H1, Outpacing Berlin",
+    "source": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com",
+    "category": "London & UK",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": ["career", "financial"],
+    "summary": [
+      "UK startups raised a record £12 billion in the first half of 2025, with London accounting for 78% of the total, consolidating the city's position as Europe's leading tech hub and surpassing Berlin's £4.2 billion and Paris's £5.8 billion over the same period.",
+      "AI and climate tech dominated deal flow, with notable rounds including Wayve's £800M Series C for autonomous driving and Newcleo's £450M for advanced modular nuclear reactors, reflecting investor appetite for capital-intensive deep tech ventures.",
+      "The record figures were boosted by the UK government's new Enterprise Investment Scheme reforms that raised the annual investment limit from £1M to £2M and extended loss relief to 50%, making angel and early-stage investing significantly more tax-efficient."
+    ]
+  },
+  {
+    "id": "fb_29",
+    "headline": "Thames Water Restructuring: Ofwat Approves Emergency £3B Capital Injection Plan",
+    "source": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news",
+    "category": "London & UK",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": ["financial", "current"],
+    "summary": [
+      "Water regulator Ofwat has approved Thames Water's emergency restructuring plan, which includes a £3 billion capital injection from a consortium of infrastructure investors led by Macquarie and OMERS, in exchange for a 60% equity stake and governance reforms including an independent board majority.",
+      "The plan mandates that 85% of the new capital be directed toward infrastructure upgrades including the £1.6 billion Tideway super sewer completion, elimination of 90% of sewage overflow events by 2030, and replacement of 2,500km of Victorian-era lead piping across Greater London.",
+      "Customer bills are expected to rise by approximately £94 per year (an 18% increase) phased over five years, with Ofwat requiring Thames Water to establish a £200M hardship fund providing automatic bill reductions for households receiving Universal Credit."
+    ]
+  },
+  {
+    "id": "fb_30",
+    "headline": "Crossrail Elizabeth Line Ridership Surpasses 350M Annual Passengers",
+    "source": "CityAM",
+    "sourceUrl": "https://www.cityam.com",
+    "category": "London & UK",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": ["current", "general"],
+    "summary": [
+      "The Elizabeth Line has recorded 350 million passenger journeys in its second full year of operation, exceeding TfL's initial projections by 22% and making it the third-busiest railway in the UK behind the combined Southern and Thameslink networks.",
+      "Peak ridership data shows that the line has fundamentally reshaped London's commuting patterns, with Canary Wharf station seeing a 40% increase in footfall and previously underserved stations like Custom House and Abbey Wood experiencing property value uplifts of 25–35% since opening.",
+      "TfL is now studying the feasibility of increasing peak-hour frequency from 24 to 30 trains per hour by 2027, which would require software upgrades to the Alstom Urbalis 400 signalling system and additional Class 345 rolling stock from Bombardier's Derby factory."
+    ]
+  }
+]

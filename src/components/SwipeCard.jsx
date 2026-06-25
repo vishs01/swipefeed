@@ -1,24 +1,22 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import {
   motion,
   useMotionValue,
   useTransform,
-  AnimatePresence,
 } from 'motion/react';
-import { Bookmark, X, Zap, Clock, Compass, Sparkles } from 'lucide-react';
+import { Bookmark, X, Clock, Zap, ExternalLink } from 'lucide-react';
 import CategoryTag from './CategoryTag';
 
 const SWIPE_THRESHOLD = 100;
 const VELOCITY_THRESHOLD = 500;
 const EXIT_X = typeof window !== 'undefined' ? window.innerWidth * 1.5 : 500;
 
-export default function SwipeCard({ article, onSwipe, style, isTop, activeFeed, onExpand }) {
+export default function SwipeCard({ article, onSwipe, style, isTop, onExpanded }) {
   const [expanded, setExpanded] = useState(false);
   const [exitDirection, setExitDirection] = useState(0);
 
   const x = useMotionValue(0);
 
-  // Derived transforms for swipe visual feedback overlays
   const rotate = useTransform(x, [-200, 0, 200], [-12, 0, 12]);
   const saveOpacity = useTransform(x, [0, 80, 150], [0, 0.6, 1]);
   const nopeOpacity = useTransform(x, [-150, -80, 0], [1, 0.6, 0]);
@@ -35,52 +33,128 @@ export default function SwipeCard({ article, onSwipe, style, isTop, activeFeed, 
     }
   };
 
-  const handleTap = (e) => {
-    // Only expand if not dragging
-    if (Math.abs(x.get()) < 5) {
-      const nextExpanded = !expanded;
-      setExpanded(nextExpanded);
-      if (nextExpanded && onExpand) {
-        onExpand(); // Trigger XP reward for expanding summary
-      }
+  const handleTap = () => {
+    if (!expanded) {
+      setExpanded(true);
+      if (onExpanded) onExpanded(true);
     }
   };
 
-  // Auto-collapse card when it's not the top card anymore
-  useEffect(() => {
-    if (!isTop) {
-      setExpanded(false);
-    }
-  }, [isTop]);
-
-  // Determine feed badge info
-  const renderBadge = () => {
-    if (activeFeed === 'discover') {
-      return (
-        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-bold bg-amber-500/10 text-amber-400 border border-amber-500/20">
-          <Compass size={11} />
-          {article.discoverReason || 'Discover'}
-        </span>
-      );
-    } else {
-      // For You relevance match
-      const goalMatches = article.relevanceGoals || [];
-      const matchLabel = goalMatches.length > 0 
-        ? goalMatches[0].charAt(0).toUpperCase() + goalMatches[0].slice(1)
-        : 'Aligned';
-      
-      return (
-        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-bold bg-accent/10 text-accent-glow border border-accent/20">
-          <Sparkles size={11} />
-          {matchLabel} · Match
-        </span>
-      );
-    }
+  const handleClose = (e) => {
+    e.stopPropagation();
+    setExpanded(false);
+    if (onExpanded) onExpanded(false);
   };
 
+  // ── Expanded View ──
+  if (expanded) {
+    return (
+      <motion.div
+        layout
+        className="fixed inset-0 z-50 bg-black overflow-y-auto"
+        initial={{ opacity: 0, scale: 0.95 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ type: 'spring', stiffness: 300, damping: 30 }}
+      >
+        {/* Close Button */}
+        <button
+          onClick={handleClose}
+          className="fixed top-4 right-4 z-[60] w-10 h-10 rounded-full bg-zinc-900/80 backdrop-blur-md border border-zinc-700/50 flex items-center justify-center text-white cursor-pointer"
+        >
+          <X size={20} />
+        </button>
+
+        {/* Hero Image or Gradient */}
+        {article.image ? (
+          <div className="relative h-64 w-full overflow-hidden">
+            <img
+              src={article.image}
+              alt={article.headline}
+              className="w-full h-full object-cover"
+              draggable="false"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+          </div>
+        ) : (
+          <div className="relative h-64 w-full bg-gradient-to-br from-zinc-900 via-slate-800 to-zinc-950 flex items-end">
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
+          </div>
+        )}
+
+        {/* Content */}
+        <div className="relative px-5 pb-12 -mt-8">
+          {/* Category */}
+          <div className="mb-4">
+            <CategoryTag category={article.category} />
+          </div>
+
+          {/* Source + Timestamp */}
+          <div className="flex items-center gap-3 mb-3">
+            <div className="flex items-center gap-2">
+              <div className="w-7 h-7 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/10 text-white font-bold text-xs">
+                {article.source.charAt(0)}
+              </div>
+              <span className="text-sm font-semibold text-white/80">
+                {article.source}
+              </span>
+            </div>
+            <span className="text-xs text-white/40">•</span>
+            <span className="text-xs text-white/40">{article.timestamp}</span>
+          </div>
+
+          {/* Headline */}
+          <h1 className="text-2xl font-extrabold text-white leading-tight tracking-tight mb-5">
+            {article.headline}
+          </h1>
+
+          {/* Divider */}
+          <div className="h-px bg-zinc-800 mb-5" />
+
+          {/* Key Takeaways */}
+          {article.summary && article.summary.length > 0 && (
+            <div className="mb-6">
+              <div className="flex items-center gap-2 mb-3">
+                <Zap size={16} className="text-amber-400" />
+                <h3 className="text-sm font-bold text-white/90 uppercase tracking-wider">
+                  Key Takeaways
+                </h3>
+              </div>
+              <div className="space-y-3">
+                {article.summary.map((point, i) => (
+                  <div key={i} className="flex gap-3">
+                    <span className="shrink-0 w-6 h-6 rounded-full bg-zinc-800 border border-zinc-700 flex items-center justify-center text-xs font-bold text-zinc-400">
+                      {i + 1}
+                    </span>
+                    <p className="text-sm text-zinc-300 leading-relaxed pt-0.5">
+                      {point}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Source Link */}
+          {article.sourceUrl && (
+            <a
+              href={article.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-blue-400 text-sm font-semibold hover:bg-zinc-800 transition-colors"
+            >
+              <ExternalLink size={14} />
+              Read Original Article
+            </a>
+          )}
+        </div>
+      </motion.div>
+    );
+  }
+
+  // ── Collapsed View (Swipeable Card) ──
   return (
     <motion.div
-      className="absolute inset-0 card-glass card-shadow rounded-3xl overflow-hidden cursor-grab active:cursor-grabbing select-none touch-none flex flex-col h-full"
+      className="absolute inset-0 rounded-3xl overflow-hidden cursor-grab active:cursor-grabbing select-none touch-none"
       style={{
         ...style,
         x: isTop ? x : undefined,
@@ -91,7 +165,6 @@ export default function SwipeCard({ article, onSwipe, style, isTop, activeFeed, 
       dragElastic={0.9}
       dragSnapToOrigin
       onDragEnd={isTop ? handleDragEnd : undefined}
-      onClick={isTop ? handleTap : undefined}
       whileDrag={{ scale: 1.02 }}
       exit={
         exitDirection !== 0
@@ -104,24 +177,66 @@ export default function SwipeCard({ article, onSwipe, style, isTop, activeFeed, 
           : { opacity: 0, scale: 0.8, transition: { duration: 0.2 } }
       }
     >
+      {/* Image or Typography Fallback */}
+      {article.image ? (
+        <img
+          src={article.image}
+          alt={article.category}
+          className="absolute inset-0 w-full h-full object-cover"
+          draggable="false"
+        />
+      ) : (
+        <div className="absolute inset-0 bg-gradient-to-br from-zinc-900 via-slate-800 to-zinc-950 flex items-center justify-center p-8">
+          <div className="absolute top-4 left-4 z-10">
+            <div className="flex items-center gap-2">
+              <div className="w-7 h-7 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/10 text-white font-bold text-xs">
+                {article.source.charAt(0)}
+              </div>
+              <span className="text-sm font-bold text-white/70">
+                {article.source}
+              </span>
+            </div>
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-black text-white text-center leading-tight tracking-tight">
+            {article.headline}
+          </h2>
+        </div>
+      )}
+
+      {/* Dark gradient overlay — bottom half (only when image exists) */}
+      {article.image && (
+        <>
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent" style={{ top: '45%' }} />
+          <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent" />
+        </>
+      )}
+
+      {/* Tap overlay — plain div, NOT Framer Motion, for iOS Safari compatibility */}
+      {isTop && (
+        <div
+          onClick={handleTap}
+          style={{ position: 'absolute', inset: 0, zIndex: 20 }}
+        />
+      )}
+
       {/* Swipe Overlays */}
       {isTop && (
         <>
           <motion.div
-            className="swipe-overlay swipe-overlay-save rounded-3xl"
+            className="swipe-overlay swipe-overlay-save rounded-3xl z-30"
             style={{ opacity: saveOpacity }}
           >
-            <div className="flex items-center gap-2 text-green-400 font-extrabold text-2xl tracking-wider -rotate-12 border-3 border-green-400 rounded-xl px-4 py-2">
+            <div className="flex items-center gap-2 text-green-400 font-extrabold text-2xl tracking-wider -rotate-12 border-3 border-green-400 rounded-xl px-4 py-2 bg-black/70 backdrop-blur-md shadow-xl">
               <Bookmark size={28} />
-              SAVED
+              SAVE
             </div>
           </motion.div>
 
           <motion.div
-            className="swipe-overlay swipe-overlay-nope rounded-3xl"
+            className="swipe-overlay swipe-overlay-nope rounded-3xl z-30"
             style={{ opacity: nopeOpacity }}
           >
-            <div className="flex items-center gap-2 text-red-400 font-extrabold text-2xl tracking-wider rotate-12 border-3 border-red-400 rounded-xl px-4 py-2">
+            <div className="flex items-center gap-2 text-red-400 font-extrabold text-2xl tracking-wider rotate-12 border-3 border-red-400 rounded-xl px-4 py-2 bg-black/70 backdrop-blur-md shadow-xl">
               <X size={28} />
               NOPE
             </div>
@@ -129,96 +244,41 @@ export default function SwipeCard({ article, onSwipe, style, isTop, activeFeed, 
         </>
       )}
 
-      {/* Hero Image Block */}
-      <div className="relative h-40 w-full overflow-hidden shrink-0">
-        <img 
-          src={article.image || '/hero_ai.png'} 
-          alt={article.category}
-          className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-          draggable="false"
-        />
-        {/* Bottom Fade Gradient Mask */}
-        <div className="absolute inset-0 bg-gradient-to-t from-surface-950 via-surface-950/40 to-transparent" />
-        
-        {/* Overlaid Badges */}
-        <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between z-10">
+      {/* Top: Category tag (only when image exists — no-image layout handles its own) */}
+      {article.image && (
+        <div className="absolute top-4 left-4 z-10">
           <CategoryTag category={article.category} />
-          <div className="flex items-center gap-1 px-2 py-0.5 rounded-md bg-black/40 backdrop-blur-md border border-zinc-800/40 text-[10px] text-zinc-300 font-medium">
-            <Clock size={10} />
-            <span>{article.readTimeMinutes || 3}m read</span>
-          </div>
         </div>
-      </div>
+      )}
 
-      {/* Card Body */}
-      <div className="px-6 pb-6 pt-2 flex-1 flex flex-col min-h-0 overflow-hidden justify-between">
-        <div className="space-y-3 min-h-0 overflow-y-auto custom-scrollbar flex-1 pb-2">
-          {/* Algorithm Badge + Timestamp */}
-          <div className="flex items-center justify-between text-[11px] text-zinc-500 font-medium pt-1">
-            {renderBadge()}
-            <span>{article.timestamp}</span>
+      {/* Bottom: Source + Headline overlay (only when image exists) */}
+      {article.image && (
+        <div className="absolute bottom-0 left-0 right-0 z-10 p-5 pb-6 flex flex-col gap-3">
+          {/* Publisher source row */}
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <div className="w-7 h-7 rounded-lg bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/10 text-white font-bold text-xs">
+                {article.source.charAt(0)}
+              </div>
+              <span className="text-sm font-bold text-white/90 tracking-wide">
+                {article.source}
+              </span>
+            </div>
+            <div className="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/10 backdrop-blur-md text-[10px] text-white/70 font-medium">
+              <Clock size={10} />
+              <span>{article.readTimeMinutes || 3}m</span>
+            </div>
           </div>
 
           {/* Headline */}
-          <h2 className="text-[19px] font-extrabold text-white leading-snug tracking-tight">
+          <h2 className="text-[22px] sm:text-2xl font-extrabold text-white leading-snug tracking-tight drop-shadow-lg">
             {article.headline}
           </h2>
 
-          {/* Source */}
-          <div className="flex items-center gap-1.5 text-xs text-zinc-400">
-            <Zap size={12} className="text-accent" />
-            <span className="font-semibold">{article.source}</span>
-          </div>
-
-          {/* Expanded Summary */}
-          <AnimatePresence>
-            {expanded && (
-              <motion.div
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: 'auto', opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                transition={{ type: 'spring', stiffness: 350, damping: 30 }}
-                className="overflow-hidden"
-              >
-                <div className="border-t border-zinc-850 pt-3 mt-1 space-y-3">
-                  <p className="text-[10px] font-bold text-accent uppercase tracking-widest">
-                    Key Takeaways (+30 XP)
-                  </p>
-                  <ul className="space-y-2.5">
-                    {article.summary.map((point, i) => (
-                      <motion.li
-                        key={i}
-                        initial={{ opacity: 0, x: -10 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: i * 0.08 }}
-                        className="flex gap-2.5 text-xs text-zinc-300 leading-relaxed"
-                      >
-                        <span className="flex-shrink-0 w-5 h-5 rounded-full bg-accent/20 text-accent text-[10px] font-bold flex items-center justify-center mt-0.5">
-                          {i + 1}
-                        </span>
-                        <span>{point}</span>
-                      </motion.li>
-                    ))}
-                  </ul>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
+          {/* Timestamp */}
+          <span className="text-xs text-white/50 font-medium">{article.timestamp}</span>
         </div>
-
-        {/* Bottom Hint */}
-        <div className="pt-2 border-t border-zinc-900 shrink-0">
-          {!expanded ? (
-            <p className="text-center text-[10px] text-zinc-600 font-semibold tracking-wide">
-              Tap Card to Summarize · Swipe to Continue
-            </p>
-          ) : (
-            <p className="text-center text-[10px] text-zinc-600 font-semibold tracking-wide animate-pulse">
-              Swipe Right to Save (Offline) · Left to Skip
-            </p>
-          )}
-        </div>
-      </div>
+      )}
     </motion.div>
   );
 }

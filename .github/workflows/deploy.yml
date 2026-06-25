@@ -1,0 +1,63 @@
+name: Deploy SwipeFeed to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Auto-refresh the feed 3× daily (cron is UTC). 06:00 / 12:00 / 18:00 UTC.
+    # Adjust these to your local morning/noon/evening if you like.
+    - cron: '0 6 * * *'
+    - cron: '0 12 * * *'
+    - cron: '0 18 * * *'
+
+# One deployment at a time; don't cancel an in-progress publish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Pull fresh stories into src/data/liveArticles.json. ANTHROPIC_API_KEY is
+      # optional — set it as a repo secret to get AI-written summaries, otherwise
+      # the build falls back to extracted summaries. Never fail the deploy on a
+      # flaky source: the script writes curated fallback data on hard errors.
+      - name: Fetch latest news
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/fetchNews.js || echo "fetch had issues; using existing/fallback data"
+
+      - name: Build
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

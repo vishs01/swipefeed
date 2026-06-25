@@ -1,0 +1,1924 @@
+[
+  {
+    "id": "fb_1",
+    "headline": "Parallel Cyclic Execution Models Cut Multi-Agent Workflow Latency by 40% in LangGraph Tests",
+    "source": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "LangGraph's new cyclic execution primitive allows agent subgraphs to run in parallel loops rather than sequential chains, reducing end-to-end latency by 40% on multi-step retrieval-augmented generation benchmarks.",
+      "The architecture introduces a shared state bus where agents publish partial results asynchronously, eliminating the blocking waits that plague traditional DAG-based orchestration frameworks like CrewAI and AutoGen.",
+      "Early adopters report that the model is particularly effective for code-review pipelines where linting, security scanning, and style checking agents can operate concurrently on the same diff."
+    ]
+  },
+  {
+    "id": "fb_2",
+    "headline": "Anthropic Ships Constitutional AI Classifier for Enterprise LLM Guardrails",
+    "source": "The Information",
+    "sourceUrl": "https://www.theinformation.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "skills",
+      "financial"
+    ],
+    "summary": [
+      "Anthropic's new Constitutional AI Classifier is a lightweight 1.2B-parameter model that evaluates LLM outputs against a configurable set of policy rules in under 50ms, enabling real-time content moderation for enterprise deployments.",
+      "Unlike prompt-based guardrails, the classifier operates as a separate inference pass, meaning it can be applied to any model provider's output without modifying the underlying system prompt or fine-tuning weights.",
+      "Enterprise customers including Notion and Intercom have reported a 92% reduction in policy-violating outputs during beta testing, with false-positive rates below 0.3% across English, Spanish, and Japanese inputs."
+    ]
+  },
+  {
+    "id": "fb_3",
+    "headline": "Gemini 2.5 Pro Achieves State-of-the-Art on GPQA Diamond Reasoning Benchmark",
+    "source": "Google DeepMind Blog",
+    "sourceUrl": "https://deepmind.google/blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Gemini 2.5 Pro scores 84.0% on the GPQA Diamond benchmark—a graduate-level reasoning test spanning physics, chemistry, and biology—surpassing the previous best of 79.1% set by OpenAI's o1 model.",
+      "The gains are attributed to a new chain-of-thought distillation technique that trains the model to internalize multi-step reasoning patterns without requiring explicit scratchpad tokens at inference time, reducing compute costs by 30%.",
+      "Google has released the model through its Vertex AI API with a 2M-token context window, positioning it as the first reasoning-optimised model capable of ingesting entire codebases or research paper collections in a single pass."
+    ]
+  },
+  {
+    "id": "fb_4",
+    "headline": "Open-Weight Mixture-of-Experts Model Runs Locally on 24GB VRAM Consumer GPUs",
+    "source": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "skills",
+      "career"
+    ],
+    "summary": [
+      "A new 140B-parameter Mixture-of-Experts model activates only 22B parameters per forward pass, enabling it to run on a single NVIDIA RTX 4090 with 24GB VRAM at 35 tokens per second using 4-bit GPTQ quantization.",
+      "Benchmark results show it matches GPT-4-class performance on HumanEval code generation (87.2%) and MMLU knowledge tasks (83.1%), making it the first open-weight model to close the gap with proprietary frontier models on consumer hardware.",
+      "The release includes a one-click Hugging Face Spaces deployment and a llama.cpp-compatible GGUF format, lowering the barrier for developers who want to build privacy-preserving AI applications without cloud API dependencies."
+    ]
+  },
+  {
+    "id": "fb_5",
+    "headline": "NVIDIA Blackwell B300 Ships: 2.5x FP4 Tensor Core Throughput for Inference",
+    "source": "AnandTech",
+    "sourceUrl": "https://www.anandtech.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 7,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "financial",
+      "skills"
+    ],
+    "summary": [
+      "NVIDIA's Blackwell B300 GPU delivers 2.5x the FP4 tensor core throughput of the previous B200 generation, achieving 40 petaFLOPS of inference compute per chip—enough to serve a 400B-parameter MoE model from a single 8-GPU node.",
+      "The chip introduces a second-generation transformer engine that dynamically switches between FP4, FP8, and FP16 precision within a single layer, optimizing accuracy-performance tradeoffs without manual configuration.",
+      "Cloud providers AWS, Azure, and GCP are expected to offer B300 instances by Q3 2025, with per-token inference costs projected to drop 60% compared to current H100-based deployments according to NVIDIA's internal benchmarks."
+    ]
+  },
+  {
+    "id": "fb_6",
+    "headline": "Rust-Based Vector Database Outperforms Pinecone on ANN Benchmarks by 3x",
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "skills",
+      "career"
+    ],
+    "summary": [
+      "LanceDB, a Rust-based embedded vector database, achieves 3x higher queries-per-second than Pinecone and 5x better latency than Milvus on the standard ANN-Benchmarks suite using the SIFT-1M and GloVe-200 datasets.",
+      "Unlike server-based alternatives, LanceDB runs as an embedded library with zero network overhead, storing vectors in the Lance columnar format that supports versioned datasets and zero-copy reads from object storage like S3.",
+      "The project has gained traction in the RAG ecosystem because it eliminates the operational complexity of managing a separate vector database cluster, with integrations shipping for LangChain, LlamaIndex, and Haystack."
+    ]
+  },
+  {
+    "id": "fb_7",
+    "headline": "WebAssembly GC Phase 4 Multi-Browser Support Enables Managed Language Compilation",
+    "source": "Mozilla Hacks",
+    "sourceUrl": "https://hacks.mozilla.org",
+    "category": "Deep Tech & AI",
+    "timestamp": "1d ago",
+    "readTimeMinutes": 6,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": [
+      "skills",
+      "career"
+    ],
+    "summary": [
+      "Chrome 128, Firefox 130, and Safari 18.2 now all ship WebAssembly Garbage Collection (WasmGC), completing Phase 4 of the proposal and enabling languages like Kotlin, Dart, and Java to compile directly to Wasm without bundling their own GC runtime.",
+      "This eliminates the 2–5MB binary size overhead previously required for managed languages targeting the web, making Kotlin/Wasm binaries comparable in size to equivalent TypeScript bundles for the first time.",
+      "Google's JetBrains partnership has already produced a Compose Multiplatform for Web prototype using WasmGC that renders at 60fps on mobile browsers, positioning it as a viable alternative to React for cross-platform UI development."
+    ]
+  },
+  {
+    "id": "fb_8",
+    "headline": "VS Code Ships Native AI Pair Programming with Offline Local Model Support",
+    "source": "GitHub Blog",
+    "sourceUrl": "https://github.blog",
+    "category": "Deep Tech & AI",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "VS Code 1.96 introduces a built-in AI pair programming experience that supports both cloud-hosted models via GitHub Copilot and fully offline local models through Ollama and llama.cpp backends, requiring no extension installation.",
+      "The offline mode uses a 7B-parameter code-specialised model that runs on Apple Silicon M-series or NVIDIA GPUs, providing completions with a median latency of 120ms—fast enough for real-time inline suggestions without cloud roundtrips.",
+      "GitHub reports that internal dogfooding showed a 28% increase in code completion acceptance rates compared to the extension-based Copilot, attributed to tighter integration with the editor's language server protocol for context-aware suggestions."
+    ]
+  },
+  {
+    "id": "fb_9",
+    "headline": "Transformer Architecture Breakthrough: Linear Attention Achieves O(n) Scaling",
+    "source": "ArXiv",
+    "sourceUrl": "https://arxiv.org",
+    "category": "Deep Tech & AI",
+    "timestamp": "1d ago",
+    "readTimeMinutes": 8,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "skills",
+      "career"
+    ],
+    "summary": [
+      "A new paper from ETH Zurich demonstrates a linear attention mechanism that replaces softmax with a kernel-based feature map, reducing the computational complexity of self-attention from O(n²) to O(n) while retaining 98.5% of standard transformer accuracy on language modelling tasks.",
+      "The key innovation is a gated linear recurrence that maintains a compressed state vector, enabling the model to process sequences of 1M+ tokens with constant memory overhead—a 16x reduction compared to FlashAttention-2 at equivalent context lengths.",
+      "Preliminary results on long-document summarisation and whole-genome sequence modelling suggest the architecture could unlock new applications where quadratic attention has been the primary computational bottleneck."
+    ]
+  },
+  {
+    "id": "fb_10",
+    "headline": "Kubernetes 1.32 Introduces Native Sidecar Containers and Gateway API GA",
+    "source": "The New Stack",
+    "sourceUrl": "https://thenewstack.io",
+    "category": "Deep Tech & AI",
+    "timestamp": "12h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "skills",
+      "career"
+    ],
+    "summary": [
+      "Kubernetes 1.32 promotes native sidecar containers to GA, allowing init containers with restartPolicy: Always to run alongside the main application container with proper lifecycle ordering—solving the long-standing Istio sidecar race condition.",
+      "The Gateway API also reaches GA status, providing a standardised, role-oriented alternative to Ingress that supports HTTP routing, TLS passthrough, and traffic splitting natively without vendor-specific annotations.",
+      "Platform teams adopting 1.32 can now deprecate custom sidecar injection webhooks and third-party ingress controllers, reducing cluster operational complexity and eliminating an entire class of pod startup ordering bugs."
+    ]
+  },
+  {
+    "id": "fb_11",
+    "headline": "ASD Issues Advisory on Transitioning Sovereign Defense Cloud Networks to Zero-Trust Architectures",
+    "source": "ASD Threat Report",
+    "sourceUrl": "https://www.cyber.gov.au",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "current"
+    ],
+    "summary": [
+      "The Australian Signals Directorate has published a detailed technical advisory mandating that all sovereign defense cloud networks transition to zero-trust architectures by 2027, replacing perimeter-based security models that assume internal network traffic is trusted.",
+      "The advisory specifies mandatory controls including microsegmentation of workloads, continuous identity verification using hardware-bound FIDO2 tokens, and encrypted east-west traffic inspection using TLS 1.3 with agency-managed certificate authorities.",
+      "Defense contractors operating in the AUKUS supply chain are required to demonstrate compliance through automated posture assessments, with non-compliant vendors facing exclusion from classified contract tenders starting January 2027."
+    ]
+  },
+  {
+    "id": "fb_12",
+    "headline": "Critical SSH Protocol Vulnerability Allows Silent Session Hijacking on OpenSSH 8.0–9.6",
+    "source": "Bleeping Computer",
+    "sourceUrl": "https://www.bleepingcomputer.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "skills",
+      "career",
+      "current"
+    ],
+    "summary": [
+      "A critical vulnerability (CVE-2025-XXXX, CVSS 9.1) in OpenSSH versions 8.0 through 9.6 enables man-in-the-middle attackers to silently hijack authenticated sessions by exploiting a race condition in the SSH binary packet protocol's sequence number handling.",
+      "The attack requires the adversary to be positioned on the network path between client and server, but does not require any user interaction—making it particularly dangerous for automated CI/CD pipelines and cloud provisioning systems that rely on SSH key-based authentication.",
+      "OpenSSH 9.7 patches the vulnerability by implementing strict sequence number validation and introducing a new handshake extension that detects packet injection attempts; administrators are urged to upgrade immediately and rotate any session keys that may have been compromised."
+    ]
+  },
+  {
+    "id": "fb_13",
+    "headline": "India's DRDO Demonstrates Hypersonic Cruise Missile Test over Bay of Bengal at Mach 6",
+    "source": "Jane's Defence Weekly",
+    "sourceUrl": "https://www.janes.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1580752300992-559f8e6d42ea?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "India's Defence Research and Development Organisation successfully tested a domestically developed hypersonic cruise missile from the Integrated Test Range at Chandipur, achieving sustained flight at Mach 6 over a 350km trajectory above the Bay of Bengal.",
+      "The missile uses a scramjet engine with a hydrocarbon fuel-based propulsion system, making India the fourth country after the US, Russia, and China to demonstrate operational scramjet technology in a guided cruise missile configuration.",
+      "Defence analysts note the test positions India to deploy a hypersonic strike capability by 2028, significantly altering the strategic calculus in the Indo-Pacific theatre and accelerating negotiations for technology-sharing under the India-US Initiative on Critical and Emerging Technology (iCET)."
+    ]
+  },
+  {
+    "id": "fb_14",
+    "headline": "Apple Deploys PQ3 Post-Quantum Encryption Across iMessage Globally",
+    "source": "Wired Security",
+    "sourceUrl": "https://www.wired.com/category/security",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 5,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "current",
+      "skills"
+    ],
+    "summary": [
+      "Apple has completed the global rollout of PQ3, a post-quantum cryptographic protocol for iMessage that combines Kyber-1024 lattice-based key encapsulation with existing elliptic curve Diffie-Hellman, creating a hybrid encryption scheme resistant to both classical and quantum computer attacks.",
+      "PQ3 introduces periodic re-keying every 50 messages using a novel ratcheting mechanism, ensuring that even if a future quantum computer breaks one session key, it cannot retroactively decrypt the full conversation history—a property Apple calls 'Level 3 security'.",
+      "The deployment makes iMessage the first billion-user messaging platform to implement post-quantum encryption, putting pressure on competitors like Signal (which uses the PQXDH protocol) and WhatsApp to accelerate their own quantum-resistant upgrades."
+    ]
+  },
+  {
+    "id": "fb_15",
+    "headline": "AUKUS Pillar II: Australia Commits $3B to Autonomous Undersea Surveillance Drones",
+    "source": "The Strategist (ASPI)",
+    "sourceUrl": "https://www.aspistrategist.org.au",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "10h ago",
+    "readTimeMinutes": 6,
+    "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "Australia has announced a $3 billion investment under AUKUS Pillar II to develop and deploy autonomous undersea surveillance drones capable of persistent monitoring across the Indo-Pacific, with the first operational units expected by 2028.",
+      "The extra-large unmanned underwater vehicles (XLUUVs) will be equipped with passive sonar arrays, synthetic aperture sonar for seabed mapping, and AI-driven target classification that can distinguish between submarine signatures and marine biological noise with 96% accuracy.",
+      "The program includes joint development agreements with UK firm BAE Systems and US contractor Anduril Industries, with final assembly and maintenance facilities to be established at the Osborne Naval Shipyard in South Australia."
+    ]
+  },
+  {
+    "id": "fb_16",
+    "headline": "Ransomware Encrypts US Metropolitan Power Grid Infrastructure, Demands $15M",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "A ransomware group identified as 'VoltLock' has encrypted operational technology systems at three interconnected US metropolitan power utilities, affecting SCADA controllers that manage load balancing for an estimated 4.2 million customers across the Northeast.",
+      "The attackers exploited a known but unpatched vulnerability in Schneider Electric's EcoStruxure platform (CVE-2025-XXXX) to pivot from IT networks to OT systems, encrypting historian databases and disabling automated failover mechanisms.",
+      "CISA has issued an emergency directive requiring all US critical infrastructure operators to audit their IT-OT network segmentation within 72 hours, while the FBI has advised against paying the $15M ransom given the group's history of providing non-functional decryption keys."
+    ]
+  },
+  {
+    "id": "fb_17",
+    "headline": "FTC Bans Commercial AI Deepfake Voice Cloning Without Verified Consent",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": [
+      "current",
+      "general",
+      "career"
+    ],
+    "summary": [
+      "The Federal Trade Commission has issued a final rule prohibiting commercial use of AI-generated voice clones without cryptographically verified consent from the voice owner, closing a loophole that allowed robocall operators to impersonate public figures and family members.",
+      "Under the new regulation, companies offering voice synthesis services must implement a consent verification chain that includes biometric voice authentication and a signed digital attestation, with violations carrying penalties of up to $50,000 per incident.",
+      "The rule specifically exempts research, satire, and accessibility applications, but requires those uses to include audible watermarking using the C2PA content credentials standard so that downstream platforms can identify synthetic audio."
+    ]
+  },
+  {
+    "id": "fb_18",
+    "headline": "Singapore CSIRT Reports 400% Spike in State-Linked Phishing Targeting ASEAN Diplomats",
+    "source": "Channel NewsAsia",
+    "sourceUrl": "https://www.channelnewsasia.com",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "7h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "Singapore's Computer Security Incident Response Team has documented a 400% increase in state-linked phishing campaigns targeting ASEAN diplomatic personnel over the past quarter, with attacks leveraging AI-generated lure documents that mimic official ASEAN Secretariat communications.",
+      "The campaigns use a novel technique where phishing emails contain QR codes that redirect to credential-harvesting pages hosted on compromised legitimate government domains, bypassing traditional URL-based email filtering and DMARC protections.",
+      "SingCERT has attributed the campaign cluster to a threat actor tracked as 'Tempest Jade' with medium-high confidence, and has distributed YARA rules and indicators of compromise to all ASEAN member states' national CERTs for immediate deployment."
+    ]
+  },
+  {
+    "id": "fb_19",
+    "headline": "Chennai Tech Hub Expands Sovereign Electronic & Chip Packaging Facilities under New Infrastructure Grant",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "financial",
+      "current"
+    ],
+    "summary": [
+      "The Tamil Nadu government has sanctioned a ₹4,500 crore infrastructure grant to expand the Chennai IT Corridor's electronic manufacturing cluster, with dedicated zones for advanced chip packaging including fan-out wafer-level packaging (FOWLP) and 2.5D interposer technologies.",
+      "The expansion will create approximately 15,000 direct engineering jobs and is expected to attract anchor investments from OSAT (outsourced semiconductor assembly and test) companies including Amkor Technology and ASE Group within the next 18 months.",
+      "Chief Minister M.K. Stalin stated that the initiative positions Tamil Nadu as India's primary hub for semiconductor back-end operations, complementing the front-end fabrication investments announced in Gujarat and Karnataka under the India Semiconductor Mission."
+    ]
+  },
+  {
+    "id": "fb_20",
+    "headline": "India's UPI Crosses 16 Billion Monthly Transactions, Cementing Digital Payments Dominance",
+    "source": "Economic Times",
+    "sourceUrl": "https://economictimes.indiatimes.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "financial",
+      "current"
+    ],
+    "summary": [
+      "India's Unified Payments Interface processed 16.2 billion transactions worth ₹22.4 lakh crore in the most recent month, representing a 38% year-over-year growth rate that makes it the world's largest real-time digital payments system by transaction volume.",
+      "NPCI data shows that person-to-merchant payments now account for 62% of all UPI transactions, up from 45% two years ago, indicating a structural shift from peer-to-peer transfers to everyday commerce use cases including transit, groceries, and utilities.",
+      "The RBI has approved a pilot for UPI Lite X, an offline NFC-based variant that processes transactions up to ₹500 without internet connectivity, targeting the 300 million rural users who face intermittent network coverage."
+    ]
+  },
+  {
+    "id": "fb_21",
+    "headline": "Tamil Nadu Approves ₹12,000 Crore Semiconductor Fabrication Park in Hosur Industrial Corridor",
+    "source": "The Hindu BusinessLine",
+    "sourceUrl": "https://www.thehindubusinessline.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "financial",
+      "current"
+    ],
+    "summary": [
+      "The Tamil Nadu cabinet has approved a ₹12,000 crore semiconductor fabrication park spanning 500 acres in the Hosur Industrial Corridor, with integrated water recycling, 200MW dedicated power supply, and vibration-isolated cleanroom-ready plots designed for foundry-grade manufacturing.",
+      "The park is structured as a public-private partnership with TIDCO holding 40% equity and will offer anchor tenants a 15-year tax holiday, subsidised land at ₹1 crore per acre, and a dedicated customs bonded warehouse for duty-free equipment imports.",
+      "Industry analysts note that Hosur's proximity to Bengaluru's existing semiconductor ecosystem—combined with Tamil Nadu's lower operational costs—could attract investments from companies currently evaluating sites under India's $10 billion semiconductor incentive scheme."
+    ]
+  },
+  {
+    "id": "fb_22",
+    "headline": "ISRO's Gaganyaan Crew Module Completes Final Abort Test Ahead of Maiden Human Spaceflight",
+    "source": "NDTV",
+    "sourceUrl": "https://www.ndtv.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "ISRO successfully conducted the final pad abort test of the Gaganyaan crew escape system at SDSC-SHAR, Sriharikota, with the crew module separating from a simulated launch vehicle at T+0 and reaching an altitude of 2.7km before deploying its drogue and main parachutes for a safe Arabian Sea splashdown.",
+      "The test validated all critical safety systems including the quick-acting solid rocket motors that generate 770kN of thrust in under 500 milliseconds, the crew module's thermal protection system rated for 1,800°C re-entry temperatures, and the autonomous flight termination system.",
+      "ISRO Chairman S. Somanath confirmed that the results clear the final safety milestone for the maiden crewed mission, now scheduled for Q2 2026, which will make India the fourth nation to independently launch humans into orbit."
+    ]
+  },
+  {
+    "id": "fb_23",
+    "headline": "Coimbatore AI Startup Raises $40M Series B for Vernacular Language Processing Models",
+    "source": "YourStory",
+    "sourceUrl": "https://yourstory.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "8h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "financial"
+    ],
+    "summary": [
+      "Coimbatore-based Bhasha AI has raised $40 million in Series B funding led by Lightspeed India and Peak XV Partners to scale its family of open-source language models optimised for Tamil, Telugu, Kannada, and Malayalam text and speech understanding.",
+      "The company's flagship model, BhashaLLM-7B, achieves 91% accuracy on the IndicGLUE benchmark across 11 Indian languages—outperforming Meta's MMS and Google's PaLM 2 on low-resource Dravidian languages by 15 percentage points.",
+      "Funds will be used to build a 500-GPU training cluster at the company's Coimbatore R&D centre and expand its enterprise SaaS product, which currently processes 200 million vernacular customer service interactions monthly for clients including Flipkart and HDFC Bank."
+    ]
+  },
+  {
+    "id": "fb_24",
+    "headline": "DMK Government Announces Free Laptop Scheme Extension to Engineering College Students",
+    "source": "News18 Tamil",
+    "sourceUrl": "https://tamil.news18.com",
+    "category": "India & Tamil Nadu",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "The Tamil Nadu government has extended its flagship free laptop distribution scheme to cover all first-year engineering college students across government and government-aided institutions, with 2.8 lakh laptops to be distributed in the 2025–26 academic year at an estimated cost of ₹1,120 crore.",
+      "The new laptops will feature Intel Core i3 12th-gen processors, 8GB RAM, and 512GB SSDs preloaded with Ubuntu Linux and Tamil-language development tools, representing a significant hardware upgrade from the previous Celeron-based models distributed to school students.",
+      "Education Minister Anbil Mahesh Poyyamozhi stated that the scheme aims to reduce the digital divide for students from rural backgrounds who currently rely on shared computer labs, with distribution scheduled to begin alongside the August semester intake."
+    ]
+  },
+  {
+    "id": "fb_25",
+    "headline": "India Surpasses Japan as World's Fourth-Largest Economy by Nominal GDP",
+    "source": "Reuters India",
+    "sourceUrl": "https://www.reuters.com/world/india",
+    "category": "India & Tamil Nadu",
+    "timestamp": "1h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "financial",
+      "current",
+      "general"
+    ],
+    "summary": [
+      "India's nominal GDP has reached $4.18 trillion, officially surpassing Japan's $4.10 trillion to become the world's fourth-largest economy, according to the latest IMF World Economic Outlook update—a milestone driven by strong services sector growth and robust domestic consumption.",
+      "The overtaking was accelerated by the Japanese yen's continued depreciation against the US dollar, which reduced Japan's dollar-denominated GDP by approximately 8%, while India's rupee remained relatively stable supported by record foreign exchange reserves of $680 billion.",
+      "Economists project India could overtake Germany to become the third-largest economy by 2028 if it maintains its current 6.5–7% annual growth trajectory, though challenges including a widening current account deficit and youth unemployment above 15% remain structural headwinds."
+    ]
+  },
+  {
+    "id": "fb_26",
+    "headline": "Bank of England Signals First Rate Cut in Two Years as UK Inflation Falls to 2.1%",
+    "source": "Financial Times",
+    "sourceUrl": "https://www.ft.com",
+    "category": "London & UK",
+    "timestamp": "2h ago",
+    "readTimeMinutes": 5,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "financial",
+      "current"
+    ],
+    "summary": [
+      "The Bank of England's Monetary Policy Committee voted 7-2 to hold the base rate at 5.25% but issued forward guidance strongly signalling a 25 basis-point cut at the August meeting, following CPI inflation falling to 2.1%—just above the 2% target for the first time since July 2021.",
+      "Governor Andrew Bailey noted that services inflation, which remains at 5.7%, is the primary factor preventing an immediate cut, but acknowledged that leading indicators including falling private-sector wage growth (now 5.2%, down from 7.8%) support a loosening trajectory.",
+      "Sterling strengthened 0.4% against the dollar to $1.2785 on the announcement, while gilt yields on 2-year bonds fell 8 basis points to 4.32%, with markets now pricing in three 25bp cuts by year-end bringing the rate to 4.5%."
+    ]
+  },
+  {
+    "id": "fb_27",
+    "headline": "TfL Expands ULEZ Monitoring with AI-Powered ANPR Cameras Across Greater London",
+    "source": "Evening Standard",
+    "sourceUrl": "https://www.standard.co.uk",
+    "category": "London & UK",
+    "timestamp": "5h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "Transport for London has deployed 2,750 new AI-powered automatic number plate recognition cameras across all London boroughs to enforce the expanded Ultra Low Emission Zone, using edge-computed computer vision that identifies non-compliant vehicles in under 200 milliseconds.",
+      "The new camera system uses a dual-verification approach combining traditional OCR with a convolutional neural network trained on 15 million UK licence plate images, achieving a 99.7% accuracy rate and reducing false-positive penalty charges by 85% compared to the previous generation.",
+      "TfL reports that since ULEZ expansion to the Greater London boundary, compliant vehicle rates have risen from 84% to 96%, with PM2.5 particulate levels in outer London boroughs dropping by an average of 18% year-over-year."
+    ]
+  },
+  {
+    "id": "fb_28",
+    "headline": "London Tech Week 2025: UK Startups Raise Record £12B in H1, Outpacing Berlin",
+    "source": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com",
+    "category": "London & UK",
+    "timestamp": "4h ago",
+    "readTimeMinutes": 4,
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "financial"
+    ],
+    "summary": [
+      "UK startups raised a record £12 billion in the first half of 2025, with London accounting for 78% of the total, consolidating the city's position as Europe's leading tech hub and surpassing Berlin's £4.2 billion and Paris's £5.8 billion over the same period.",
+      "AI and climate tech dominated deal flow, with notable rounds including Wayve's £800M Series C for autonomous driving and Newcleo's £450M for advanced modular nuclear reactors, reflecting investor appetite for capital-intensive deep tech ventures.",
+      "The record figures were boosted by the UK government's new Enterprise Investment Scheme reforms that raised the annual investment limit from £1M to £2M and extended loss relief to 50%, making angel and early-stage investing significantly more tax-efficient."
+    ]
+  },
+  {
+    "id": "fb_29",
+    "headline": "Thames Water Restructuring: Ofwat Approves Emergency £3B Capital Injection Plan",
+    "source": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news",
+    "category": "London & UK",
+    "timestamp": "3h ago",
+    "readTimeMinutes": 4,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Broaden your perspective",
+    "relevanceGoals": [
+      "financial",
+      "current"
+    ],
+    "summary": [
+      "Water regulator Ofwat has approved Thames Water's emergency restructuring plan, which includes a £3 billion capital injection from a consortium of infrastructure investors led by Macquarie and OMERS, in exchange for a 60% equity stake and governance reforms including an independent board majority.",
+      "The plan mandates that 85% of the new capital be directed toward infrastructure upgrades including the £1.6 billion Tideway super sewer completion, elimination of 90% of sewage overflow events by 2030, and replacement of 2,500km of Victorian-era lead piping across Greater London.",
+      "Customer bills are expected to rise by approximately £94 per year (an 18% increase) phased over five years, with Ofwat requiring Thames Water to establish a £200M hardship fund providing automatic bill reductions for households receiving Universal Credit."
+    ]
+  },
+  {
+    "id": "fb_30",
+    "headline": "Crossrail Elizabeth Line Ridership Surpasses 350M Annual Passengers",
+    "source": "CityAM",
+    "sourceUrl": "https://www.cityam.com",
+    "category": "London & UK",
+    "timestamp": "6h ago",
+    "readTimeMinutes": 3,
+    "image": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "current",
+      "general"
+    ],
+    "summary": [
+      "The Elizabeth Line has recorded 350 million passenger journeys in its second full year of operation, exceeding TfL's initial projections by 22% and making it the third-busiest railway in the UK behind the combined Southern and Thameslink networks.",
+      "Peak ridership data shows that the line has fundamentally reshaped London's commuting patterns, with Canary Wharf station seeing a 40% increase in footfall and previously underserved stations like Custom House and Abbey Wood experiencing property value uplifts of 25–35% since opening.",
+      "TfL is now studying the feasibility of increasing peak-hour frequency from 24 to 30 trains per hour by 2027, which would require software upgrades to the Alstom Urbalis 400 signalling system and additional Class 345 rolling stock from Bombardier's Derby factory."
+    ]
+  },
+  {
+    "id": "hn_48673671",
+    "headline": "Show HN: I made Google Trends for Hacker News by indexing 18 years of comments",
+    "source": "hackernewstrends.com",
+    "sourceUrl": "https://hackernewstrends.com",
+    "category": "Deep Tech & AI",
+    "timestamp": "2h ago",
+    "publishedAt": "2026-06-25T14:08:55.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://hackernewstrends.com/opengraph-image?72011d0134607af3",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Show HN: I made Google Trends for Hacker News by indexing 18 years of comments"
+    ]
+  },
+  {
+    "id": "hn_48675717",
+    "headline": "Deno 2.9",
+    "source": "deno.com",
+    "sourceUrl": "https://deno.com/blog/v2.9",
+    "category": "Deep Tech & AI",
+    "timestamp": "35m ago",
+    "publishedAt": "2026-06-25T16:22:55.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://deno.com/blog/v2.9/og.webp",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Deno 2.9"
+    ]
+  },
+  {
+    "id": "hn_48674446",
+    "headline": "Ford rehires 350 engineers after AI fails to preserve expertise or train juniors",
+    "source": "bloomberg.com",
+    "sourceUrl": "https://www.bloomberg.com/news/articles/2026-06-25/ford-has-been-rehiring-quality-inspectors-after-ai-fell-short",
+    "category": "Deep Tech & AI",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-25T14:58:50.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Ford rehires 350 engineers after AI fails to preserve expertise or train juniors"
+    ]
+  },
+  {
+    "id": "hn_48673825",
+    "headline": "Zig's New BitCast Semantics and LLVM Back End Improvements",
+    "source": "ziglang.org",
+    "sourceUrl": "https://ziglang.org/devlog/2026/#2026-06-25",
+    "category": "Deep Tech & AI",
+    "timestamp": "2h ago",
+    "publishedAt": "2026-06-25T14:19:28.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Zig's New BitCast Semantics and LLVM Back End Improvements"
+    ]
+  },
+  {
+    "id": "hn_48657049",
+    "headline": "You can't unit test for taste",
+    "source": "dev.karltryggvason.com",
+    "sourceUrl": "https://dev.karltryggvason.com/you-cant-unit-test-for-taste/",
+    "category": "Deep Tech & AI",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-24T08:54:12.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "You can't unit test for taste"
+    ]
+  },
+  {
+    "id": "hn_48674096",
+    "headline": "Apple increases MacBook and iPad prices by 20%",
+    "source": "ft.com",
+    "sourceUrl": "https://www.ft.com/content/0f067265-2baf-4b6e-8fb2-ed56daef6f3c",
+    "category": "Deep Tech & AI",
+    "timestamp": "2h ago",
+    "publishedAt": "2026-06-25T14:37:15.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Apple increases MacBook and iPad prices by 20%"
+    ]
+  },
+  {
+    "id": "hn_48669534",
+    "headline": "Half-Life 2 in a Browser",
+    "source": "hl2.slqnt.dev",
+    "sourceUrl": "https://hl2.slqnt.dev/",
+    "category": "Deep Tech & AI",
+    "timestamp": "10h ago",
+    "publishedAt": "2026-06-25T06:00:04.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Half-Life 2 in a Browser"
+    ]
+  },
+  {
+    "id": "hn_48631302",
+    "headline": "Tw-fade: pure CSS scroll-driven edge masking",
+    "source": "pete.design",
+    "sourceUrl": "https://pete.design/tw-fade",
+    "category": "Deep Tech & AI",
+    "timestamp": "3d ago",
+    "publishedAt": "2026-06-22T15:12:36.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://pete.design/tw-fade/og-image.png",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Tw-fade: pure CSS scroll-driven edge masking"
+    ]
+  },
+  {
+    "id": "hn_48664814",
+    "headline": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
+    "source": "reuters.com",
+    "sourceUrl": "https://www.reuters.com/world/china/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities-2026-06-24/",
+    "category": "Deep Tech & AI",
+    "timestamp": "21h ago",
+    "publishedAt": "2026-06-24T19:48:01.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Anthropic says Alibaba illicitly extracted Claude AI model capabilities"
+    ]
+  },
+  {
+    "id": "hn_48671886",
+    "headline": "Show HN: Turn native language audio into flashcards and shadowing practice",
+    "source": "lingochunk.com",
+    "sourceUrl": "https://lingochunk.com/try",
+    "category": "Deep Tech & AI",
+    "timestamp": "5h ago",
+    "publishedAt": "2026-06-25T11:29:13.000Z",
+    "readTimeMinutes": 4,
+    "image": "/social/og-image.png",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Show HN: Turn native language audio into flashcards and shadowing practice",
+      "Here is a tool I built initially for myself to help with my German and Greek language studies.",
+      "It started as a hack for creating Anki cards from native language audio."
+    ]
+  },
+  {
+    "id": "hn_48675369",
+    "headline": "Windows 10 quietly gets one more year of support and updates",
+    "source": "neowin.net",
+    "sourceUrl": "https://www.neowin.net/news/windows-10-quietly-gets-one-more-year-of-support-and-updates/",
+    "category": "Deep Tech & AI",
+    "timestamp": "58m ago",
+    "publishedAt": "2026-06-25T15:59:54.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://cdn.neowin.com/news/images/uploaded/2025/06/1750766875_windows_10_story.webp",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Windows 10 quietly gets one more year of support and updates"
+    ]
+  },
+  {
+    "id": "hn_48671468",
+    "headline": "LastPass notifies users of yet another data breach",
+    "source": "9to5mac.com",
+    "sourceUrl": "https://9to5mac.com/2026/06/23/lastpass-notifies-users-of-yet-another-data-breach/",
+    "category": "Deep Tech & AI",
+    "timestamp": "6h ago",
+    "publishedAt": "2026-06-25T10:28:16.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://i0.wp.com/9to5mac.com/wp-content/uploads/sites/6/2024/03/lastpass-outage.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "LastPass notifies users of yet another data breach"
+    ]
+  },
+  {
+    "id": "hn_48663324",
+    "headline": "OpenAI unveils its first custom chip, built by Broadcom",
+    "source": "techcrunch.com",
+    "sourceUrl": "https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/",
+    "category": "Deep Tech & AI",
+    "timestamp": "23h ago",
+    "publishedAt": "2026-06-24T17:47:00.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://techcrunch.com/wp-content/uploads/2026/06/Screenshot-2026-06-24-at-9.49.59-AM.jpg?resize=1200,670",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "OpenAI unveils its first custom chip, built by Broadcom",
+      "Announcement: https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;openai-broadcom-jalapeno-inference-...https:&#x2F;&#x2F;decrypt.co&#x2F;371971&#x2F;openai-broadcom-jalapeno-first-cus...https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;06&#x2F;24&#x2F;tech&#x2F;openai-broadcom-jalapeno..."
+    ]
+  },
+  {
+    "id": "hn_48672506",
+    "headline": "SoftBank 2026 AGM [pdf]",
+    "source": "group.softbank",
+    "sourceUrl": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2026/shareholders-meeting_46_05_en.pdf",
+    "category": "Deep Tech & AI",
+    "timestamp": "4h ago",
+    "publishedAt": "2026-06-25T12:42:55.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "SoftBank 2026 AGM [pdf]"
+    ]
+  },
+  {
+    "id": "hn_48669932",
+    "headline": "Wikipedia Workers in Britain set global first by seeking union recognition",
+    "source": "utaw.tech",
+    "sourceUrl": "https://utaw.tech/news/wikipedia-recognition",
+    "category": "Deep Tech & AI",
+    "timestamp": "9h ago",
+    "publishedAt": "2026-06-25T07:02:37.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Wikipedia Workers in Britain set global first by seeking union recognition"
+    ]
+  },
+  {
+    "id": "rss_x9r3nh",
+    "headline": "ClickFix distributing Vidar Stealer via WordPress targeting Australian infrastructure",
+    "source": "ASD Advisories",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/clickfix-distributing-vidar-stealer-via-wordpress-targeting-australian-infrastructure",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.002Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official advisory",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "Threat actors are targeting Australian networks with a social engineering technique, ClickFix, to distribute malware through compromised WordPress websites.",
+      "This advisory provides an overview of the activity, an assessment of the threat, observed indicators, detections and recommended mitigations."
+    ]
+  },
+  {
+    "id": "rss_fchw1e",
+    "headline": "Defending against China-nexus covert networks of compromised devices",
+    "source": "ASD Advisories",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/defending-against-china-nexus-covert-networks-of-compromised-devices",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.003Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official advisory",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "This advisory outlines the shift in tactics, techniques and procedures used by China-nexus cyber actors to target organisations, as well as recommended mitigations."
+    ]
+  },
+  {
+    "id": "rss_32fepj",
+    "headline": "Russian GRU targeting Western logistics entities and technology companies",
+    "source": "ASD Advisories",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/russian-gru-targeting-western-logistics-entities-and-technology-companies",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.004Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official advisory",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "This joint cybersecurity advisory (CSA) highlights a Russian state-sponsored cyber campaign targeting Western logistics entities and technology companies."
+    ]
+  },
+  {
+    "id": "rss_75vte8",
+    "headline": "CRITICAL ALERT: Reported widespread credential exposure affecting Fortinet Firewalls and VPN Gateways",
+    "source": "ASD Alerts",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/Reported-widespread-credential-exposure-affecting-Fortinet-Firewalls-and-VPN-Gateways",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.035Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official alert",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of public reporting of a malicious campaign against Fortinet Firewalls and VPN Gateways"
+    ]
+  },
+  {
+    "id": "rss_xhyxmy",
+    "headline": "CRITICAL ALERT: Active exploitation of cPanel/WHM critical vulnerability",
+    "source": "ASD Alerts",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/active-exploitation-of-cpanel-whm-critical-vulnerability",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.035Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official alert",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of exploitation of a vulnerability affecting the cPanel/ WebHost Manager (CVE-2026-4194) administration control interfaces for website and server management.",
+      "This vulnerability has received a CVSS4.0 base score of 9.3."
+    ]
+  },
+  {
+    "id": "rss_r5lzup",
+    "headline": "HIGH ALERT: New steps for organisations running Cisco Firepower and Secure Firewall products",
+    "source": "ASD Alerts",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/new-steps-for-organisations-running-cisco-firepower-and-secure-firewall-products",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.035Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official alert",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "ASD partners CISA and NCSC have identified new malware affecting Cisco Firepower and Secure Firewall products."
+    ]
+  },
+  {
+    "id": "rss_ipfn8x",
+    "headline": "HIGH ALERT: Ongoing targeting of online code repositories",
+    "source": "ASD Alerts",
+    "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/ongoing-targeting-of-online-code-repositories",
+    "category": "Defense & Cyber Intel",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-25T16:59:02.035Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Official alert",
+    "relevanceGoals": [
+      "security",
+      "career"
+    ],
+    "summary": [
+      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of increased targeting of online code repositories, with threat actors employing various tactics to scan for and extract secrets, access private code bases, and modify packages to infect users.",
+      "The ASD’s ACSC does not have information to indicate that a specific industry or sector is being targeted, with this advisory providing general awareness of an observed increase in activity."
+    ]
+  },
+  {
+    "id": "rss_mm10po",
+    "headline": "Tirupati police detain intruder for threatening staff, students",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/tirupati-police-detain-intruder-after-panic-erupts-at-school/article71146588.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "9m ago",
+    "publishedAt": "2026-06-25T16:49:29.000Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "The incident happened at Sri Vijetha school in city’s Akkarampalli locality, where from Badvel town in Kadapa district, now living in Mysuru, reportedly entered the premises in the pretext of enquiring details about admission and fee structure"
+    ]
+  },
+  {
+    "id": "rss_cgyrk1",
+    "headline": "Kolkata warehouse collapse death toll climbs to 11; CM orders audit of building plans",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/cities/kolkata/five-arrested-fir-registered-in-taratala-warehouse-accident/article71144671.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "9m ago",
+    "publishedAt": "2026-06-25T16:49:23.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/bcwjtq/article71144703.ece/alternates/LANDSCAPE_1200/TH24-Shiv-SahayG0RG5JNGE.6.jpg.jpg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Chief Minister Suvendu Adhikari announces compensation of ₹10 lakh to the next of kin of the deceased and ₹1 lakh to the injured; an FIR has been registered and five persons arrested"
+    ]
+  },
+  {
+    "id": "rss_g0r4x8",
+    "headline": "Soon, transit air travellers can skip immigration at connecting airports",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/soon-transit-air-travellers-can-skip-immigration-at-connecting-airports/article71147050.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "9m ago",
+    "publishedAt": "2026-06-25T16:49:18.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://th-i.thgim.com/public/incoming/41yqrd/article71147539.ece/alternates/LANDSCAPE_1200/PTI06_25_2026_000147B.jpg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Civil Aviation Minister K.",
+      "Rammohan Naidu launches a facility for transit passengers to complete immigration formalities at their origin airport.",
+      "Now introduced at Varanasi airport, the facility will be available in six more airports in six weeks, he says"
+    ]
+  },
+  {
+    "id": "rss_lrj8mb",
+    "headline": "I prefer solutions over disputes, says Telangana CM on river water sharing issues with Karnataka and AP",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/telangana/i-prefer-solutions-over-disputes-says-telangana-cm-on-river-water-sharing-issues-with-karnataka-and-ap/article71145509.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "11m ago",
+    "publishedAt": "2026-06-25T16:47:55.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/kmalxa/article71145564.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-06-25%20at%201.26.50%20PM.jpeg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Central Govt decides to constitute a high level committee to resolve water sharing problems between the three southern States — Telangana, Andhra Pradesh and Karnataka"
+    ]
+  },
+  {
+    "id": "rss_povwtq",
+    "headline": "DMK govt.’s work in Electricity Dept. ‘conveniently ignored’ in White Paper: Senthilbalaji",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/dmk-govts-work-in-electricity-dept-conveniently-ignored-in-white-paper-senthilbalaji/article71147122.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "15m ago",
+    "publishedAt": "2026-06-25T16:43:46.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/36qkwg/article71147520.ece/alternates/LANDSCAPE_1200/PTI03_14_2025_000098A.jpg",
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Though the demand kept rising over the past five years, we provided uninterrupted and uniform supply, says former Electricity Minister"
+    ]
+  },
+  {
+    "id": "rss_ek2wnt",
+    "headline": "Tamil Nadu Government Order on free dhotis for Pongal distribution to be issued soon",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Coimbatore/tamil-nadu-government-order-on-free-dhotis-for-pongal-distribution-to-be-issued-soon/article71146170.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "45m ago",
+    "publishedAt": "2026-06-25T16:13:10.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/nbt6mp/article71146749.ece/alternates/LANDSCAPE_1200/2085_25_6_2026_17_43_40_1_VIJAYBALAJI6.JPG",
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Revenue Department will take a call on increasing the number of sarees and dhotis to be produced, says Minister for Handlooms, Textiles and Khadi M.",
+      "Vijay Balaji"
+    ]
+  },
+  {
+    "id": "rss_an9w23",
+    "headline": "Police seize 4 kg ganja in Villupuram, two held",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/police-seize-4-kg-ganja-in-villupuram-two-held/article71146047.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-25T15:13:02.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Police seize 4 kg ganja in Villupuram, two held"
+    ]
+  },
+  {
+    "id": "rss_tr00au",
+    "headline": "Farmers federation urges T.N. government to continue ‘Farmer Official Link 2.0’ scheme",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/farmers-federation-urges-government-to-continue-farmer-official-link-20-scheme/article71145059.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "2h ago",
+    "publishedAt": "2026-06-25T14:46:12.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Farmers federation urges T.N. government to continue ‘Farmer Official Link 2.0’ scheme"
+    ]
+  },
+  {
+    "id": "rss_6fzu83",
+    "headline": "Amazon CEO meets PM Modi; announces plans to invest additional $13 billion in India on cloud, AI",
+    "source": "The Hindu · Tech",
+    "sourceUrl": "https://www.thehindu.com/business/Industry/amazon-ceo-andy-jassy-meets-pm-modi-investments-2030-india-ai-cloud/article71145559.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "5h ago",
+    "publishedAt": "2026-06-25T11:14:59.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/q16ebs/article71145563.ece/alternates/LANDSCAPE_1200/HLpQC_wbEAAqvTK.jpg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Andy Jassy said the e-commerce giant plans to support 3.8 million jobs by 2030"
+    ]
+  },
+  {
+    "id": "rss_exqyy8",
+    "headline": "Activision shareholders reach $250 million settlement over Microsoft buyout",
+    "source": "The Hindu · Tech",
+    "sourceUrl": "https://www.thehindu.com/sci-tech/technology/activision-shareholders-reach-250-million-settlement-over-microsoft-buyout/article71020021.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "5h ago",
+    "publishedAt": "2026-06-25T11:00:45.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://th-i.thgim.com/public/incoming/uhqt3a/article71020025.ece/alternates/LANDSCAPE_1200/2025-10-03T160309Z_1884965366_RC2Q1S92ZL0U_RTRMADP_3_MICROSOFT-ACTIVISION-BLIZZARD-SHAREHOLDER-LAWSUIT.JPG",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Shareholders ‌in the maker of the “Call of Duty” video game, led by Swedish ‌pension fund Sjunde ​AP-Fonden, accused former Activision Blizzard executives including ⁠Chief Executive Bobby Kotick of breaching their fiduciary duties"
+    ]
+  },
+  {
+    "id": "rss_tfhu0s",
+    "headline": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
+    "source": "The Hindu · Tech",
+    "sourceUrl": "https://www.thehindu.com/sci-tech/technology/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities/article71144688.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "7h ago",
+    "publishedAt": "2026-06-25T09:40:05.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/wpz9x9/article71144687.ece/alternates/LANDSCAPE_1200/2026-06-23T212648Z_556955314_RC2UNLAO3KK3_RTRMADP_3_USA-ANTHROPIC-LAWSUIT.JPG",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Anthropic said distillation is a way to help accelerate China’s ability to ‌reach ⁠Anthropic’s advanced Mythos Preview capabilities"
+    ]
+  },
+  {
+    "id": "rss_jbrahv",
+    "headline": "UK and Switzerland record hottest ever June day as health emergencies surge in Europe",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/jun/25/highest-june-minimum-temperature-record-broken-cardiff-savage-heatwave-continues",
+    "category": "London & UK",
+    "timestamp": "8m ago",
+    "publishedAt": "2026-06-25T16:50:08.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/e5a0b134c2f79a080eeefd252497e8eabbb43d45/1506_1117_4862_3894/master/4862.jpg?width=140&quality=85&auto=format&fit=max&s=03ebd5747121e014b3cefbd421863f97",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Temperatures linked to third child’s death in France, where three-quarters of country is under extreme heat alert Europe live – latest updates The UK and Switzerland both recorded the hottest-ever June temperatures on Thursday, while brutally hot conditions supercharged by the climate crisis were linked to the death of a third toddler in France and a sharp rise in medical emergencies across Europe.",
+      "The UK’s new provisional high of 36.4C (97.5F), recorded in Yeovilton, Somerset, surpassed Wednesday’s June record of 36.1C in Gosport, Hampshire, which had beaten the previous peak of 35.6C set in Southampton in 1976.",
+      "Continue reading..."
+    ]
+  },
+  {
+    "id": "rss_6a2ibg",
+    "headline": "Extreme heat grips Europe as UK hits new June record, France shuts down nuclear reactors and deaths rise across continent – live",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/world/live/2026/jun/25/europe-heatwave-uk-italy-france-record-temperature-latest-news-updates",
+    "category": "London & UK",
+    "timestamp": "11m ago",
+    "publishedAt": "2026-06-25T16:47:29.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/b9f9041fc382d31a7878fcbcdac1e04f09b9e47f/305_0_5884_4706/master/5884.jpg?width=140&quality=85&auto=format&fit=max&s=f58df7b537e444074351123a13ebfff9",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Heatwave-related deaths climb in Spain, Italy and France as continent battles another day of extreme temperatures Farryn Stock Over in the UK, South East Water has announced a temporary hosepipe ban in Kent amid growing strain from the ongoing heatwave (31C today, 33C tomorrow).",
+      "“To safeguard that shared supply and prevent any homes from facing a sudden loss of water, we sadly need to ask our communities to not use their hosepipes immediately.",
+      "We are deeply sorry for the disruption this causes, and we are incredibly grateful to everyone helping us protect Kent’s water.” Continue reading..."
+    ]
+  },
+  {
+    "id": "rss_tss552",
+    "headline": "Burnham could become PM on 17 July based on Labour leadership contest timetable – as it happened",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/politics/live/2026/jun/25/andy-burnham-rachel-reeves-keir-starmer-uk-politics-latest-news-updates",
+    "category": "London & UK",
+    "timestamp": "23m ago",
+    "publishedAt": "2026-06-25T16:35:54.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/ee5e29adad7546123929dd5f156720461349e890/0_517_2456_1965/master/2456.jpg?width=140&quality=85&auto=format&fit=max&s=2e5c9646cb46f822fc5b5113f85d75f5",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "The former Manchester mayor could be installed as prime minister in weeks if no other MP puts themselves forward In her Q&amp;A this morning Rachel Reeves , the chancellor, confirmed that she wants the government to approve the licences for the Rosebank and Jackdaw oil and gas fields in the North Sea.",
+      "She said: I’ve been very clear that I think that the North Sea is a crucial asset for the UK, and that oil and gas will be an important part of our energy mix for years to come.",
+      "And I’m very keen to make sure that we use that resource, to ensure our energy security."
+    ]
+  },
+  {
+    "id": "rss_bo45ng",
+    "headline": "Unison chief endorses Ed Milband for chancellor under a Burnham government",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/politics/2026/jun/25/unison-endorses-ed-milband-chancellor-andy-burnham-government",
+    "category": "London & UK",
+    "timestamp": "58m ago",
+    "publishedAt": "2026-06-25T16:00:53.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/5fd7dedbeded9d2f511837cabc63941c8fc52f3a/203_0_2023_1619/master/2023.jpg?width=140&quality=85&auto=format&fit=max&s=080d4fa4033df67761c0a3cd512eec3b",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Exclusive: head of trade union backs energy secretary to replace Rachel Reeves, but two other big unions are opposed UK politics live – latest updates The boss of Britain’s biggest trade union has endorsed Ed Miliband for chancellor, as the race to take over the Treasury under a potential Andy Burnham government intensifies.",
+      "Andrea Egan, the general secretary of Unison, has backed the energy secretary, who is one of two frontrunners to replace Rachel Reeves in No 11, but who is being opposed by two other large unions – GMB and Unite.",
+      "Continue reading..."
+    ]
+  },
+  {
+    "id": "rss_s419hk",
+    "headline": "Polanski and unions warn Burnham against backsliding on climate action",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/politics/2026/jun/25/backsliding-on-climate-would-drive-labour-into-obscurity-zack-polanski-says",
+    "category": "London & UK",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-25T15:57:58.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/9294095fe579f3f87f342b72888b3d30e858977b/383_0_3352_2681/master/3352.jpg?width=140&quality=85&auto=format&fit=max&s=40dc5c776d5d49e1943acd912b05ba55",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Debate in Labour and union movement over climate commitments as many call for Burnham not to allow drilling in North Sea Analysis: ‘Act on the evidence outside the window’: Andy Burnham urged to stick to net zero targets if he becomes PM Backsliding on climate action would drive the Labour party into political obscurity, Zack Polanski has warned, as trade union leaders said more drilling in the North Sea would not help UK workers.",
+      "The Green party leader, speaking to the Guardian as searing heat swept the country for the second time this year, urged Andy Burnham – widely expected to be the UK’s next prime minister – to be bold on climate justice.",
+      "He said any move to water down the party’s commitments would have dire consequences at the ballot box."
+    ]
+  },
+  {
+    "id": "rss_xjcs2m",
+    "headline": "US opens second federal investigation of deadly Tesla crash into Texas home",
+    "source": "The Guardian · Tech",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/texas-tesla-car-crash-investigation",
+    "category": "London & UK",
+    "timestamp": "19h ago",
+    "publishedAt": "2026-06-24T21:03:24.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://i.guim.co.uk/img/media/1057b3b3401dddbf20b9854cd05f7a0ea06db54b/0_303_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=fd3b0336e3c06525f575c2ec48fe279d",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Driver told authorities he had driver-assistance technology engaged before crash that killed 76-year-old Martha Avila The US government has opened a second federal investigation into a recent crash of a Tesla that reportedly had driver-assistance technology engaged, struck a Texas home and killed a resident.",
+      "Meanwhile, the family of Martha Avila, the 76-year-old resident who was killed, has sued over the wreck .",
+      "Continue reading..."
+    ]
+  },
+  {
+    "id": "rss_wfss52",
+    "headline": "Elon Musk loses trillionaire status as SpaceX and Tesla stock drops",
+    "source": "The Guardian · Tech",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/elon-musk-trillionaire-spacex",
+    "category": "London & UK",
+    "timestamp": "20h ago",
+    "publishedAt": "2026-06-24T20:02:33.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/986bcd4fd2551417fe3e33636de8d36db6dab448/127_0_1266_1013/master/1266.jpg?width=140&quality=85&auto=format&fit=max&s=b038c2ca484165f134151772ef63a239",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Falling shares push tech mogul back down to billionaire ranks after SpaceX IPO made him world’s first trillionaire Elon Musk was no longer a trillionaire by the time markets closed on Wednesday.",
+      "Plunging shares in Tesla and SpaceX dragged the tech magnate down to billionaire status.",
+      "As of 4pm ET, Forbes listed Musk’s net worth as $970.2bn."
+    ]
+  },
+  {
+    "id": "rss_njpwm7",
+    "headline": "AI helps read papyrus scroll burnt to crisp during Vesuvius eruption",
+    "source": "The Guardian · Tech",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/ai-read-papyrus-scroll-burnt-vesuvius-eruption",
+    "category": "London & UK",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-24T15:48:44.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/749d850b8586ad4f3f041fa8e09bfb555be5f1aa/101_0_4373_3498/master/4373.jpg?width=140&quality=85&auto=format&fit=max&s=d2477d12b75d822b6bd28d6f394010c6",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Previously hidden text revealed without unrolling scroll discusses stoic philosophy on ethics, art and human behaviour The surviving part of an ancient scroll that was burnt to a crisp when Mount Vesuvius erupted nearly 2,000 years ago has been virtually unwrapped and read with help from artificial intelligence.",
+      "Researchers uncovered 20 columns of previously hidden text covering more than a metre of charred papyrus without physically unrolling the scroll.",
+      "The work discusses stoic philosophy on ethics, art and human behaviour and dates to the second or late-third century BC."
+    ]
+  },
+  {
+    "id": "rss_3toqgg",
+    "headline": "The Best Prime Day Fitness Deals, According to Our Editors",
+    "source": "Men's Health",
+    "sourceUrl": "https://www.menshealth.com/fitness/a70626969/best-fitness-deals-2026/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "16m ago",
+    "publishedAt": "2026-06-25T16:43:00.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://hips.hearstapps.com/hmg-prod/images/e356010a-a1c8-470a-9009-e508182dac2e.jpg",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Take up to nearly 50% off home gym equipment, smart tech, workout apparel, and more."
+    ]
+  },
+  {
+    "id": "rss_nzdxyt",
+    "headline": "One of the Most Durable Garmin Watches on Our Roster Is $150 Off for Prime Day",
+    "source": "Men's Health",
+    "sourceUrl": "https://www.menshealth.com/technology-gear/a71727967/garmin-instinct-3-prime-day-deal-2026/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "17m ago",
+    "publishedAt": "2026-06-25T16:41:05.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://hips.hearstapps.com/hmg-prod/images/7a511bfc-b285-4f44-b1b5-4fd11c400bd7.png",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "The Garmin Instinct 3 outlasted 21 days of brutal testing on a single charge.",
+      "Don’t sleep on this 33% discount."
+    ]
+  },
+  {
+    "id": "rss_47zjzk",
+    "headline": "The 30+ Best Amazon Prime Day Tech Sales to Shop Before It Ends Friday",
+    "source": "Men's Health",
+    "sourceUrl": "https://www.menshealth.com/technology-gear/a71535406/best-prime-day-tech-sales-2026/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-25T15:29:00.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://hips.hearstapps.com/hmg-prod/images/a282842c-6573-43a3-8a14-5f33a8bcca01.jpg",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "As selected by our gear, fitness, and tech editors."
+    ]
+  },
+  {
+    "id": "rss_vn0i7h",
+    "headline": "USMNT Advances to 2026 World Cup Knockout Round, Faces Unique Travel Challenges Ahead",
+    "source": "Men's Journal",
+    "sourceUrl": "https://www.mensjournal.com/health/usmnt-world-cup-2026-cruising-into-knockout-round-fifa-doctor-predicts-bigger-battle-ahead",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "34m ago",
+    "publishedAt": "2026-06-25T16:24:45.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjMzMzA0/usa-v-paraguay-group-d---fifa-world-cup-2026.jpg?profile=rss",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Winning games is only part of the battle at the World Cup."
+    ]
+  },
+  {
+    "id": "rss_fwmfa",
+    "headline": "Merrell's Waterproof Moab Speed 2 Tactical Hiking Boots Are Nearly 60% Off Right Now",
+    "source": "Men's Journal",
+    "sourceUrl": "https://www.mensjournal.com/shopping/merrell-moab-speed-2-mid-tactical-waterproof-boots-sale",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "44m ago",
+    "publishedAt": "2026-06-25T16:15:00.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMDAzOTA0/merrell-logo-on-a-trail-running-shoe.jpg?profile=rss&x=49&y=46",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Everyone from hikers to special forces operators uses these and loves them."
+    ]
+  },
+  {
+    "id": "rss_84v6z",
+    "headline": "Lionel Richie Cuts Concert Short, Hospitalized After Feeling ‘Dizzy’ on Stage",
+    "source": "Men's Journal",
+    "sourceUrl": "https://www.mensjournal.com/entertainment/lionel-richie-concert-hospitalized",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "50m ago",
+    "publishedAt": "2026-06-25T16:08:36.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjMzMzkx/music-legend-and-acrisure-brand-ambassador-lionel-richie-headlines-acrisure-amphitheater-opening-concert.jpg?profile=rss&x=53&y=25",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Lionel Richie was taken to the hospital on June 24, after abruptly ending a concert early, moments after telling the crowd he was “feeling dizzy.” About 55 minutes into his show at the Grand Casino Arena in St.",
+      "Paul, Minnesota on Wednesday night, the 77-year-old singer took a seat while performing ..."
+    ]
+  },
+  {
+    "id": "rss_8be9eq",
+    "headline": "The Best Smith Machine for Your Home Gym in 2025",
+    "source": "Breaking Muscle",
+    "sourceUrl": "https://breakingmuscle.com/best-smith-machine/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "477d ago",
+    "publishedAt": "2025-03-04T17:31:38.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://breakingmuscle.com/wp-content/uploads/2025/03/force-usa-g15.webp",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Other than the almighty treadmill, there may not be a piece of equipment more synonymous with commercial gyms than the Smith machine.",
+      "Boasting tremendous versatility and functionality, this muscle-building tool is popular among lifters of all experience levels.&#160; However, you don’t need a gym membership to enjoy its benefits.",
+      "While it may have not been a home gym..."
+    ]
+  },
+  {
+    "id": "rss_g8enar",
+    "headline": "The Strongest Pre-Workout Powders to Fuel Your Training in 2025",
+    "source": "Breaking Muscle",
+    "sourceUrl": "https://breakingmuscle.com/strongest-pre-workout/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "478d ago",
+    "publishedAt": "2025-03-03T21:26:59.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://breakingmuscle.com/wp-content/uploads/2023/07/transparent-labs-bulk-black.webp",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Whether you’re starting your fitness journey or you’re a weightlifting junkie, there are several supplements that should be staples in your stack.",
+      "As a certified personal trainer and nutrition coach, I’d put a high-quality whey protein powder and one of the best creatines at the top.&#160; Not far behind would be another supplement that can help you achieve...",
+      "The post The Strongest Pre-Workout Powders to Fuel Your Training in 2025 appeared first on Breaking Muscle ."
+    ]
+  },
+  {
+    "id": "rss_f58tzx",
+    "headline": "The Best Creatine Supplements for Men for Muscle Growth and Enhanced Recovery",
+    "source": "Breaking Muscle",
+    "sourceUrl": "https://breakingmuscle.com/best-creatine-for-men/",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "479d ago",
+    "publishedAt": "2025-03-03T16:00:00.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://breakingmuscle.com/wp-content/uploads/2023/05/Transparent-Labs-Creatine-HMB.webp",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Creatine is a popular muscle-building supplement, and for good reason.",
+      "It’s one of the most research-backed supplements for muscle growth and recovery.",
+      "While some people associate creatine with weightlifters or bodybuilders, it’s a great supplement for anyone looking to build muscle, enhance their performance, and promote better recovery.&#160; There are tons of creatine supplements on the market, including..."
+    ]
+  },
+  {
+    "id": "rss_wnkpm0",
+    "headline": "You be the judge: my partner doesn’t like me telling him he has food in his beard. Should I stop?",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/jun/25/you-be-the-judge-partner-food-beard",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "9h ago",
+    "publishedAt": "2026-06-25T07:00:07.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://i.guim.co.uk/img/media/a21a079a28af7d62f020e1ee92b35ef53e93ae9b/0_0_1621_1297/master/1621.jpg?width=140&quality=85&auto=format&fit=max&s=74140fcfa5069934c0cb1ce4555b1f7e",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Annabel is embarrassed when she spots crumbs in Teddy’s facial hair, but he finds her nudges shaming.",
+      "Who is being prickly?",
+      "You decide • Find out how to get a disagreement settled or become a juror I don’t want to get his food on my face when I kiss him, and I don’t want him looking silly in public Continue reading..."
+    ]
+  },
+  {
+    "id": "rss_b5shj9",
+    "headline": "Art trails, swimming spots and punt safaris, all easily accessible from Cambridge’s new train station",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/25/cambridge-south-new-train-station",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "10h ago",
+    "publishedAt": "2026-06-25T06:00:06.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/ecba30e808179cbae3dba9048d7e563c9871ad88/556_0_4336_3468/master/4336.jpg?width=140&quality=85&auto=format&fit=max&s=51016186bd657e057565c1fa29ce8d2a",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "With Cambridge South about to welcome its first passengers, it’s an ideal time to explore some of the university city’s lesser-known treasures on foot or by public transport Flat fields of poppies and ox-eye daisies stretch out to a wide horizon.",
+      "There are butterflies, vetches, salad burnet.",
+      "Skylarks sing overhead and a cuckoo calls from the trees near the river."
+    ]
+  },
+  {
+    "id": "rss_jz7wn1",
+    "headline": "Be an ambassador for the ocean – why the Great Barrier Reef’s future depends on responsible tourists",
+    "source": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/discover-tropical-north-queensland/2026/jun/05/how-tourists-can-help-protect-the-great-barrier-reef",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "20d ago",
+    "publishedAt": "2026-06-05T15:27:48.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/c0131c4af61e646f657f5d78af71cc0ee45b5185/164_0_1069_855/master/1069.jpg?width=140&quality=85&auto=format&fit=max&s=863f29a7085a3d4e3e59d6ca182d912d",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Tropical North Queensland is home to two extraordinary ecosystems side by side.",
+      "Expect unbelievable wildernesses, ancient cultures and the privilege of realising your visit is protecting their future.",
+      "Here’s everything you need to know Covering an area of about 350,000 sq km along Australia’s Queensland coastline , the Great Barrier Reef is the world’s largest coral reef system and living structure – so vast that it’s visible from space."
+    ]
+  },
+  {
+    "id": "rss_xasuf",
+    "headline": "Ice, ice, baby: four fab frozen desserts, from fruit splits to semifreddos",
+    "source": "Guardian Food",
+    "sourceUrl": "https://www.theguardian.com/food/2026/jun/25/frozen-desserts-fruit-splits-mint-semifreddos-pistachio-ice-cream-hojicha-icebox-cake-recipes",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "5h ago",
+    "publishedAt": "2026-06-25T11:00:12.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/5c7018b5abf887d93628a8c2043af6100ae7d168/388_2410_4925_3937/master/4925.jpg?width=140&quality=85&auto=format&fit=max&s=296a419cbc0d27c821d81cae8a7d27a9",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Beat the heat with pistachio sammies, fruit lollies, mint chocolate semifreddo and green-tea ice-box cake During a recent traffic jam, on a day so hot it felt stagnant and seemingly eternal, I found myself in a private reverie of superiority.",
+      "My fellow drivers, slumped in their baking metal shells, were observers to my good fortune: a homemade blackcurrant and white peach ice lolly – sharp and fruity, with a delicate almond flavour (the result of having used slightly underripe peaches) – plucked from the freezer in a rare moment of foresight.",
+      "I licked it with the conviction that it was the only object of desire between Elephant and Castle and Acton Central in London."
+    ]
+  },
+  {
+    "id": "rss_vamvug",
+    "headline": "Bottoms up! English wine is finally coming into its own",
+    "source": "Guardian Food",
+    "sourceUrl": "https://www.theguardian.com/food/2026/jun/25/bottoms-up-english-wine-finally-coming-into-its-own",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "4h ago",
+    "publishedAt": "2026-06-25T12:00:14.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/e147e06ee7bccbf3be45366405ddd5c3991e46d1/549_327_2090_1672/master/2090.jpg?width=140&quality=85&auto=format&fit=max&s=342ca649f6893c148de1e4f9679caac2",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Higher volumes are being produced, so prices are coming down, and there’s a now a whole range of exciting styles to choose from As a fully signed-up member of the Guardian-reading, tofu-eating wokerati , I’m not especially nationalistic, but I’m more than ready to champion our best food and drink traditions.",
+      "We can bask in a long history of winemaking – it dates back certainly to the middle ages and probably even to the Romans – which is now being seriously scaled up: in March, the Food Standards Agency reported that 2025’s English wine production was up 55% on the previous year.",
+      "That, and the exceptional quality of those examples I’ve tasted in the past 12 months, seems reason alone to celebrate this year’s English wine week ."
+    ]
+  },
+  {
+    "id": "rss_fe3f8m",
+    "headline": "The ultimate beach hike: Portugal’s Fishermen’s Trail reveals the Algarve’s wild side",
+    "source": "Guardian Travel",
+    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/24/hiking-walking-holiday-portugal-algarve-fishermens-trail",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "1d ago",
+    "publishedAt": "2026-06-24T06:00:36.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/d9119870be5c529e9478c23cc7781a89f25631c7/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f23facd3a431f06a68f34488772660ea",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "This long-distance coastal trek takes in towering rock faces, isolated beaches and tasty pitstops The fluorescent green gaiters seemed a ridiculous suggestion, but prove a godsend as we plod across the sand.",
+      "“I bet you’re glad I told you to get a pair of these bad boys now, aren’t you?” my friend Luke jokes.",
+      "We’re marching across a wide, crescent-shaped, honeyed beach."
+    ]
+  },
+  {
+    "id": "rss_pid3cm",
+    "headline": "These Smart Glasses Are up to 78% Off for Prime Day",
+    "source": "Lifehacker",
+    "sourceUrl": "https://lifehacker.com/tech/smart-glasses-deals-prime-day-june-24-2026?utm_medium=RSS",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "28m ago",
+    "publishedAt": "2026-06-25T16:30:34.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://lifehacker.com/imagery/articles/01KVV41QPR4FZ48PWARQG942GX/hero-image.png",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Here are the best deals on audio, AI, and display smart glasses for sale right now."
+    ]
+  },
+  {
+    "id": "rss_jism4w",
+    "headline": "The Best Prime Day Deals on Bluetooth Speakers up to 50% Off",
+    "source": "Lifehacker",
+    "sourceUrl": "https://lifehacker.com/tech/bluetooth-speaker-deals-prime-day-2026?utm_medium=RSS",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "35m ago",
+    "publishedAt": "2026-06-25T16:23:46.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://lifehacker.com/imagery/articles/01KVRQF7662B0KG1Y5X5YK7FGW/hero-image.png",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Great deals on portable speakers, AI-powered smart speakers, and more."
+    ]
+  },
+  {
+    "id": "rss_jg6mgd",
+    "headline": "I Think Suunto Fitness Watches Are Way Underrated, and They're Discounted up to 25% Off for Prime Day",
+    "source": "Lifehacker",
+    "sourceUrl": "https://lifehacker.com/health/suunto-run-best-deals-prime-day-2026?utm_medium=RSS",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "59m ago",
+    "publishedAt": "2026-06-25T16:00:00.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://lifehacker.com/imagery/articles/01KVZP0PB6STDFR0GN9E0ND2QG/hero-image.png",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "The Suunto Run is one of my favorites—and there are also deals on the Vertical, Race, and Peak lines too."
+    ]
+  },
+  {
+    "id": "hnr_36142971",
+    "headline": "Historical code from reddit.com",
+    "source": "Reddit via Hacker News",
+    "sourceUrl": "https://github.com/reddit-archive/reddit",
+    "category": "Deep Tech & AI",
+    "timestamp": "1120d ago",
+    "publishedAt": "2023-05-31T19:30:53.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://opengraph.githubassets.com/e97a94396577ac3139553cb6ce405718a06c1eee0bbeabc00fac1894ac602db7/reddit-archive/reddit",
+    "trending": false,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Historical code from reddit.com"
+    ]
+  },
+  {
+    "id": "hnr_37118183",
+    "headline": "Google marked https://old.reddit.com/r/programming/ as unsafe",
+    "source": "Reddit via Hacker News",
+    "sourceUrl": "https://transparencyreport.google.com/safe-browsing/search?url=https:%2F%2Fold.reddit.com%2Fr%2Fprogramming%2F",
+    "category": "Deep Tech & AI",
+    "timestamp": "1046d ago",
+    "publishedAt": "2023-08-14T06:45:40.000Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Google marked https://old.reddit.com/r/programming/ as unsafe"
+    ]
+  },
+  {
+    "id": "hnr_15596253",
+    "headline": "www.reddit.com/etc/passwd",
+    "source": "Reddit via Hacker News",
+    "sourceUrl": "https://www.reddit.com/etc/passwd",
+    "category": "Deep Tech & AI",
+    "timestamp": "3158d ago",
+    "publishedAt": "2017-10-31T20:26:24.000Z",
+    "readTimeMinutes": 3,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Most discussed",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "www.reddit.com/etc/passwd"
+    ]
+  }
+]
