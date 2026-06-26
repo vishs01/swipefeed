@@ -1,11 +1,75 @@
 [
   {
+    "id": "hn_48685677",
+    "headline": "Captcha proves you're human. HATCHA proves you're not",
+    "source": "github.com",
+    "sourceUrl": "https://github.com/mondaycom/HATCHA",
+    "category": "Deep Tech & AI",
+    "timestamp": "26m ago",
+    "publishedAt": "2026-06-26T12:06:17.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://repository-images.githubusercontent.com/1166637261/fe31656d-fd67-46b4-bdd1-f4084470adc7",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "HATCHA ( H yperfast A gent T est for C omputational H euristic A ssessment) is a reverse CAPTCHA that gates access behind challenges trivial for AI agents but painful for humans — large-number multiplication, string reversal, binary decoding, and more. 1.",
+      "Add the API route // app/api/hatcha/[...hatcha]/route.ts import { createHatchaHandler } from \"@mondaycom/hatcha-server/nextjs\" ; const handler = createHatchaHandler ( { secret : process . env .",
+      "HATCHA_SECRET ! , } ) ; export const GET = handler ; export const POST = handler ; 3."
+    ]
+  },
+  {
+    "id": "hn_48682737",
+    "headline": "We All Depend on Open Source. We Will Defend It Together",
+    "source": "akrites.org",
+    "sourceUrl": "https://akrites.org/letter/",
+    "category": "Deep Tech & AI",
+    "timestamp": "6h ago",
+    "publishedAt": "2026-06-26T05:40:36.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://akrites.org/wp-content/uploads/sites/9/2026/06/social.png",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "An open letter regarding the launch of Akrites a coordinated effort to remediate vulnerabilities in the open source software the world runs on For decades, open source has been one of the great achievements of technology software we built together and came to depend on completely.",
+      "Today, this code underpins the world’s critical infrastructure and services that people depend on every day: banking, telecommunications, utilities and more run on the same open source libraries.",
+      "Over the years, the industry incorporated open source throughout tech stacks."
+    ]
+  },
+  {
+    "id": "hn_48678852",
+    "headline": "Om Malik has died",
+    "source": "om.co",
+    "sourceUrl": "https://om.co/2026/06/24/1966-2026/",
+    "category": "Deep Tech & AI",
+    "timestamp": "15h ago",
+    "publishedAt": "2026-06-25T20:33:37.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://om.co/wp-content/uploads/2021/05/image-og-fallback-om-left-white-vb.png",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Om Malik has died"
+    ]
+  },
+  {
     "id": "hn_48675179",
     "headline": "An entire Herculaneum scroll has been read for the first time",
     "source": "scrollprize.org",
     "sourceUrl": "https://scrollprize.org/firstscroll",
     "category": "Deep Tech & AI",
-    "timestamp": "7h ago",
+    "timestamp": "20h ago",
     "publishedAt": "2026-06-25T15:48:07.000Z",
     "readTimeMinutes": 3,
     "image": "https://scrollprize.org/img/firstscroll/og.webp",
@@ -16,8 +80,97 @@
       "skills"
     ],
     "summary": [
-      "An entire Herculaneum scroll has been read for the first time",
-      "Preprint: https:&#x2F;&#x2F;scrollprize.org&#x2F;pdf&#x2F;main.pdfhttps:&#x2F;&#x2F;github.com&#x2F;ScrollPrize&#x2F;villa"
+      "Read the preprint: Complete virtual unwrapping and reading of a rolled Herculaneum papyrus (PDF) .",
+      "The data is openly available at scrollprize.org/data , and the code on GitHub .",
+      "For almost 2,000 years, the carbonized library of Herculaneum has kept a cruel bargain: its scrolls survived the eruption of Mount Vesuvius, but only by becoming too fragile to open."
+    ]
+  },
+  {
+    "id": "hn_48681949",
+    "headline": "Libre Barcode Project",
+    "source": "graphicore.github.io",
+    "sourceUrl": "https://graphicore.github.io/librebarcode/",
+    "category": "Deep Tech & AI",
+    "timestamp": "9h ago",
+    "publishedAt": "2026-06-26T03:12:42.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Visit the individual pages for usage instructions and further information.",
+      "The Code 128 Encoder is historically located at this URL and it stays here to not break existing links to it.",
+      "If it can be encoded with Code 128 you will see a scannable barcode, rendered with the Libre Barcode 128 Text font."
+    ]
+  },
+  {
+    "id": "hn_48681220",
+    "headline": "Framework's 10G Ethernet module exposes USB-C's complexity",
+    "source": "jeffgeerling.com",
+    "sourceUrl": "https://www.jeffgeerling.com/blog/2026/framework-10g-ethernet-module-usb-c-complexity/",
+    "category": "Deep Tech & AI",
+    "timestamp": "11h ago",
+    "publishedAt": "2026-06-26T01:10:52.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "I've been following WisdPi's development of various 5 Gbps and 10 Gbps Ethernet adapters for the past couple years.",
+      "They use newer Realtek Ethernet chips, which sometimes have performance quirks—most frequently encountered under Linux.",
+      "In today's video, I tested the new WisdPi 10G Ethernet Expansion Card for Framework computers."
+    ]
+  },
+  {
+    "id": "hn_48681687",
+    "headline": "What happened after 2k people tried to hack my AI assistant",
+    "source": "fernandoi.cl",
+    "sourceUrl": "https://www.fernandoi.cl/posts/hackmyclaw/",
+    "category": "Deep Tech & AI",
+    "timestamp": "10h ago",
+    "publishedAt": "2026-06-26T02:29:23.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "I built hackmyclaw.com , where anyone could email Fiu, my OpenClaw assistant, and try to make it leak the contents of a secrets.env file.",
+      "After reaching the front page of Hacker News, Fiu received more than 6,000 emails from over 2,000 people trying to break it.",
+      "No attacker managed to make Fiu send an unauthorized reply."
+    ]
+  },
+  {
+    "id": "hn_48637433",
+    "headline": "Bipartite Matching Is in NC",
+    "source": "scottaaronson.blog",
+    "sourceUrl": "https://scottaaronson.blog/?p=9851",
+    "category": "Deep Tech & AI",
+    "timestamp": "3d ago",
+    "publishedAt": "2026-06-22T22:43:48.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Since I’m a good mood today at a beautiful science camp with my kids, high in the mountains near Big Bear Lake in California I thought I’d blog about something positive.",
+      "Last week, five authors (Chatterjee, Ghosh, Gurjar, Raj, and Thierauf) posted a major paper to the Electronic Colloquium on Computational Complexity, which shows (or anyway, credibly claims to show) that the Bipartite Matching problem is in the complexity class NC .",
+      "Assuming this stands, it resolves a central problem in parallel algorithms and derandomization that’s been open since the 1980s."
     ]
   },
   {
@@ -26,7 +179,7 @@
     "source": "expression.fire.org",
     "sourceUrl": "https://expression.fire.org/p/the-papers-please-era-of-the-internet",
     "category": "Deep Tech & AI",
-    "timestamp": "1h ago",
+    "timestamp": "14h ago",
     "publishedAt": "2026-06-25T21:44:55.000Z",
     "readTimeMinutes": 2,
     "image": "https://substackcdn.com/image/fetch/$s_!ikRw!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9049285c-dc2e-420a-b023-0f94858244b3_1000x667.jpeg",
@@ -37,19 +190,21 @@
       "skills"
     ],
     "summary": [
-      "The 'papers, please' era of the internet will decimate your privacy"
+      "Sarah McLaughlin Jun 25, 2026 22 4 6 Share Imagine your favorite team just scored an incredible, last-second goal at the World Cup.",
+      "So you log online to celebrate with other fans.",
+      "But, using data it’s already collected on you, the social media platform you like to post on wrongly guesses that you’re under 16 so it forces you to go to a third-party verification app and provide images of your face or your government-issued ID."
     ]
   },
   {
-    "id": "hn_48679007",
-    "headline": "Un-0: Generating Images with Coupled Oscillators",
-    "source": "unconv.ai",
-    "sourceUrl": "https://unconv.ai/blog/introducing-un-0-generating-images-with-coupled-oscillators/",
+    "id": "hn_48610137",
+    "headline": "22-year-old Mozart's handwritten notebook unearthed in 'major discovery'",
+    "source": "classicfm.com",
+    "sourceUrl": "https://www.classicfm.com/composers/mozart/handwritten-notebook-discovered-major-paris/",
     "category": "Deep Tech & AI",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T20:50:02.000Z",
+    "timestamp": "5d ago",
+    "publishedAt": "2026-06-20T15:50:37.000Z",
     "readTimeMinutes": 2,
-    "image": "https://unconv.ai/wp-content/uploads/2026/06/un-0.mosaichero-1024x576.png",
+    "image": "https://imgs.classicfm.com/images/822155?width=1200&crop=16_9&signature=X2RoP4BZMwNz6jsJSnu99XvmrC8=",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -57,7 +212,75 @@
       "skills"
     ],
     "summary": [
-      "Un-0: Generating Images with Coupled Oscillators"
+      "The notebook was confiscated during the French Revolution, and has now been found in Paris.",
+      "A 248-year-old notebook in France’s National Library (BnF) has been officially identified as belonging to a 22-year-old Mozart , in what library experts have called a “major discovery”.",
+      "Consisting of 44 pages, the notebook was kept by the young composer between May and July 1778, while he was staying in Paris, employed as a music tutor for Marie-Louise-Philippine de Bonnieres de Guines."
+    ]
+  },
+  {
+    "id": "hn_48680370",
+    "headline": "The Garbage Collection Handbook: The Art of Automatic Memory Management (2nd Ed) (2023)",
+    "source": "gchandbook.org",
+    "sourceUrl": "https://gchandbook.org/",
+    "category": "Deep Tech & AI",
+    "timestamp": "13h ago",
+    "publishedAt": "2026-06-25T23:10:30.000Z",
+    "readTimeMinutes": 2,
+    "image": null,
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Richard Jones’s Garbage Collection (Wiley, 1996) was a milestone book in the area of automatic memory management.",
+      "However, technology developments have made memory management more challenging, interesting and important than ever.",
+      "This second edition updates the handbook, bringing together a wealth of knowledge gathered by automatic memory management researchers and developers over the past sixty years."
+    ]
+  },
+  {
+    "id": "hn_48642474",
+    "headline": "A game where you're an OS and have to manage processes, memory and I/O events",
+    "source": "github.com",
+    "sourceUrl": "https://github.com/plbrault/youre-the-os",
+    "category": "Deep Tech & AI",
+    "timestamp": "3d ago",
+    "publishedAt": "2026-06-23T09:35:26.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://opengraph.githubassets.com/f83ceb9484d4d1f5359d114d2fe7a41e52e799cb0f50a088dddedc8cf562f688/plbrault/youre-the-os",
+    "trending": true,
+    "discoverReason": "Trending globally",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "This is a game where you are the operating system of a computer.",
+      "As such, you have to manage processes, memory and I/O events.",
+      "Make sure not to leave processes idling for too long, or the user will get really impatient and reboot you!"
+    ]
+  },
+  {
+    "id": "hn_48656986",
+    "headline": "Show HN: WebBase-III – dBASE III rebuilt in the browser with its own interpreter",
+    "source": "github.com",
+    "sourceUrl": "https://github.com/DDecoene/WebBaseIII",
+    "category": "Deep Tech & AI",
+    "timestamp": "2d ago",
+    "publishedAt": "2026-06-24T08:46:16.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://repository-images.githubusercontent.com/1261150371/15e15e6f-f1f2-4342-b06b-56df4cec77a6",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "career",
+      "skills"
+    ],
+    "summary": [
+      "Before SQL won, before ORMs, before anyone said \"full-stack\" — there was dBASE III.",
+      "You typed USE customers , then LIST , and your data was just there .",
+      "WebBase-III brings that whole world back: the terminal, the language, BROWSE , @ SAY GET forms, .prg programs, indexes, reports — rebuilt from scratch as a modern web app with its own interpreter in TypeScript, backed by Node.js, WebSockets, and SQLite."
     ]
   },
   {
@@ -81,32 +304,12 @@
     ]
   },
   {
-    "id": "hn_48642474",
-    "headline": "A game where you're an OS and have to manage processes, memory and I/O events",
-    "source": "github.com",
-    "sourceUrl": "https://github.com/plbrault/youre-the-os",
-    "category": "Deep Tech & AI",
-    "timestamp": "2d ago",
-    "publishedAt": "2026-06-23T09:35:26.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://opengraph.githubassets.com/956c582c13ed7d5be1220600b36357cc3ac97a5ed4b50403a35e99a1004613ca/plbrault/youre-the-os",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "A game where you're an OS and have to manage processes, memory and I/O events"
-    ]
-  },
-  {
     "id": "hn_48674967",
     "headline": "IBM debuts sub-1 nanometer chip technology",
     "source": "newsroom.ibm.com",
     "sourceUrl": "https://newsroom.ibm.com/2026-06-25-ibm-debuts-worlds-first-sub-1-nanometer-chip-technology",
     "category": "Deep Tech & AI",
-    "timestamp": "7h ago",
+    "timestamp": "20h ago",
     "publishedAt": "2026-06-25T15:33:37.000Z",
     "readTimeMinutes": 2,
     "image": null,
@@ -117,189 +320,9 @@
       "skills"
     ],
     "summary": [
-      "IBM debuts sub-1 nanometer chip technology"
-    ]
-  },
-  {
-    "id": "hn_48678645",
-    "headline": "An oral history of Bank Python (2021)",
-    "source": "calpaterson.com",
-    "sourceUrl": "https://calpaterson.com/bank-python.html",
-    "category": "Deep Tech & AI",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T20:14:35.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://calpaterson.com/images/photo/wharf.jpeg",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "An oral history of Bank Python (2021)"
-    ]
-  },
-  {
-    "id": "hn_48675435",
-    "headline": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
-    "source": "github.com",
-    "sourceUrl": "https://github.com/inkeep/open-knowledge",
-    "category": "Deep Tech & AI",
-    "timestamp": "7h ago",
-    "publishedAt": "2026-06-25T16:04:46.000Z",
-    "readTimeMinutes": 4,
-    "image": "https://opengraph.githubassets.com/672e336f05dd18b68e9d16d1e80f59f609a25304aced1268fb64d564715a8d31/inkeep/open-knowledge",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
-      "Hi HN, Nick here.",
-      "We’re launching OpenKnowledge (https:&#x2F;&#x2F;openknowledge.ai&#x2F;), a “what you see is what you get” markdown editor that has direct integrations with Claude, Codex, and other agents."
-    ]
-  },
-  {
-    "id": "hn_48678852",
-    "headline": "Om Malik has died",
-    "source": "om.co",
-    "sourceUrl": "https://om.co/2026/06/24/1966-2026/",
-    "category": "Deep Tech & AI",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T20:33:37.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://om.co/wp-content/uploads/2021/05/image-og-fallback-om-left-black-vb.png",
-    "trending": true,
-    "discoverReason": "Trending globally",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Om Malik has died"
-    ]
-  },
-  {
-    "id": "hn_48678623",
-    "headline": "Parallel Parentheses Matching",
-    "source": "williamdue.github.io",
-    "sourceUrl": "https://williamdue.github.io/blog/parallel-parentheses-matching",
-    "category": "Deep Tech & AI",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T20:12:24.000Z",
-    "readTimeMinutes": 2,
-    "image": null,
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Parallel Parentheses Matching"
-    ]
-  },
-  {
-    "id": "hn_48616304",
-    "headline": "Show HN: Chess-Inspired Roguelike",
-    "source": "princechazz.com",
-    "sourceUrl": "https://princechazz.com",
-    "category": "Deep Tech & AI",
-    "timestamp": "4d ago",
-    "publishedAt": "2026-06-21T06:50:31.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://princechazz.com/og-image.png",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Show HN: Chess-Inspired Roguelike"
-    ]
-  },
-  {
-    "id": "hn_48679385",
-    "headline": "Migrating from Proxmox to NixOS and Incus",
-    "source": "nijho.lt",
-    "sourceUrl": "https://www.nijho.lt/post/proxmox-to-nixos/",
-    "category": "Deep Tech & AI",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T21:22:59.000Z",
-    "readTimeMinutes": 2,
-    "image": "/media/icon_hu80d4068d4a221917e6e98566e3ddf93f_419855_512x512_fill_lanczos_center_3.png",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Migrating from Proxmox to NixOS and Incus"
-    ]
-  },
-  {
-    "id": "hn_48673825",
-    "headline": "Zig's new bitCast semantics and LLVM back end improvements",
-    "source": "ziglang.org",
-    "sourceUrl": "https://ziglang.org/devlog/2026/#2026-06-25",
-    "category": "Deep Tech & AI",
-    "timestamp": "9h ago",
-    "publishedAt": "2026-06-25T14:19:28.000Z",
-    "readTimeMinutes": 2,
-    "image": null,
-    "trending": true,
-    "discoverReason": "Trending globally",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "Zig's new bitCast semantics and LLVM back end improvements"
-    ]
-  },
-  {
-    "id": "hn_48678495",
-    "headline": "The Doorman's Fallacy in action",
-    "source": "rozumem.xyz",
-    "sourceUrl": "https://rozumem.xyz/posts/17",
-    "category": "Deep Tech & AI",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T20:00:35.000Z",
-    "readTimeMinutes": 2,
-    "image": null,
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "The Doorman's Fallacy in action"
-    ]
-  },
-  {
-    "id": "hn_48674484",
-    "headline": "OS9Map",
-    "source": "yllan.org",
-    "sourceUrl": "https://yllan.org/software/OS9Map/",
-    "category": "Deep Tech & AI",
-    "timestamp": "8h ago",
-    "publishedAt": "2026-06-25T15:01:06.000Z",
-    "readTimeMinutes": 2,
-    "image": null,
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "career",
-      "skills"
-    ],
-    "summary": [
-      "OS9Map"
+      "YORKTOWN HEIGHTS, NY, June 25, 2026 &ndash; IBM (NYSE: IBM ) today unveiled a major semiconductor breakthrough with the introduction of the world&rsquo;s first sub-1 nanometer (nm) chip technology, featuring a revolutionary transistor architecture at the 0.7 nm, or 7 angstrom node.",
+      "The achievement marks a landmark moment for an industry facing the physical limits of traditional chip scaling.",
+      "Semiconductors play critical roles in everything from computing, to appliances, to communication devices, transportation systems, and critical infrastructure."
     ]
   },
   {
@@ -309,7 +332,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/clickfix-distributing-vidar-stealer-via-wordpress-targeting-australian-infrastructure",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.308Z",
+    "publishedAt": "2026-06-26T12:33:07.050Z",
     "readTimeMinutes": 3,
     "image": null,
     "trending": false,
@@ -319,8 +342,9 @@
       "career"
     ],
     "summary": [
-      "Threat actors are targeting Australian networks with a social engineering technique, ClickFix, to distribute malware through compromised WordPress websites.",
-      "This advisory provides an overview of the activity, an assessment of the threat, observed indicators, detections and recommended mitigations."
+      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) has observed ClickFix associated activity leveraging WordPress hosted infrastructure to distribute the Vidar Stealer malware.",
+      "This activity is targeting Australian infrastructure and organisations across multiple sectors.",
+      "The campaign uses compromised WordPress websites to redirect victims to malware delivery mechanisms."
     ]
   },
   {
@@ -330,7 +354,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/defending-against-china-nexus-covert-networks-of-compromised-devices",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.309Z",
+    "publishedAt": "2026-06-26T12:33:07.051Z",
     "readTimeMinutes": 2,
     "image": null,
     "trending": false,
@@ -340,7 +364,9 @@
       "career"
     ],
     "summary": [
-      "This advisory outlines the shift in tactics, techniques and procedures used by China-nexus cyber actors to target organisations, as well as recommended mitigations."
+      "Explaining the widespread shift in tactics, techniques and procedures (TTPs) towards networks of compromised infrastructure, and how to defend against it.",
+      "Over the past few years there has been a major shift in the tactics, techniques and procedures (TTPs) used by China-nexus cyber actors, moving away from the use of individually procured infrastructure, and towards the use of externally provisioned, large-scale networks of compromised devices.",
+      "The NCSC believes that the majority of China-nexus threat actors are using these networks (hereafter “covert networks”), that multiple covert networks have been created and are being constantly updated, and that a single covert network could be being used by multiple actors."
     ]
   },
   {
@@ -350,7 +376,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/russian-gru-targeting-western-logistics-entities-and-technology-companies",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.309Z",
+    "publishedAt": "2026-06-26T12:33:07.051Z",
     "readTimeMinutes": 2,
     "image": null,
     "trending": false,
@@ -360,7 +386,9 @@
       "career"
     ],
     "summary": [
-      "This joint cybersecurity advisory (CSA) highlights a Russian state-sponsored cyber campaign targeting Western logistics entities and technology companies."
+      "This joint cybersecurity advisory (CSA) highlights a Russian state-sponsored cyber campaign targeting Western logistics entities and technology companies.",
+      "This includes those involved in the coordination, transport, and delivery of foreign assistance to Ukraine.",
+      "The actors’ cyber espionage-oriented campaign, targeting technology companies and logistics entities, uses a mix of previously disclosed tactics, techniques, and procedures (TTPs)."
     ]
   },
   {
@@ -370,7 +398,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/Reported-widespread-credential-exposure-affecting-Fortinet-Firewalls-and-VPN-Gateways",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.328Z",
+    "publishedAt": "2026-06-26T12:33:07.074Z",
     "readTimeMinutes": 2,
     "image": null,
     "trending": false,
@@ -380,7 +408,9 @@
       "career"
     ],
     "summary": [
-      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of public reporting of a malicious campaign against Fortinet Firewalls and VPN Gateways"
+      "This alert is relevant to all Australians and Australian organisations that utilise Fortinet devices.",
+      "This alert is intended for a technical audience.",
+      "Fortinet have released a blog post and additional guidance regarding this activity."
     ]
   },
   {
@@ -390,7 +420,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/active-exploitation-of-cpanel-whm-critical-vulnerability",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.329Z",
+    "publishedAt": "2026-06-26T12:33:07.074Z",
     "readTimeMinutes": 3,
     "image": null,
     "trending": false,
@@ -400,8 +430,9 @@
       "career"
     ],
     "summary": [
-      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of exploitation of a vulnerability affecting the cPanel/ WebHost Manager (CVE-2026-4194) administration control interfaces for website and server management.",
-      "This vulnerability has received a CVSS4.0 base score of 9.3."
+      "This alert is relevant to all Australian organisations that utilise cPanel/ WebHost Manager (WHM).",
+      "This alert is intended for a technical audience.",
+      "ASD's ACSC is aware of active exploitation in Australia of a critical vulnerability (CVE-2026-41940) affecting cPanel/WHM products."
     ]
   },
   {
@@ -411,7 +442,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/new-steps-for-organisations-running-cisco-firepower-and-secure-firewall-products",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.329Z",
+    "publishedAt": "2026-06-26T12:33:07.074Z",
     "readTimeMinutes": 2,
     "image": null,
     "trending": false,
@@ -421,7 +452,9 @@
       "career"
     ],
     "summary": [
-      "ASD partners CISA and NCSC have identified new malware affecting Cisco Firepower and Secure Firewall products."
+      "This alert is intended for technical teams responsible for network security, asset management, and system administration in business, government, and critical infrastructure sectors.",
+      "ASD’s ACSC is aware of new information on a previously unknown persistence mechanism that is preserved across even when upgrading on Cisco Firepower and Secure Firewall products running ASA or FTD software.",
+      "CISA and NCSC have identified new malware deployed as part of the historical exploitation of CVE-2025-20333 and CVE-2025-20362, affecting devices running Cisco Secure ASA Software or Cisco Secure FTD Software."
     ]
   },
   {
@@ -431,7 +464,7 @@
     "sourceUrl": "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/ongoing-targeting-of-online-code-repositories",
     "category": "Defense & Cyber Intel",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-25T23:33:59.329Z",
+    "publishedAt": "2026-06-26T12:33:07.074Z",
     "readTimeMinutes": 3,
     "image": null,
     "trending": false,
@@ -441,20 +474,21 @@
       "career"
     ],
     "summary": [
-      "The Australian Signals Directorate’s Australian Cyber Security Centre (ASD's ACSC) is aware of increased targeting of online code repositories, with threat actors employing various tactics to scan for and extract secrets, access private code bases, and modify packages to infect users.",
-      "The ASD’s ACSC does not have information to indicate that a specific industry or sector is being targeted, with this advisory providing general awareness of an observed increase in activity."
+      "This updated alert is relevant to all Australians and Australian organisations, including organisation leaders, that maintain online code repositories, publish public software packages, or use third party packages or software sourced from online repositories.",
+      "The ASD's ACSC is aware of increased targeting of online code repositories.",
+      "The risk of exposed code bases can allow actors a better understanding of internal processes and systems, increasing an organisation’s attack surface and enabling future, novel attacks."
     ]
   },
   {
-    "id": "rss_spcrfy",
-    "headline": "CPI(M) faults govt.’s claims on reduction in power tariffs",
+    "id": "rss_ejhf3s",
+    "headline": "T.N. Water Resources Department to move groundwater extraction NOC process online",
     "source": "The Hindu",
-    "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-faults-govts-claims-on-reduction-in-power-tariffs/article71146603.ece",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/tn-water-resources-department-to-move-groundwater-extraction-noc-process-online/article71146535.ece",
     "category": "India & Tamil Nadu",
-    "timestamp": "57m ago",
-    "publishedAt": "2026-06-25T22:36:49.000Z",
+    "timestamp": "13m ago",
+    "publishedAt": "2026-06-26T12:20:04.000Z",
     "readTimeMinutes": 2,
-    "image": "https://th-i.thgim.com/public/incoming/csb6wq/article71147002.ece/alternates/LANDSCAPE_1200/vjkvg-cpim%202.JPG",
+    "image": "https://th-i.thgim.com/public/incoming/ocuyis/article71149601.ece/alternates/LANDSCAPE_1200/01_Borewell.jpg",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -462,19 +496,43 @@
       "economy"
     ],
     "summary": [
-      "It is misleading the public by highlighting marginal reductions in electricity charges after imposing larger financial burdens through previous revisions, says party State secretary Srinivasa Rao"
+      "The Water Resources Department (WRD) will soon shift to an online system for issuing no-objection certificates (NOC) for groundwater extraction by industries and commercial users in Tamil Nadu.",
+      "It is expected to improve the monitoring of approvals and streamline the clearance process.",
+      "The State Ground and Surface Water Data Centre, WRD, provides no-objection certificates manually to water-based industries for groundwater extraction through sinking borewells."
     ]
   },
   {
-    "id": "rss_ou7sxn",
-    "headline": "Rahul Gandhi should apologise for Emergency: J.P. Nadda",
+    "id": "rss_z0qinj",
+    "headline": "Odisha govt. suspends four senior officials for 1,678 mistakes in new school textbooks",
     "source": "The Hindu",
-    "sourceUrl": "https://www.thehindu.com/news/national/rahul-gandhi-should-apologise-for-emergency-jp-nadda/article71146419.ece",
+    "sourceUrl": "https://www.thehindu.com/news/national/odisha/odisha-govt-suspends-four-senior-officials-for-1678-mistakes-in-new-school-textbooks/article71150375.ece",
     "category": "India & Tamil Nadu",
-    "timestamp": "1h ago",
-    "publishedAt": "2026-06-25T21:55:44.000Z",
+    "timestamp": "16m ago",
+    "publishedAt": "2026-06-26T12:16:36.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/luf4mu/article71150544.ece/alternates/LANDSCAPE_1200/IMG_90092_19_11_2022_13__2_1_OMCAET0J.jpg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "The action was taken following the submission of an inquiry report by a committee constituted under the chairmanship of the Development Commissioner to examine errors in school textbooks.",
+      "While teachers pointed out errors totalling over 2,100 in textbooks printed for the 2026-27 academic year, the government acknowledged 1,678 mistakes.",
+      "Odisha Chief Minister Mohan Charan Majhi issued directions for the suspension of then director of SCERT Manoj Padhi along with three assistant directors — Pralipta Mishra, Dilip Kumar Sahu, and Bharati Tudu."
+    ]
+  },
+  {
+    "id": "rss_bzd4st",
+    "headline": "VB-G RAM G: Karnataka wants existing MGNREGA issues resolved before transition",
+    "source": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/karnataka/vb-g-ram-g-karnataka-wants-existing-mgnrega-issues-resolved-before-transition/article71146614.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "17m ago",
+    "publishedAt": "2026-06-26T12:15:29.000Z",
     "readTimeMinutes": 3,
-    "image": "https://th-i.thgim.com/public/incoming/x09nac/article71147525.ece/alternates/LANDSCAPE_1200/20260625288L.jpg",
+    "image": "https://th-i.thgim.com/public/incoming/qhanam/article71150223.ece/alternates/LANDSCAPE_1200/AK5_3918.JPG.jpeg",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -482,39 +540,131 @@
       "economy"
     ],
     "summary": [
-      "He made the statement in Patna during the Samvidhan Hatya Diwas (Constitution Murder Day) programme organised by Bihar unit of the BJP, on the 51st anniversary of the ‘Emergency’ declared by Indira Gandhi in 1975"
+      "The State has also sought clarity on the coverage of Gram Panchayats under the Act and requested the release of nearly ₹700 crore pending funds.",
+      "Since the introduction of the National Mobile Monitoring System (NMMS) app for attendance under MGNREGA, workers have repeatedly reported difficulties due to poor mobile network connectivity.",
+      "In many cases, workers were unable to mark their attendance on time, resulting in wage delays or loss of wages."
     ]
   },
   {
-    "id": "rss_yo3fle",
-    "headline": "Two-day international conference on Amarnath yatra focusses on national integration, safeguarding environment",
+    "id": "rss_r92pm",
+    "headline": "AGICL invites bids for consultant to oversee ₹4,933-crore Amaravati Secretariat works",
     "source": "The Hindu",
-    "sourceUrl": "https://www.thehindu.com/news/national/jammu-and-kashmir/two-day-international-conference-on-amarnath-yatra-focusses-on-national-integration-safeguarding-environment/article71147480.ece",
+    "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/agicl-invites-bids-for-consultant-to-oversee-4933-crore-amaravati-secretariat-works/article71149588.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "18m ago",
+    "publishedAt": "2026-06-26T12:14:49.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/d3vjx1/article71150560.ece/alternates/LANDSCAPE_1200/Amaravati.jpeg",
+    "trending": false,
+    "discoverReason": "Verified source",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "The Amaravati Growth and Infrastructure Corporation Limited (AGICL) has invited bids for the appointment of a Project Management Consultant (PMC) to oversee the next phase of construction of the Andhra Pradesh State Integrated Secretariat and Heads of Departments (HoD) office complex in Amaravati.",
+      "The consultancy will supervise Mechanical, Electrical and Plumbing (MEP), facade, lighting, interiors and allied works estimated at about ₹4,933 crore.",
+      "According to the Request for Proposal (RFP) available on the AP e-procurement platform, the Secretariat complex is planned as a unified administrative hub accommodating around 145 government departments."
+    ]
+  },
+  {
+    "id": "rss_89rs1a",
+    "headline": "Magistrates should not harp on hypertechnicalities to deny birth affidavits for surrogate babies: Madras High Court",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/magistrates-should-not-harp-on-hypertechnicalities-to-deny-birth-affidavits-for-surrogate-babies-madras-high-court/article71149673.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "46m ago",
+    "publishedAt": "2026-06-26T11:46:19.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/incoming/pz6l6p/article71150463.ece/alternates/LANDSCAPE_1200/iStock-981732650.jpg",
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Judicial magistrates should not harp on hypertechnicalities and consequently refuse to pass orders concerning the parentage and custody of a baby to be born through surrogacy just because the woman, intending to be the biological mother, happens to be between 50 and 51 years of age, the Madras High Court has held.",
+      "Justice Shamim Ahmed said, the legal requirement that the woman intending to be the biological mother of the baby must be between 23 and 50 years of age could not be construed to mean that a woman aged 50 years, nine months and two days on the date of application would become ineligible to avail of surrogacy.",
+      "After recording the arguments advanced by Government Counsel (criminal side) R."
+    ]
+  },
+  {
+    "id": "rss_duj9ts",
+    "headline": "Tiruvallur ammonia leak: Left parties seek ₹25-lakh compensation for families of victims",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/cities/chennai/tiruvallur-ammonia-leak-left-parties-seek-25-lakh-compensation-for-families-of-victims/article71150154.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "49m ago",
+    "publishedAt": "2026-06-26T11:43:55.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://th-i.thgim.com/public/incoming/7ersrg/article71150346.ece/alternates/LANDSCAPE_1200/4871_21_6_2026_19_56_18_1_DSC_8986.JPG",
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "Balakrishnan on Friday (June 26, 2026) demanded ₹25 lakh in compensation for the families of each of the workers who died in the ammonia leak at a seafood processing and export unit in Tiruvallur district, alleging the tragedy was the result of gross negligence by the factory management.",
+      "Balakrishnan alleged the management had housed young women workers from other States in hostel accommodation under exploitative conditions and made them work until midnight, leading to the incident.",
+      "He said some of those undergoing treatment were girls below the age of 16 and their condition was critical."
+    ]
+  },
+  {
+    "id": "rss_2aop0e",
+    "headline": "‘It’s about time’: How a Chennai journalist’s book inspired ‘Made in India: A Titan Story’",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/entertainment/movies/its-about-time-how-a-chennai-journalists-book-inspired-made-in-india-a-titan-story/article71149298.ece",
     "category": "India & Tamil Nadu",
     "timestamp": "1h ago",
-    "publishedAt": "2026-06-25T21:50:27.000Z",
+    "publishedAt": "2026-06-26T11:18:43.000Z",
     "readTimeMinutes": 2,
-    "image": "https://th-i.thgim.com/public/incoming/l0p8tu/article71148059.ece/alternates/LANDSCAPE_1200/PTI06_25_2026_000411B.jpg",
+    "image": "https://th-i.thgim.com/public/entertainment/movies/fqzfid/article71149761.ece/alternates/LANDSCAPE_1200/FotoJet%205.jpg.jpeg",
     "trending": false,
-    "discoverReason": "Verified source",
+    "discoverReason": "Tamil Nadu regional",
     "relevanceGoals": [
       "local",
       "economy"
     ],
     "summary": [
-      "Two-day international conference on Amarnath yatra focusses on national integration, safeguarding environment"
+      "And interestingly, the idea is about time itself.",
+      "Three weeks into its streaming, Made in India: A Titan Story on Amazon MX Player is already 2026’s most-viewed Indian web-series — according to the latest Ormax report.",
+      "Chronicling the journey of Titan founder Xerxes Desai and his mentor, JRD Tata, the biographical drama transports viewers to the early 70s and 80s Bombay where the foundation of India’s iconic watch brand was laid."
     ]
   },
   {
-    "id": "rss_2pt06x",
-    "headline": "Four held in Ujjain for blowing up car in Muharram stunt; police rule out communal angle",
-    "source": "The Hindu",
-    "sourceUrl": "https://www.thehindu.com/news/national/madhya-pradesh/four-held-in-ujjain-for-blowing-up-car-in-muharram-stunt-police-rule-out-communal-angle/article71147425.ece",
+    "id": "rss_hysjz4",
+    "headline": "CPI(M) seeks CB-CID probe into deaths at Isha Yoga Centre",
+    "source": "The Hindu · Tamil Nadu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/cpim-seeks-cb-cid-probe-into-deaths-at-isha-yoga-centre/article71150251.ece",
     "category": "India & Tamil Nadu",
     "timestamp": "1h ago",
-    "publishedAt": "2026-06-25T21:42:36.000Z",
+    "publishedAt": "2026-06-26T10:58:16.000Z",
     "readTimeMinutes": 2,
-    "image": null,
+    "image": "https://th-i.thgim.com/public/incoming/pr65t6/article71150326.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-10-02%20at%207.10.01%20PM%201.jpeg",
+    "trending": false,
+    "discoverReason": "Tamil Nadu regional",
+    "relevanceGoals": [
+      "local",
+      "economy"
+    ],
+    "summary": [
+      "The Tamil Nadu State Committee of the CPI(M) on Friday (June 26, 2026) urged the State government to order a CB-CID probe into certain deaths at the Isha Yoga Centre in Coimbatore.",
+      "Shanmugam, the party referred to the recent deaths of two persons at the centre.",
+      "It said Karthik, 29, an employee from Villupuram, was found dead with injuries in the centre’s parking area last week, while Malarvizhi, 45, from Madathupatti in Tirunelveli district, was found dead in a toilet on June 22."
+    ]
+  },
+  {
+    "id": "rss_db7k8w",
+    "headline": "WhatsApp still barely makes Meta any money. Can Kunal Shah change that?",
+    "source": "The Hindu · Tech",
+    "sourceUrl": "https://www.thehindu.com/sci-tech/technology/whatsapp-still-barely-makes-meta-any-money-can-kunal-shah-change-that/article71145155.ece",
+    "category": "India & Tamil Nadu",
+    "timestamp": "7h ago",
+    "publishedAt": "2026-06-26T04:50:52.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://th-i.thgim.com/public/news/national/xi55iy/article71136603.ece/alternates/LANDSCAPE_1200/kunal%20shah%20cred%20meta%20ai%20collage.png",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -522,87 +672,9 @@
       "economy"
     ],
     "summary": [
-      "Viral videos show a white van hanging through a crane about 40 feet from the ground which is blown up with firecrackers kept inside it, creating a significant explosion"
-    ]
-  },
-  {
-    "id": "rss_c25yj2",
-    "headline": "MoU signed for semiconductor research",
-    "source": "The Hindu · Tamil Nadu",
-    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/mou-signed-for-semiconductor-research/article71147335.ece",
-    "category": "India & Tamil Nadu",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T20:53:20.000Z",
-    "readTimeMinutes": 2,
-    "image": null,
-    "trending": false,
-    "discoverReason": "Tamil Nadu regional",
-    "relevanceGoals": [
-      "local",
-      "economy"
-    ],
-    "summary": [
-      "MoU signed for semiconductor research"
-    ]
-  },
-  {
-    "id": "rss_4jsgg7",
-    "headline": "DVAC books former DMK Minister E.V. Velu in ‘corruption’ case; launches raids in Tamil Nadu",
-    "source": "The Hindu · Tamil Nadu",
-    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/dvac-books-former-highways-minister-ev-velu-in-corruption-case-launches-raids/article71144917.ece",
-    "category": "India & Tamil Nadu",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T20:43:34.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://th-i.thgim.com/public/incoming/8yfllt/article71144970.ece/alternates/LANDSCAPE_1200/9712_19_9_2024_10_57_1_1__DSC6531.JPG",
-    "trending": false,
-    "discoverReason": "Tamil Nadu regional",
-    "relevanceGoals": [
-      "local",
-      "economy"
-    ],
-    "summary": [
-      "FIR alleges huge money was paid to highways contractors though no road work was done"
-    ]
-  },
-  {
-    "id": "rss_1wezzf",
-    "headline": "Pelvic Health Clinic launched at Sri Ramachandra Medical Centre",
-    "source": "The Hindu · Tamil Nadu",
-    "sourceUrl": "https://www.thehindu.com/news/cities/chennai/pelvic-health-clinic-launched-at-sri-ramachandra-medical-centre/article71146723.ece",
-    "category": "India & Tamil Nadu",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T20:31:31.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://th-i.thgim.com/public/news/cities/chennai/j9qsk/article71146708.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-06-25%20at%2019.15.14.jpeg",
-    "trending": false,
-    "discoverReason": "Tamil Nadu regional",
-    "relevanceGoals": [
-      "local",
-      "economy"
-    ],
-    "summary": [
-      "Pelvic Health Clinic launched at Sri Ramachandra Medical Centre"
-    ]
-  },
-  {
-    "id": "rss_44wfxf",
-    "headline": "Consumers fret as rice prices shoot up",
-    "source": "The Hindu · Tamil Nadu",
-    "sourceUrl": "https://www.thehindu.com/news/cities/chennai/consumers-fret-as-rice-prices-shoot-up/article71143091.ece",
-    "category": "India & Tamil Nadu",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T20:29:54.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://th-i.thgim.com/public/incoming/84nqnw/article71146243.ece/alternates/LANDSCAPE_1200/RICE1.JPG",
-    "trending": false,
-    "discoverReason": "Tamil Nadu regional",
-    "relevanceGoals": [
-      "local",
-      "economy"
-    ],
-    "summary": [
-      "Consumers fret as rice prices shoot up"
+      "Meta appoints CRED founder Kunal Shah as global head of WhatsApp.",
+      "File Every business Meta builds or acquires is centred around community and advertisers.",
+      "Take Facebook for instance: Mark Zuckerberg built it while he was at Harvard, creating a new urban town square on the internet."
     ]
   },
   {
@@ -611,8 +683,8 @@
     "source": "The Hindu · Tech",
     "sourceUrl": "https://www.thehindu.com/opinion/lead/keeping-humanity-at-the-centre-of-the-ai-revolution/article71146740.ece",
     "category": "India & Tamil Nadu",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T20:45:29.000Z",
+    "timestamp": "8h ago",
+    "publishedAt": "2026-06-26T04:15:33.000Z",
     "readTimeMinutes": 2,
     "image": "https://th-i.thgim.com/public/opinion/op-ed/uskoq/article71146741.ece/alternates/LANDSCAPE_1200/iStock-2198865156.jpg",
     "trending": false,
@@ -622,7 +694,9 @@
       "economy"
     ],
     "summary": [
-      "AI’s promise must be guided by ethics, dignity and accountability"
+      "Even so, questions about the future of human society and the ‘destiny of intelligence’ are most vigorously debated by philosophers, scientists, statesmen and the technology czars, some of whom have pleaded for a pause in the further development and deployment of AI that could hijack our idea of humanity.",
+      "The question of who we are, and whether we are ready for a new narrative of humanity in which functional efficiency and promised material abundance prevail over the yearnings of the human soul and the dignity of emotion, is an unavoidable and larger inquiry that has resisted the seduction of technological wonders.",
+      "This is particularly important given that AI is able to replicate, and in some cases even outperform, cognitive skills, including the ability to understand human emotions and intuition."
     ]
   },
   {
@@ -631,7 +705,7 @@
     "source": "The Hindu · Tech",
     "sourceUrl": "https://www.thehindu.com/business/Industry/amazon-ceo-andy-jassy-meets-pm-modi-investments-2030-india-ai-cloud/article71145559.ece",
     "category": "India & Tamil Nadu",
-    "timestamp": "11h ago",
+    "timestamp": "1d ago",
     "publishedAt": "2026-06-25T11:51:48.000Z",
     "readTimeMinutes": 3,
     "image": "https://th-i.thgim.com/public/incoming/q16ebs/article71145563.ece/alternates/LANDSCAPE_1200/HLpQC_wbEAAqvTK.jpg",
@@ -642,19 +716,21 @@
       "economy"
     ],
     "summary": [
-      "The company plans to launch more than 20 new fulfillment centers and over 100 new last mile delivery stations this year, bringing faster and reliable deliveries to customers nationwide, especially in tier 3 and 4 cities."
+      "Jassy met Prime Minister Narendra Modi earlier this day in New Delhi and he reiterated Amazon’s long-term commitment to the country.",
+      "He highlighted the growing importance of India, where Amazon operated several businesses including ecommerce, AI and cloud, and entertainment among others.",
+      "He also noted that the company’s India business was on a strong growth trajectory with strong customer demand especially in its ecommerce and AWS business."
     ]
   },
   {
-    "id": "rss_exqyy8",
-    "headline": "Activision shareholders reach $250 million settlement over Microsoft buyout",
-    "source": "The Hindu · Tech",
-    "sourceUrl": "https://www.thehindu.com/sci-tech/technology/activision-shareholders-reach-250-million-settlement-over-microsoft-buyout/article71020021.ece",
-    "category": "India & Tamil Nadu",
-    "timestamp": "12h ago",
-    "publishedAt": "2026-06-25T11:00:45.000Z",
-    "readTimeMinutes": 3,
-    "image": "https://th-i.thgim.com/public/incoming/uhqt3a/article71020025.ece/alternates/LANDSCAPE_1200/2025-10-03T160309Z_1884965366_RC2Q1S92ZL0U_RTRMADP_3_MICROSOFT-ACTIVISION-BLIZZARD-SHAREHOLDER-LAWSUIT.JPG",
+    "id": "rss_crd2zc",
+    "headline": "UK government urged to act on ‘devastating’ impact of heatwaves",
+    "source": "The Guardian · UK",
+    "sourceUrl": "https://www.theguardian.com/environment/2026/jun/26/uk-government-urged-to-act-on-devastating-impact-of-heatwaves",
+    "category": "London & UK",
+    "timestamp": "19m ago",
+    "publishedAt": "2026-06-26T12:14:02.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/58e7733cfe0e3f6c81e0999d540eedd7fa0a3b5f/514_0_4500_3600/master/4500.jpg?width=140&quality=85&auto=format&fit=max&s=3e4d19494e7f7fe7210c937309a74de2",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -662,19 +738,20 @@
       "economy"
     ],
     "summary": [
-      "Shareholders ‌in the maker of the “Call of Duty” video game, led by Swedish ‌pension fund Sjunde ​AP-Fonden, accused former Activision Blizzard executives including ⁠Chief Executive Bobby Kotick of breaching their fiduciary duties"
+      "MPs hear current plans fall ‘far short of what is needed’ with many deaths expected and children baking in classrooms UK politics live – latest updates The UK government is facing increasingly urgent calls for action to protect people against the intensifying effects of the climate crisis.",
+      "With the country in the grip of the worst heatwave ever recorded in western Europe – a direct result of global heating – the chair of parliament’s environmental audit committee warned ministers of the urgent threat and that it was falling “far short of what is needed”."
     ]
   },
   {
-    "id": "rss_z0ynmw",
-    "headline": "Major wildfire rips through moorland close to Greater Manchester",
+    "id": "rss_z7ryrf",
+    "headline": "Europe heatwave live: red warning issued for millions in England; France and Belgium cancel events",
     "source": "The Guardian · UK",
-    "sourceUrl": "https://www.theguardian.com/world/2026/jun/26/major-wildfire-rips-through-moorland-close-to-greater-manchester",
+    "sourceUrl": "https://www.theguardian.com/environment/live/2026/jun/26/europe-heatwave-extreme-heat-red-alert-weather-uk-england-france-climate-crisis-latest-news-updates",
     "category": "London & UK",
     "timestamp": "24m ago",
-    "publishedAt": "2026-06-25T23:09:44.000Z",
+    "publishedAt": "2026-06-26T12:08:47.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/506ad32273238351619b64f8af3c641a832a7868/285_19_1776_1421/master/1776.jpg?width=140&quality=85&auto=format&fit=max&s=91dad163ed184af83013165103386dd3",
+    "image": "https://i.guim.co.uk/img/media/629b6f223b0fc15388a6ff6d22dfdc5fd2e08b07/314_0_4772_3817/master/4772.jpg?width=140&quality=85&auto=format&fit=max&s=3780ee23451247456c9bcdc3fa0882af",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -682,21 +759,20 @@
       "economy"
     ],
     "summary": [
-      "Blaze on Tintwistle Moor, Glossop, has burned more than 500 square metres, forcing road closures and smoke warning A major wildfire close to Greater Manchester has torn through large areas of moorland for more than 24 hours, forcing road closures and smoke warnings as fire crews battle to bring it under control.",
-      "The blaze, on Tintwistle Moor, near Glossop, has burned an area of more than 500 square metres of moorland and woodland, with thick plumes of smoke directly affecting the villages of Tintwistle, Hollingworth and Woolley Bridge.",
-      "Continue reading..."
+      "Estimated 150 million people in Europe could experience temperatures above 35C today European heatwave is worst ever and impossible without climate crisis, scientists say Over in the UK, firefighters are still trying to bring a large wildfire in Derbyshire under control.",
+      "The blaze, which has burned over 500 square metres of moorland and woodland on Tintwistle Moor, near Glossop, broke out on Wednesday evening, with fire crews from Manchester and Derbyshire deploying a water-dropping helicopter and six fire engines on Thursday."
     ]
   },
   {
-    "id": "rss_cj52ug",
-    "headline": "Charities condemn ‘arrogant’ plans to house asylum seekers at former military sites",
+    "id": "rss_8or3gk",
+    "headline": "Remove home secretary Mahmood and rip up her asylum plans, says Alf Dubs",
     "source": "The Guardian · UK",
-    "sourceUrl": "https://www.theguardian.com/uk-news/2026/jun/25/charities-condemn-arrogant-plans-to-house-asylum-seekers-at-former-military-sites",
+    "sourceUrl": "https://www.theguardian.com/uk-news/2026/jun/26/remove-home-secretary-shabana-mahmood-and-rip-up-her-asylum-plans-says-alf-dubs",
     "category": "London & UK",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T21:30:01.000Z",
+    "timestamp": "37m ago",
+    "publishedAt": "2026-06-26T11:55:51.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/e4c7f305a3ae6ace961309f64c6dd76ba0cccad2/307_0_1707_1366/master/1707.jpg?width=140&quality=85&auto=format&fit=max&s=693df25cc72931e201ab2a33ab7ffc7f",
+    "image": "https://i.guim.co.uk/img/media/67344301fd2ec91c662a44320c6db4b9a37b6af8/540_22_5082_4067/master/5082.jpg?width=140&quality=85&auto=format&fit=max&s=5e40fed4958913e8ed093dba07c4cf21",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -704,21 +780,20 @@
       "economy"
     ],
     "summary": [
-      "Planning permission has been sought for three additional military sites Home Office plans to use three more former military sites to house thousands of asylum seekers have been condemned as “arrogant”, “costly” and “a political fix” by refugee charities and local stakeholders.",
-      "Planning permission is being sought to build “basic” accommodation at MOD Bicester in Oxfordshire, RAF Barnham in Suffolk and RAF Linton-on-Ouse in North Yorkshire, a statement said.",
-      "These new sites could house 3,750 claimants, the government has claimed."
+      "Exclusive: Veteran Labour peer who fled Nazis as a child attacks ‘performative cruelty’ of Shabana Mahmood’s policies UK politics live – latest updates Shabana Mahmood should be moved out of the Home Office and her asylum policies of “performative cruelty” ripped up by Andy Burnham’s administration, Alf Dubs has said.",
+      "The veteran Labour peer, who came to the UK aged six in 1939 fleeing the persecution of Jews in Nazi-occupied Czechoslovakia, said the home secretary’s talents “would be better used elsewhere in the cabinet”."
     ]
   },
   {
-    "id": "rss_20ez4b",
-    "headline": "King and Queen will not live at Buckingham Palace after £369m refit",
+    "id": "rss_lf7e89",
+    "headline": "Revolut pushes new recruits into office in shift from ‘remote-first’ policy",
     "source": "The Guardian · UK",
-    "sourceUrl": "https://www.theguardian.com/uk-news/2026/jun/25/king-and-queen-will-not-live-at-buckingham-palace-after-369m-refit",
+    "sourceUrl": "https://www.theguardian.com/business/2026/jun/26/revolut-recruits-work-in-office-remote-first-policy-graduates-interns",
     "category": "London & UK",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T21:07:42.000Z",
+    "timestamp": "51m ago",
+    "publishedAt": "2026-06-26T11:41:10.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/08fe371ef5fe2609e7c24e101eee1ccf2abdc95c/565_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=c8eb8fe96104b71d950848594f54380a",
+    "image": "https://i.guim.co.uk/img/media/cc0f61009cd7c2adf23efcabae9c37c33f2e48c7/366_0_5413_4329/master/5413.jpg?width=140&quality=85&auto=format&fit=max&s=604ab526b6dab1eef470b370ec30e09a",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -726,21 +801,21 @@
       "economy"
     ],
     "summary": [
-      "Charles and Camilla to remain at Clarence House and are said to want the public to have more access to ‘monarchy HQ’ King Charles’s tax bill: what did we learn and what is still in the dark?",
-      "Crown estate makes more than £1bn profit for third year running King Charles and Queen Camilla will not move into Buckingham Palace when £369m of buildings works to update it finish next year, preferring to remain at Clarence House, their London home nearby.",
-      "The announcement came as it was revealed the king paid £12.9m in income and capital gains tax in 2024-25 on his personal income, known as the privy purse, making him among the country’s top 100 taxpayers."
+      "Hundreds of graduates and interns at finance firm will now have to work in office at least three days a week Business live – latest updates Revolut will haul hundreds of graduates and interns into the office next year, as the digital bank moves away from its “remote-first” policy that has long been used to lure new recruits.",
+      "The London-headquartered fintech company had previously allowed its young trainees to choose whether to work from home or Revolut’s offices, reflecting flexible working arrangements offered to all other staff.",
+      "That included the option of working abroad for 120 days of the year, with the company saying it trusts employees to “explore new cultures while staying productive and connected”."
     ]
   },
   {
-    "id": "rss_lkoirc",
-    "headline": "Crown estate makes more than £1bn profit for third year running",
+    "id": "rss_x3jw0i",
+    "headline": "Judge throws out Andrew Tate’s claim against prosecutors’ refusal to name alleged victims",
     "source": "The Guardian · UK",
-    "sourceUrl": "https://www.theguardian.com/uk-news/2026/jun/25/crown-estate-1bn-profit-third-year-running-king-charles-offshore-windfarm-boom",
+    "sourceUrl": "https://www.theguardian.com/uk-news/2026/jun/26/andrew-tate-legal-claim-against-prosecutors-refusal-to-name-alleged-victims-thrown-out",
     "category": "London & UK",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T21:00:01.000Z",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-26T11:29:04.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/b66572d7296f9235d2a5ba81e6205c97dd041977/180_0_4358_3486/master/4358.jpg?width=140&quality=85&auto=format&fit=max&s=e653dbf1d64ef7dcbc4771e4446a87aa",
+    "image": "https://i.guim.co.uk/img/media/0e0a193f39f064422b9565b20b20d7348f5d29de/412_119_5412_4330/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=212ee4443a9c98eb3c15006695c47e44",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -748,43 +823,20 @@
       "economy"
     ],
     "summary": [
-      "King Charles’s property management firm rakes in £1.2bn as it continues to benefit from offshore windfarm boom King Charles’s tax bill: what did we learn and what is still in the dark?",
-      "King and Queen will not live at Buckingham Palace after £369m refit King Charles’s property management company has made more than £1bn for the third consecutive year thanks to the boom in offshore windfarms paid for through energy bills.",
-      "The crown estate, the royals’ portfolio of land and property , reported £1.2bn in profit for the last financial year, almost three times the amount it made three years ago."
+      "CPS says decision to withhold names is due to fears Tate and his brother could identify alleged victims online A high court judge has thrown out Andrew and Tristan Tate’s attempt to bring a legal challenge against the Crown Prosecution Service after it did not disclose the names of their alleged victims in UK criminal proceedings.",
+      "The pair are facing legal proceedings in Romania, where they live, but will be extradited to the UK upon their conclusion to face a combined 21 charges, including rape, actual bodily harm and human trafficking."
     ]
   },
   {
-    "id": "rss_kgqzzc",
-    "headline": "Mahmood in standoff with Starmer over No 10 not sacking junior minister",
-    "source": "The Guardian · UK",
-    "sourceUrl": "https://www.theguardian.com/politics/2026/jun/25/mahmood-in-standoff-with-starmer-over-sacking-of-her-junior-minister",
-    "category": "London & UK",
-    "timestamp": "3h ago",
-    "publishedAt": "2026-06-25T19:35:18.000Z",
-    "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/490925831b1a48c73cdae221eac2c0cca34570a1/0_0_5912_4727/master/5912.jpg?width=140&quality=85&auto=format&fit=max&s=35ce52ecb6375fca45abaf1256596eae",
-    "trending": false,
-    "discoverReason": "Verified source",
-    "relevanceGoals": [
-      "local",
-      "economy"
-    ],
-    "summary": [
-      "Mike Tapp wrote unauthorised article saying new settlement rules should not cover overseas care workers Shabana Mahmood is locked in an extraordinary standoff with Keir Starmer after Downing Street refused to immediately sack her junior minister for breaching the ministerial code.",
-      "The home secretary has demanded that Mike Tapp, the immigration minister, should be sacked for writing an unauthorised article calling for overseas care workers to be exempt from hardline immigration changes.",
-      "Continue reading..."
-    ]
-  },
-  {
-    "id": "rss_xjcs2m",
-    "headline": "US opens second federal investigation of deadly Tesla crash into Texas home",
+    "id": "rss_d83648",
+    "headline": "Apple raises iPad and MacBook prices, blaming cost of chips amid AI boom",
     "source": "The Guardian · Tech",
-    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/texas-tesla-car-crash-investigation",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/25/apple-price-hike",
     "category": "London & UK",
-    "timestamp": "1d ago",
-    "publishedAt": "2026-06-24T21:03:24.000Z",
+    "timestamp": "12h ago",
+    "publishedAt": "2026-06-25T23:46:17.000Z",
     "readTimeMinutes": 3,
-    "image": "https://i.guim.co.uk/img/media/1057b3b3401dddbf20b9854cd05f7a0ea06db54b/0_303_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=fd3b0336e3c06525f575c2ec48fe279d",
+    "image": "https://i.guim.co.uk/img/media/a9767d049cc130a0ca66bec33f0bcd31122457f3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=167c543be510af354e19f759fa38a5fd",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -792,21 +844,21 @@
       "economy"
     ],
     "summary": [
-      "Driver told authorities he had driver-assistance technology engaged before crash that killed 76-year-old Martha Avila The US government has opened a second federal investigation into a recent crash of a Tesla that reportedly had driver-assistance technology engaged, struck a Texas home and killed a resident.",
-      "Meanwhile, the family of Martha Avila, the 76-year-old resident who was killed, has sued over the wreck .",
-      "Continue reading..."
+      "Company says it cannot shield customers from memory and storage chip costs – and iPhone hikes could be next Apple raised iPad and MacBook prices on Thursday, saying it could no longer shield customers from soaring memory and storage chip costs driven by the AI industry’s data center buildout.",
+      "The move does not affect Apple’s cash cow, the iPhone.",
+      "But it would take the starting price of the ⁠Neo, its lowest-priced laptop, from $599 to $699 mere months after launch."
     ]
   },
   {
-    "id": "rss_wfss52",
-    "headline": "Elon Musk loses trillionaire status as SpaceX and Tesla stock drops",
+    "id": "rss_5ifh9u",
+    "headline": "Whistleblower Sarah Wynn-Williams sues Meta over attempts to ‘silence’ her",
     "source": "The Guardian · Tech",
-    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/elon-musk-trillionaire-spacex",
+    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/25/whistleblower-sarah-wynn-williams-sues-meta-attempts-to-silence-her-careless-people",
     "category": "London & UK",
-    "timestamp": "1d ago",
-    "publishedAt": "2026-06-24T20:02:33.000Z",
+    "timestamp": "19h ago",
+    "publishedAt": "2026-06-25T17:25:32.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/986bcd4fd2551417fe3e33636de8d36db6dab448/127_0_1266_1013/master/1266.jpg?width=140&quality=85&auto=format&fit=max&s=b038c2ca484165f134151772ef63a239",
+    "image": "https://i.guim.co.uk/img/media/b6ef597f5bd546ee5734935e21bd071c8b6a4701/1387_0_6933_5547/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=b5b700ab6735f40ab5bb9b5dacdae319",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -814,21 +866,21 @@
       "economy"
     ],
     "summary": [
-      "Falling shares push tech mogul back down to billionaire ranks after SpaceX IPO made him world’s first trillionaire Elon Musk was no longer a trillionaire by the time markets closed on Wednesday.",
-      "Plunging shares in Tesla and SpaceX dragged the tech magnate down to billionaire status.",
-      "As of 4pm ET, Forbes listed Musk’s net worth as $970.2bn."
+      "Former employee files complaint accusing company of ‘coercive surveillance’ and first amendment violation The Meta whistleblower Sarah Wynn-Williams is suing the tech company over its efforts to “silence” her.",
+      "A 57-page complaint filed to a US district court in California on Thursday argues that an interim arbitration ruling sought by Meta preventing Wynn-Williams from publicising her memoir, Careless People, was “improper and unlawful” and a “blatant violation of the first amendment”.",
+      "It also accuses the company of “coercive surveillance”."
     ]
   },
   {
-    "id": "rss_njpwm7",
-    "headline": "AI helps read papyrus scroll burnt to crisp during Vesuvius eruption",
+    "id": "rss_he1toz",
+    "headline": "A little bird told her: scientist wins $100,000 prize for decoding birdsong",
     "source": "The Guardian · Tech",
-    "sourceUrl": "https://www.theguardian.com/technology/2026/jun/24/ai-read-papyrus-scroll-burnt-vesuvius-eruption",
+    "sourceUrl": "https://www.theguardian.com/science/2026/jun/26/human-animal-communication-step-closer-scientist-wins-prize-for-decoding-birdsong",
     "category": "London & UK",
-    "timestamp": "1d ago",
-    "publishedAt": "2026-06-24T15:48:44.000Z",
+    "timestamp": "5h ago",
+    "publishedAt": "2026-06-26T06:53:54.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/749d850b8586ad4f3f041fa8e09bfb555be5f1aa/101_0_4373_3498/master/4373.jpg?width=140&quality=85&auto=format&fit=max&s=d2477d12b75d822b6bd28d6f394010c6",
+    "image": "https://i.guim.co.uk/img/media/3c658fdb0d4d8609b02085bf0efa3a0a65fd1a21/180_0_920_736/master/920.jpg?width=140&quality=85&auto=format&fit=max&s=dc93a23874574656db63c1e9d37916d8",
     "trending": false,
     "discoverReason": "Verified source",
     "relevanceGoals": [
@@ -836,18 +888,17 @@
       "economy"
     ],
     "summary": [
-      "Previously hidden text revealed without unrolling scroll discusses stoic philosophy on ethics, art and human behaviour The surviving part of an ancient scroll that was burnt to a crisp when Mount Vesuvius erupted nearly 2,000 years ago has been virtually unwrapped and read with help from artificial intelligence.",
-      "Researchers uncovered 20 columns of previously hidden text covering more than a metre of charred papyrus without physically unrolling the scroll.",
-      "The work discusses stoic philosophy on ethics, art and human behaviour and dates to the second or late-third century BC."
+      "Julie Elie worked out how zebra finches announce who they are, what they are doing and use individual signatures A scientist who decoded the dictionary that a bird uses to communicate has won a $100,000 prize for making progress towards a world in which humans can talk to the animals – without being met with a blank response.",
+      "Dr Julie Elie at the University of California, Berkeley, was awarded the 2026 Coller-Dolittle prize for two-way interspecies communication after working out the 11 core calls in the zebra finch vocabulary and their meanings."
     ]
   },
   {
     "id": "rss_o3zbg5",
-    "headline": "Hudson Williams’ Secrets to Clear Skin and 'Sexy' Fragrance Are on Sale",
+    "headline": "Hudson Williams’ Secrets to Clear Skin and Attractive Fragrance Are on Sale",
     "source": "Men's Health",
     "sourceUrl": "https://www.menshealth.com/grooming/a71733472/hudson-williams-grooming-routine-prime-day-deals-2026/",
     "category": "Lifestyle & Wellness",
-    "timestamp": "51m ago",
+    "timestamp": "13h ago",
     "publishedAt": "2026-06-25T22:42:23.000Z",
     "readTimeMinutes": 2,
     "image": "https://hips.hearstapps.com/hmg-prod/images/1744129d-d9c0-4eb8-a115-200d8702bff4.png",
@@ -858,7 +909,9 @@
       "general"
     ],
     "summary": [
-      "Upgrade your cabinet with the star's holy-grail Prime Day grooming deals."
+      "Upgrade your cabinet with the star's holy-grail Prime Day grooming deals.",
+      "A T THIS POINT we’ve all seen Heated Rivalry breakout star Hudson Williams .",
+      "The man is handsome, hygienic, and possesses the kind of pore-less skin that makes you want to reconsider your skincare."
     ]
   },
   {
@@ -867,7 +920,7 @@
     "source": "Men's Health",
     "sourceUrl": "https://www.menshealth.com/style/a71731283/hoka-prime-day-deals-2026/",
     "category": "Lifestyle & Wellness",
-    "timestamp": "2h ago",
+    "timestamp": "15h ago",
     "publishedAt": "2026-06-25T20:46:44.000Z",
     "readTimeMinutes": 2,
     "image": "https://hips.hearstapps.com/hmg-prod/images/fdffe47a-a656-4b38-b6ef-531961a39dc5.jpg",
@@ -878,7 +931,9 @@
       "general"
     ],
     "summary": [
-      "Skip Amazon and shop the Clifton 10 on sale right from the brand’s site."
+      "Skip Amazon and shop the Clifton 10 on sale right from the brand’s site.",
+      "Courtesy of Retailer Our product picks are editor-tested, expert-approved.",
+      "We may earn a commission through links on our site."
     ]
   },
   {
@@ -887,7 +942,7 @@
     "source": "Men's Health",
     "sourceUrl": "https://www.menshealth.com/style/a71537592/best-prime-day-watch-deals-2026/",
     "category": "Lifestyle & Wellness",
-    "timestamp": "2h ago",
+    "timestamp": "15h ago",
     "publishedAt": "2026-06-25T20:42:00.000Z",
     "readTimeMinutes": 2,
     "image": "https://hips.hearstapps.com/hmg-prod/images/2886b644-cd7d-472d-b84d-3b32b469c7a6.png",
@@ -898,19 +953,21 @@
       "general"
     ],
     "summary": [
-      "The clock is ticking—hurry and get one right now."
+      "Eli Schmidt Our product picks are editor-tested, expert-approved.",
+      "We may earn a commission through links on our site.",
+      "I F YOU’VE BEEN thinking about buying a new watch , don’t wait much longer."
     ]
   },
   {
-    "id": "rss_xykf6u",
-    "headline": "Beloved Series, Cancelled by Netflix After 12 Years, Quietly Finds a New Home",
+    "id": "rss_l42oag",
+    "headline": "Hanes' Popular Ultra-Soft Fleece Hoodies Start at Only $9 on Amazon Right Now",
     "source": "Men's Journal",
-    "sourceUrl": "https://www.mensjournal.com/entertainment/gilmore-girls-netflix-amazon-prime-hulu-new-home",
+    "sourceUrl": "https://www.mensjournal.com/shopping/hanes-ecosmart-fleece-hooded-sweatshirt-amazon-prime-day-2026",
     "category": "Lifestyle & Wellness",
-    "timestamp": "2m ago",
-    "publishedAt": "2026-06-25T23:31:20.000Z",
+    "timestamp": "48m ago",
+    "publishedAt": "2026-06-26T11:45:00.000Z",
     "readTimeMinutes": 2,
-    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjM0MjQ3/us-entertainment-paley-festival-television.jpg?profile=rss",
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjMwMjcw/amazon-logo.jpg?profile=rss&x=47&y=50",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -918,19 +975,19 @@
       "general"
     ],
     "summary": [
-      "Fans are headed to Amazon Prime to see the iconic series."
+      "They're soft but durable enough to hold up in the wash."
     ]
   },
   {
-    "id": "rss_8m4hrz",
-    "headline": "DeWalt's Old-School Bucket Tool Organizer Is on Sale for $18 Right Now",
+    "id": "rss_d6nfvt",
+    "headline": "Netflix Quietly Renews Beloved Thriller Series 'The Monster of Florence' for Season 2",
     "source": "Men's Journal",
-    "sourceUrl": "https://www.mensjournal.com/shopping/dewalt-bucket-tool-organizer-amazon-prime-day-2026",
+    "sourceUrl": "https://www.mensjournal.com/news/netflix-quietly-renews-beloved-thriller-series-for-season-2",
     "category": "Lifestyle & Wellness",
-    "timestamp": "4m ago",
-    "publishedAt": "2026-06-25T23:30:00.000Z",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-26T11:31:22.000Z",
     "readTimeMinutes": 2,
-    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjMzNzk3/the-side-of-a-dewalt-machine-displaying-the-dewalt-logo.jpg?profile=rss&x=55&y=51",
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjIxNzc4/netflix-logo-on-tv-screen.jpg?profile=rss",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -938,19 +995,19 @@
       "general"
     ],
     "summary": [
-      "\"It makes working very convenient, and it's great for organizing small tools.\""
+      "'The Monster of Florence' is returning with a brand new story."
     ]
   },
   {
-    "id": "rss_g9dglg",
-    "headline": "Backstage Note: WWE's Creative Favorites for Night of Champions 2026 Revealed",
+    "id": "rss_kn30np",
+    "headline": "62 Years Ago Today: Legendary Rock Band Released Its First No. 1 Hit Song",
     "source": "Men's Journal",
-    "sourceUrl": "https://www.mensjournal.com/news/backstage-wwe-creative-favorites-night-of-champions-2026",
+    "sourceUrl": "https://www.mensjournal.com/news/62-years-ago-today-rolling-stones-released-its-all-over-now",
     "category": "Lifestyle & Wellness",
-    "timestamp": "15m ago",
-    "publishedAt": "2026-06-25T23:18:42.000Z",
+    "timestamp": "1h ago",
+    "publishedAt": "2026-06-26T11:30:00.000Z",
     "readTimeMinutes": 2,
-    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjM0MTU4/wwe-night-of-champions.jpg?profile=rss",
+    "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjM0MzY3/rolling-stones.jpg?profile=rss",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -958,7 +1015,7 @@
       "general"
     ],
     "summary": [
-      "Six matches are on the card for Saturday's pay-per-view."
+      "26 on the 'Billboard' Hot 100 in the United States."
     ]
   },
   {
@@ -1001,8 +1058,7 @@
     ],
     "summary": [
       "Whether you’re starting your fitness journey or you’re a weightlifting junkie, there are several supplements that should be staples in your stack.",
-      "As a certified personal trainer and nutrition coach, I’d put a high-quality whey protein powder and one of the best creatines at the top.&#160; Not far behind would be another supplement that can help you achieve...",
-      "The post The Strongest Pre-Workout Powders to Fuel Your Training in 2025 appeared first on Breaking Muscle ."
+      "As a certified personal trainer and nutrition coach, I’d put a high-quality whey protein powder and one of the best creatines at the top.&#160; Not far behind would be another supplement that can help you achieve..."
     ]
   },
   {
@@ -1028,15 +1084,15 @@
     ]
   },
   {
-    "id": "rss_wnkpm0",
-    "headline": "You be the judge: my partner doesn’t like me telling him he has food in his beard. Should I stop?",
+    "id": "rss_qazsaw",
+    "headline": "Experience: I met my husband in the Dull Men’s Club",
     "source": "The Guardian",
-    "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/jun/25/you-be-the-judge-partner-food-beard",
+    "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/jun/26/experience-i-met-my-husband-in-the-dull-mens-club",
     "category": "Lifestyle & Wellness",
-    "timestamp": "16h ago",
-    "publishedAt": "2026-06-25T07:00:07.000Z",
-    "readTimeMinutes": 3,
-    "image": "https://i.guim.co.uk/img/media/a21a079a28af7d62f020e1ee92b35ef53e93ae9b/0_0_1621_1297/master/1621.jpg?width=140&quality=85&auto=format&fit=max&s=74140fcfa5069934c0cb1ce4555b1f7e",
+    "timestamp": "8h ago",
+    "publishedAt": "2026-06-26T04:00:09.000Z",
+    "readTimeMinutes": 4,
+    "image": "https://i.guim.co.uk/img/media/dc86ae01da6c2bfaa0838787134927682f27b61f/125_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=753033a135d86b29ce812e19809add5a",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -1044,21 +1100,21 @@
       "general"
     ],
     "summary": [
-      "Annabel is embarrassed when she spots crumbs in Teddy’s facial hair, but he finds her nudges shaming.",
-      "Who is being prickly?",
-      "You decide • Find out how to get a disagreement settled or become a juror I don’t want to get his food on my face when I kiss him, and I don’t want him looking silly in public Continue reading..."
+      "Luke spoke about how he irons his T-shirts and keeps a strict budget spreadsheet.",
+      "I was hooked The Dull Men’s Club popped up on my Facebook feed one day in late 2023.",
+      "It’s now called Banana for Scale – a reference to a running joke in the group – as there were many clubs with similar names."
     ]
   },
   {
-    "id": "rss_b5shj9",
-    "headline": "Art trails, swimming spots and punt safaris, all easily accessible from Cambridge’s new train station",
+    "id": "rss_xbf2gb",
+    "headline": "Incredible panoramas, wildflower meadows and the odd wild horse: readers’ favourite walks in Europe",
     "source": "The Guardian",
-    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/25/cambridge-south-new-train-station",
+    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/26/readers-favourite-walks-walking-holidays-europe",
     "category": "Lifestyle & Wellness",
-    "timestamp": "17h ago",
-    "publishedAt": "2026-06-25T06:00:06.000Z",
+    "timestamp": "6h ago",
+    "publishedAt": "2026-06-26T06:00:11.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/ecba30e808179cbae3dba9048d7e563c9871ad88/556_0_4336_3468/master/4336.jpg?width=140&quality=85&auto=format&fit=max&s=51016186bd657e057565c1fa29ce8d2a",
+    "image": "https://i.guim.co.uk/img/media/471f442e51428d0fdc43a1b8f01da2866cb63b1a/1126_722_3236_2588/master/3236.jpg?width=140&quality=85&auto=format&fit=max&s=11aac17414942270957d29494802786b",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -1066,9 +1122,9 @@
       "general"
     ],
     "summary": [
-      "With Cambridge South about to welcome its first passengers, it’s an ideal time to explore some of the university city’s lesser-known treasures on foot or by public transport Flat fields of poppies and ox-eye daisies stretch out to a wide horizon.",
-      "There are butterflies, vetches, salad burnet.",
-      "Skylarks sing overhead and a cuckoo calls from the trees near the river."
+      "From cliffside views of Lake Garda to post-hike saunas in Sweden, you share your most memorable walking trips • Tell us about a cooler European coast – the best tip wins a £200 holiday voucher If you have a head for heights, then you can “walk with the gods” on the Sentiero degli Dei .",
+      "It’s cut into the vertiginous hillside high above the Amalfi coast, offering heavenly views all the way to Capri and beyond.",
+      "Ten breathtaking kilometres later, you’ll rejoin the earthly hordes of Instagrammers in the undeniably beautiful but crowded Positano."
     ]
   },
   {
@@ -1094,15 +1150,15 @@
     ]
   },
   {
-    "id": "rss_xasuf",
-    "headline": "Ice, ice, baby: four fab frozen desserts, from fruit splits to semifreddos",
+    "id": "rss_50vp9r",
+    "headline": "Cocktail of the week: Posie’s jalisco soda – recipe | The good mixer",
     "source": "Guardian Food",
-    "sourceUrl": "https://www.theguardian.com/food/2026/jun/25/frozen-desserts-fruit-splits-mint-semifreddos-pistachio-ice-cream-hojicha-icebox-cake-recipes",
+    "sourceUrl": "https://www.theguardian.com/food/2026/jun/26/cocktail-of-the-week-jalisco-soda-recipe-posie-manchester-bar",
     "category": "Lifestyle & Wellness",
-    "timestamp": "12h ago",
-    "publishedAt": "2026-06-25T11:00:12.000Z",
-    "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/5c7018b5abf887d93628a8c2043af6100ae7d168/388_2410_4925_3937/master/4925.jpg?width=140&quality=85&auto=format&fit=max&s=296a419cbc0d27c821d81cae8a7d27a9",
+    "timestamp": "32m ago",
+    "publishedAt": "2026-06-26T12:00:16.000Z",
+    "readTimeMinutes": 3,
+    "image": "https://i.guim.co.uk/img/media/dc37ac27ef713addb79c9c4487034691e6a70942/0_497_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=cbb7787f8ca862a660b4f27d563bdee8",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -1110,21 +1166,21 @@
       "general"
     ],
     "summary": [
-      "Beat the heat with pistachio sammies, fruit lollies, mint chocolate semifreddo and green-tea ice-box cake During a recent traffic jam, on a day so hot it felt stagnant and seemingly eternal, I found myself in a private reverie of superiority.",
-      "My fellow drivers, slumped in their baking metal shells, were observers to my good fortune: a homemade blackcurrant and white peach ice lolly – sharp and fruity, with a delicate almond flavour (the result of having used slightly underripe peaches) – plucked from the freezer in a rare moment of foresight.",
-      "I licked it with the conviction that it was the only object of desire between Elephant and Castle and Acton Central in London."
+      "Prefer the Guardian on Google This is our take on a refreshing highball or spritz for those warm summer evenings.",
+      "Put the fizz, sugar and citric acid in a jug, stir to dissolve the sugar, decant into a clean jar or bottle, seal and keep in the fridge for up to two weeks.",
+      "Pour the tequila, aromatised wine and champagne cordial into a tall glass, fill with ice and top with soda to taste."
     ]
   },
   {
-    "id": "rss_vamvug",
-    "headline": "Bottoms up! English wine is finally coming into its own",
+    "id": "rss_7opcrb",
+    "headline": "Helen Goh’s recipe for apricot traybake with rosemary, orange and vanilla sugar crust | The sweet spot",
     "source": "Guardian Food",
-    "sourceUrl": "https://www.theguardian.com/food/2026/jun/25/bottoms-up-english-wine-finally-coming-into-its-own",
+    "sourceUrl": "https://www.theguardian.com/food/2026/jun/26/apricot-traybake-with-sugar-crust-helen-goh",
     "category": "Lifestyle & Wellness",
-    "timestamp": "11h ago",
-    "publishedAt": "2026-06-25T12:00:14.000Z",
+    "timestamp": "7h ago",
+    "publishedAt": "2026-06-26T05:00:09.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/e147e06ee7bccbf3be45366405ddd5c3991e46d1/549_327_2090_1672/master/2090.jpg?width=140&quality=85&auto=format&fit=max&s=342ca649f6893c148de1e4f9679caac2",
+    "image": "https://i.guim.co.uk/img/media/a8140dfc5202129ec74c65e915023209e5c1cedb/0_2106_5405_4322/master/5405.jpg?width=140&quality=85&auto=format&fit=max&s=90bc607293a0b0827a29872ccf84b874",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -1132,21 +1188,21 @@
       "general"
     ],
     "summary": [
-      "Higher volumes are being produced, so prices are coming down, and there’s a now a whole range of exciting styles to choose from As a fully signed-up member of the Guardian-reading, tofu-eating wokerati , I’m not especially nationalistic, but I’m more than ready to champion our best food and drink traditions.",
-      "We can bask in a long history of winemaking – it dates back certainly to the middle ages and probably even to the Romans – which is now being seriously scaled up: in March, the Food Standards Agency reported that 2025’s English wine production was up 55% on the previous year.",
-      "That, and the exceptional quality of those examples I’ve tasted in the past 12 months, seems reason alone to celebrate this year’s English wine week ."
+      "Apricot season is about to kick off in earnest, so make the most of that honeyed perfume with this soft, buttery cake Late June is when apricots begin to appear in earnest, piled high on market stalls and often giving off that elusive, honeyed perfume that suggests they might actually taste as good as they smell.",
+      "This simple traybake makes the most of them: the cake is soft and buttery, with soured cream lending tenderness and a gentle tang, while the apricots themselves slump slightly into the batter while they bake.",
+      "The sugar, made fragrant with rosemary, orange zest and vanilla, forms a delicate crust on top."
     ]
   },
   {
-    "id": "rss_fe3f8m",
-    "headline": "The ultimate beach hike: Portugal’s Fishermen’s Trail reveals the Algarve’s wild side",
+    "id": "rss_b5shj9",
+    "headline": "Art trails, swimming spots and punt safaris, all easily accessible from Cambridge’s new train station",
     "source": "Guardian Travel",
-    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/24/hiking-walking-holiday-portugal-algarve-fishermens-trail",
+    "sourceUrl": "https://www.theguardian.com/travel/2026/jun/25/cambridge-south-new-train-station",
     "category": "Lifestyle & Wellness",
     "timestamp": "1d ago",
-    "publishedAt": "2026-06-24T06:00:36.000Z",
+    "publishedAt": "2026-06-25T06:00:06.000Z",
     "readTimeMinutes": 4,
-    "image": "https://i.guim.co.uk/img/media/d9119870be5c529e9478c23cc7781a89f25631c7/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f23facd3a431f06a68f34488772660ea",
+    "image": "https://i.guim.co.uk/img/media/ecba30e808179cbae3dba9048d7e563c9871ad88/556_0_4336_3468/master/4336.jpg?width=140&quality=85&auto=format&fit=max&s=51016186bd657e057565c1fa29ce8d2a",
     "trending": false,
     "discoverReason": "Fresh in Lifestyle",
     "relevanceGoals": [
@@ -1154,9 +1210,30 @@
       "general"
     ],
     "summary": [
-      "This long-distance coastal trek takes in towering rock faces, isolated beaches and tasty pitstops The fluorescent green gaiters seemed a ridiculous suggestion, but prove a godsend as we plod across the sand.",
-      "“I bet you’re glad I told you to get a pair of these bad boys now, aren’t you?” my friend Luke jokes.",
-      "We’re marching across a wide, crescent-shaped, honeyed beach."
+      "With Cambridge South about to welcome its first passengers, it’s an ideal time to explore some of the university city’s lesser-known treasures on foot or by public transport Flat fields of poppies and ox-eye daisies stretch out to a wide horizon.",
+      "Skylarks sing overhead and a cuckoo calls from the trees near the river."
+    ]
+  },
+  {
+    "id": "rss_2nhp47",
+    "headline": "Prime Day 2026 Live Blog: The Best Deals on Headphones, TVs, Fitness Tech, and More",
+    "source": "Lifehacker",
+    "sourceUrl": "https://lifehacker.com/tech/amazon-prime-day-live-blog-06-25-2026?utm_medium=RSS",
+    "category": "Lifestyle & Wellness",
+    "timestamp": "13h ago",
+    "publishedAt": "2026-06-25T23:18:47.000Z",
+    "readTimeMinutes": 2,
+    "image": "https://lifehacker.com/imagery/articles/01KVTF86K9CPWZ91MQ18Q18E6D/hero-image.png",
+    "trending": false,
+    "discoverReason": "Fresh in Lifestyle",
+    "relevanceGoals": [
+      "lifestyle",
+      "general"
+    ],
+    "summary": [
+      "Our Prime Day coverage is officially underway, and we're all over it.",
+      "Major retailers like Best Buy , Walmart , and Target have their own competition sales live as well, so make sure to check them out when you get a chance.",
+      "Remember to check price tracking tools , so you can trust that the sales we're talking about are actually good deals, and not just hype designed to fool you ."
     ]
   },
   {
@@ -1165,7 +1242,7 @@
     "source": "Lifehacker",
     "sourceUrl": "https://lifehacker.com/entertainment/best-deals-video-games-controllers-peripherals-prime-day-june-25-2026?utm_medium=RSS",
     "category": "Lifestyle & Wellness",
-    "timestamp": "1h ago",
+    "timestamp": "14h ago",
     "publishedAt": "2026-06-25T22:00:00.000Z",
     "readTimeMinutes": 2,
     "image": "https://lifehacker.com/imagery/articles/01KVXGH34ARR9VJKPKQ7JVV782/hero-image.png",
@@ -1176,7 +1253,9 @@
       "general"
     ],
     "summary": [
-      "Amazon's big sale is a great time to level up your gaming setup."
+      "Prime Day is June 23 to 26, and Lifehacker is sharing the best sales based on product reviews, comparisons, and price-tracking tools before it's over.",
+      "Follow our live blog to stay up to date on the best sales we find.",
+      "Browse our editors&rsquo; picks for a curated list of our favorite sales on laptops, fitness tech, appliances, and more."
     ]
   },
   {
@@ -1185,7 +1264,7 @@
     "source": "Lifehacker",
     "sourceUrl": "https://lifehacker.com/tech/fire-tv-sticks-deals-prime-day-2026?utm_medium=RSS",
     "category": "Lifestyle & Wellness",
-    "timestamp": "2h ago",
+    "timestamp": "15h ago",
     "publishedAt": "2026-06-25T21:30:00.000Z",
     "readTimeMinutes": 2,
     "image": "https://lifehacker.com/imagery/articles/01KW074PBNTCKJ731AHH403W35/hero-image.png",
@@ -1196,27 +1275,9 @@
       "general"
     ],
     "summary": [
-      "Turn your TV into an Alexa display and stream virtually anything."
-    ]
-  },
-  {
-    "id": "rss_94zimx",
-    "headline": "The Best VPNs of 2026 Are up to 85% Off During Prime Day",
-    "source": "Lifehacker",
-    "sourceUrl": "https://lifehacker.com/tech/best-vpn-deals-prime-day-2026?utm_medium=RSS",
-    "category": "Lifestyle & Wellness",
-    "timestamp": "2h ago",
-    "publishedAt": "2026-06-25T21:18:53.000Z",
-    "readTimeMinutes": 2,
-    "image": "https://lifehacker.com/imagery/articles/01KVZQFMC49YMNDM317Y2RA4D2/hero-image.png",
-    "trending": false,
-    "discoverReason": "Fresh in Lifestyle",
-    "relevanceGoals": [
-      "lifestyle",
-      "general"
-    ],
-    "summary": [
-      "These five VPN subscriptions have big discounts during Prime Day."
+      "Prime Day is June 23 to 26, and Lifehacker is sharing the best sales based on product reviews, comparisons, and price-tracking tools before it's over.",
+      "Follow our live blog to stay up to date on the best sales we find.",
+      "Browse our editors&rsquo; picks for a curated list of our favorite sales on laptops, fitness tech, appliances, and more."
     ]
   },
   {
@@ -1236,7 +1297,9 @@
       "skills"
     ],
     "summary": [
-      "Historical code from reddit.com"
+      "This repository is archived and will not receive any updates or accept issues or pull requests.",
+      "If you have found a bug that can in some way compromise the security of the site or its users, please exercise responsible disclosure and e-mail security@reddit.com .",
+      "To learn more about reddit's API, check out our automated API documentation and the API wiki page ."
     ]
   },
   {
@@ -1245,7 +1308,7 @@
     "source": "Reddit via Hacker News",
     "sourceUrl": "https://transparencyreport.google.com/safe-browsing/search?url=https:%2F%2Fold.reddit.com%2Fr%2Fprogramming%2F",
     "category": "Deep Tech & AI",
-    "timestamp": "1046d ago",
+    "timestamp": "1047d ago",
     "publishedAt": "2023-08-14T06:45:40.000Z",
     "readTimeMinutes": 3,
     "image": null,

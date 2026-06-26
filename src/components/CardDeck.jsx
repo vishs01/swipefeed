@@ -5,7 +5,7 @@ import SwipeCard from './SwipeCard';
 
 const VISIBLE_CARDS = 3;
 
-export default function CardDeck({ articles, onSave, onDismiss, onReset, activeFeed, onCardExpandChange }) {
+export default function CardDeck({ articles, onSave, onDismiss, onReset, activeFeed, onCardExpandChange, onRead }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [expandedCardId, setExpandedCardId] = useState(null);
 
@@ -92,9 +92,10 @@ export default function CardDeck({ articles, onSave, onDismiss, onReset, activeF
                   article={article}
                   isTop={isTop}
                   onSwipe={handleSwipe}
-                  onExpanded={(isExpanded) =>
-                    setExpandedCardId(isExpanded ? article.id : null)
-                  }
+                  onExpanded={(isExpanded) => {
+                    setExpandedCardId(isExpanded ? article.id : null);
+                    if (isExpanded && onRead) onRead(article);
+                  }}
                   style={{
                     scale,
                     y: translateY,

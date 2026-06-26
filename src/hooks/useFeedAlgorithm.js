@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { extractKeywords } from '../utils/keywords';
 
 // Maps onboarding toggle chips to article categories
 const SCOPE_TO_CATEGORY = {
@@ -18,6 +19,13 @@ const REGION_TO_CATEGORY = {
 // Recency boost half-life: a story this many hours old scores ~half the
 // freshness weight of a brand-new one (exponential decay).
 const FRESHNESS_HALFLIFE_HOURS = 36;
+
+// How fast a past interaction's influence fades (days). Recent behaviour shapes
+// the feed more than what you tapped weeks ago.
+const BEHAVIOUR_HALFLIFE_DAYS = 21;
+
+// How much each interaction type signals interest.
+const ACTION_WEIGHT = { save: 1.0, read: 0.6, skip: -0.4 };
 
 /** Approximate article age in hours from publishedAt, or the relative string. */
 function ageHours(article) {
@@ -48,7 +56,7 @@ function freshnessScore(article) {
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 
 // Light diversity / anti-flooding pass: reorder so the same source never sits in
-// two consecutive cards when an alternative exists, preserving score order
+// two consecutive cards when an alternative exists, preserving the score order
 // otherwise. Stops one publisher (e.g. The Guardian) from dominating a streak.
 function diversifyBySource(list) {
   const pending = [...list];
@@ -65,31 +73,59 @@ function diversifyBySource(list) {
   return result;
 }
 
-export default function useFeedAlgorithm(articles, userProfile, swipedHistory = []) {
+/**
+ * Build a personal interest model from past behaviour. Saves are the strongest
+ * positive signal, reads (card expands) a softer one, skips a negative one —
+ * each decayed by how long ago it happened — accumulated per category, per
+ * source, and per keyword/topic so the feed learns what you actually engage with.
+ */
+function buildInterest(signals) {
+  const now = Date.now();
+  const category = {};
+  const source = {};
+  const keyword = {};
+
+  for (const s of signals) {
+    const base = ACTION_WEIGHT[s.action];
+    if (base === undefined) continue;
+    const ageDays = s.ts ? Math.max(0, (now - s.ts) / 86400000) : 7;
+    const w = base * Math.exp(-ageDays / BEHAVIOUR_HALFLIFE_DAYS);
+    if (s.category) category[s.category] = (category[s.category] || 0) + w;
+    if (s.source) source[s.source] = (source[s.source] || 0) + w;
+    for (const k of s.kw || []) keyword[k] = (keyword[k] || 0) + w;
+  }
+  return { category, source, keyword };
+}
+
+export default function useFeedAlgorithm(articles, userProfile, swipedHistory = [], readHistory = []) {
   return useMemo(() => {
     if (!articles || !Array.isArray(articles)) {
       return { forYouFeed: [], discoverFeed: [] };
     }
 
-    // ── Personalization signal learned from swipe history ──
-    // Saves are a positive signal, skips a (weaker) negative one, accumulated per
-    // category and per source. This is what makes "For You" actually adapt.
-    const swipedIds = new Set(swipedHistory.map((h) => h.id));
-    const catAffinity = {};
-    const srcAffinity = {};
-    for (const h of swipedHistory) {
-      const delta = h.action === 'save' ? 1 : -0.5;
-      if (h.category) catAffinity[h.category] = (catAffinity[h.category] || 0) + delta;
-      if (h.source) srcAffinity[h.source] = (srcAffinity[h.source] || 0) + delta;
-    }
+    // Only save/skip "consume" a card and remove it from the feed; reads don't.
+    const swipedIds = new Set(
+      swipedHistory.filter((h) => h.action === 'save' || h.action === 'skip').map((h) => h.id)
+    );
+
+    // Personalization model from all behaviour (saves + reads + skips).
+    const interest = buildInterest([...swipedHistory, ...readHistory]);
+
+    const keywordAffinity = (article) => {
+      let s = 0;
+      for (const k of extractKeywords(article)) s += interest.keyword[k] || 0;
+      return s;
+    };
 
     const scoreOf = (article) => {
       let score = 0;
       if (article.trending) score += 4; // editorial signal
       score += Math.min(3, article.relevanceGoals?.length || 0);
       score += 6 * freshnessScore(article); // recency (exponential decay)
-      score += clamp((catAffinity[article.category] || 0) * 1.5, -4, 5); // learned taste
-      score += clamp((srcAffinity[article.source] || 0) * 0.5, -2, 2);
+      // Learned taste — category, source, and (most importantly) topic match.
+      score += clamp((interest.category[article.category] || 0) * 1.2, -4, 5);
+      score += clamp((interest.source[article.source] || 0) * 0.5, -2, 2);
+      score += clamp(keywordAffinity(article) * 1.0, -5, 9);
       return score;
     };
 
@@ -147,5 +183,5 @@ export default function useFeedAlgorithm(articles, userProfile, swipedHistory = 
     }));
 
     return { forYouFeed, discoverFeed };
-  }, [articles, userProfile, swipedHistory]);
+  }, [articles, userProfile, swipedHistory, readHistory]);
 }
